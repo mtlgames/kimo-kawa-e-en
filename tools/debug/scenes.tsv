@@ -1,0 +1,66 @@
+# Kimo Kawa E! (NDS) debug-tool scene list
+# Format: scene<TAB>addr=val[<TAB>frames]
+# 0x020a03b8=VTABLE checks the live active Scene object's C++ vtable pointer (plus sub-mode/script in warp.lua).
+
+# Opening character bio cards (tx_00 + tx01_*)
+opening_korone	0x020a03b8=0x020685e0	220
+opening_maron	0x020a03b8=0x020685e0	320
+opening_sango	0x020a03b8=0x020685e0	320
+opening_doris	0x020a03b8=0x020685e0	320
+opening_sariel	0x020a03b8=0x020685e0	320
+opening_aira	0x020a03b8=0x020685e0	320
+
+# Title, Options, Extras, Save/Load, Erase, Quick-save & Warning screens
+title	0x020a03b8=0x02066c94	260
+option	0x020a03b8=0x02067d98	340
+extra_cg	0x020a03b8=0x0206776c	340
+extra_minia	0x020a03b8=0x02067f8c	460
+extra_minib	0x020a03b8=0x02067f8c	460
+load_menu	0x020a03b8=0x02067d64	340
+load_confirm	0x020a03b8=0x02067aa4	560
+allerace	0x020a03b8=0x02067aa4	560
+intr_load	0x020a03b8=0x02067aa4	560
+save_menu	0x020a03b8=0x02067d64	460
+save_confirm	0x020a03b8=0x02067aa4	660
+warning_write	0x020a03b8=0x020686fc	340
+
+# Board / Map & Board Pause Config
+board_pt1	0x020a03b8=0x020651d0	520
+board_config	0x020a03b8=0x0206814c	640
+
+# Selection screens (course, character, movie genre)
+select_course	0x020a03b8=0x02067c30	460
+select_char	0x020a03b8=0x02067bd0	460
+select_movie	0x020a03b8=0x02067b74	460
+
+# ADV story, choices, speech-bubble CG, movie event, all 6 endings, all 3 credits scripts
+adv_prologue	0x020a03b8=0x0206490c	380
+adv_choice2	0x020a03b8=0x0206490c	620
+adv_choice3	0x020a03b8=0x0206490c	760
+adv_cg_korone	0x020a03b8=0x0206490c	480
+adv_movie	0x020a03b8=0x0206490c	480
+end_korone	0x020a03b8=0x0206490c	480
+end_maron	0x020a03b8=0x0206490c	480
+end_sango	0x020a03b8=0x0206490c	480
+end_doris	0x020a03b8=0x0206490c	480
+end_sariel	0x020a03b8=0x0206490c	480
+end_aira	0x020a03b8=0x0206490c	480
+credits_1	0x020a03b8=0x0206490c	480
+credits_2	0x020a03b8=0x0206490c	480
+credits_3	0x020a03b8=0x0206490c	480
+
+# All 6 character minigames + spanking minigame (tutorials & active gameplay)
+mg00_info	0x020a03b8=0x02065e88	460
+mg00_play	0x020a03b8=0x02066a24	500
+mg01_info	0x020a03b8=0x02065e88	460
+mg01_play	0x020a03b8=0x020662c4	500
+mg02_info	0x020a03b8=0x02065e88	460
+mg02_play	0x020a03b8=0x02066744	500
+mg03_info	0x020a03b8=0x02065e88	460
+mg03_play	0x020a03b8=0x020665d4	500
+mg04_info	0x020a03b8=0x02065e88	460
+mg04_play	0x020a03b8=0x02066938	500
+mg05_info	0x020a03b8=0x02065e88	460
+mg05_play	0x020a03b8=0x02066468	500
+mg10_info	0x020a03b8=0x02065e88	460
+mg10_play	0x020a03b8=0x02066210	500

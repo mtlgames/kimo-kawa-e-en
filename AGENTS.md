@@ -6,6 +6,8 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Build:    `python -X utf8 tools/build.py`  -> build/kimokawae_en.nds (checks the dump against `rom.sha1` first)
 - Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this)
 - Smoke:    `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/kimokawae_en.nds --out work/qa/smoke --route tools/routes/boot.txt --smoke`
+- States:   `python -X utf8 "$(python tools/skill.py)/scripts/scene_states.py" regen tools/debug/scenes.tsv --rom "rom/Kimo Kawa E (Japan).nds" --warp tools/debug/warp.lua --out work/states --jobs 4 --sav-cases "work/saves/test_*.dsv" --sav-route "2350 -;6 down;30 -;6 a;60 -;6 a;60 -;6 a;240 -" --sav-flag 0x020a03b8=0x020651d0`
+- Viewer:   `python -X utf8 tools/debug/run_viewer.py --rom build/kimokawae_en.nds --out work/qa/viewer --ids 0:20 --sheet`
 - Release:  `python -X utf8 tools/release.py --version X.Y`  (patch + verify; written in phase 9 from the skill's `assets/release.py`; never publish without the user)
 - Clean:    `python -X utf8 tools/clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
 - Setup check: `python -X utf8 tools/setup_check.py` (phase 0: doctor + guard + smoke)
