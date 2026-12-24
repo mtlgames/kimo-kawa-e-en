@@ -1,0 +1,5 @@
+# Cold boot: logos and the character reel (Start does not skip it), title menu from about frame 2200, A = New Game,
+# ends on the first dialogue box in the bedroom
+2400 -
+6 a
+300 -
