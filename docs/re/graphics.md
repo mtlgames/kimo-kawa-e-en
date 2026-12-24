@@ -49,6 +49,7 @@ Survey method (**verified**, 100% coverage):
 | 23 | `board/screen/brd_sts_bg00` | BG (`NCGR/NSCR`) | `日目` | Board top-screen status panel |
 | 24 | `board/cell/brd_sts_chr00` | Sprite (`NCBR/NCER`) | `コロネ`, `まろん`, `さんご`, `ドリス`, `サリエル`, `あいら` (cells #35..#41), `午前`, `午後`, `夜`, `深夜` (cells #78..#81) | Board status character name plates & time-of-day banners |
 | 25 | `board/cell/config` | Sprite (`NCBR/NCER`) | `タイトルへもどりますか？`, `ゲームを中断しますか？`, `ゲームコンフィグ`, `ゲーム中断`, `オプション`, `タイトルへ`, `もどる`, `はい`, `いいえ` | Board pause/config popup menu |
+| 25b | `board/cell/brd_cha_01` | Sprite (`NCBR/NCER`) | `メニュー` (cell #69) | Board bottom-screen top-right X-button Menu tab |
 | 26 | `select/cell/crs_chr` | Sprite (`NCBR/NCER`) | `コース選択`, `学校補習`, `海外旅行`, `林間学校` | Course selection screen (cells #0..#3) |
 | 27 | `select/cell/eiga_chr` | Sprite (`NCBR/NCER`) | `ジャンル選択`, `コメディ`, `動物モノ`, `恋愛モノ`, `歴史モノ`, `ホラー`, `サクセスストーリー` | Movie genre selection screen (cells #1..#7) |
 | 28 | `select/cell/sentaku_chr` | Sprite (`NCBR/NCER`) | `キャラクター選択`, `コロネ`, `まろん`, `さんご`, `あいら`, `サリエル`, `ドリス` | Character selection screen (cells #1, #18..#25) |

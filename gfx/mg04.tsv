@@ -1,8 +1,8 @@
 stem	label	jp	en
-mg04/screen/04ten_info00	top_hint	←十字ボタンでせつめいページ送り→	Use D-Pad to flip pages
+mg04/screen/04ten_info00	top_hint	←十字ボタンでせつめいページ送り→	← D-Pad: Flip How to Play pages →
 mg04/screen/04ten_info00	btn_info	せつめい	How to Play
 mg04/screen/04ten_info00	btn_start	はじめる	Start
-mg04/screen/04ten_info00	bot_hint	Aボタンではじめるよ。	Press the A Button to start.
+mg04/screen/04ten_info00	bot_hint	Aボタンではじめるよ。	Press A to start!
 mg04/screen/04ten_info01	title	治療は迅速に!	Quick Treatment!
 mg04/screen/04ten_info01	intro	ケガをしているサリエルを\n治療してあげよう☆	Let's patch up\ninjured Sariel
 mg04/screen/04ten_info02	title	治療は迅速に!	Quick Treatment!

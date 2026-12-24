@@ -1,4 +1,4 @@
-"""gfx_ui_spr.py: Graphics generator for the 13 ui_spr sprite sheets (8bpp NCBR/NCGR + NCER).
+"""gfx_ui_spr.py: Graphics generator for the 14 ui_spr sprite sheets (8bpp NCBR/NCGR + NCER).
 
 Reads gfx/ui_spr.tsv and writes modified cells to gfx/out/ui_spr/<stem>/cNN.png.
 Unmodified cells (icons, frames, numbers, already-English labels) are skipped so
@@ -651,40 +651,59 @@ def _build_load_prt(texts: dict[str, str]) -> int:
 
 
 # ---------------------------------------------------------------------------
-# 5. adv/cell/adv_menu (5 cells: c00..c04)
+# 5. adv/cell/adv_menu (5 cells: c00..c04) & board/cell/brd_cha_01 (c69)
 # ---------------------------------------------------------------------------
 
-def _build_adv_menu(texts: dict[str, str]) -> int:
-    stem = "adv/cell/adv_menu"
-    # c00: 48x32 round mint/blue tab 'メニュー' -> 'Menu'
-    c00 = gfx.load_orig_cell(GROUP, stem, 0)
-    interior = _erode_opaque(c00, px=1)
-    rx, ry, rw, rh = 3, 10, 42, 18
+def _redraw_menu_tab_pill(orig: Image.Image, en: str, *, clear_top: int) -> Image.Image:
+    """Redraw the 40x24 mint/aqua 'メニュー' -> 'Menu' tab (used by adv_menu c00 and brd_cha_01 c69).
+
+    `clear_top` starts at y=6 for adv_menu c00 (no X icon) and y=8 for brd_cha_01 c69 (preserves green X icon y=0..7).
+    """
+    oa = np.array(orig.convert("RGBA"))
+    xs = np.nonzero(oa[..., 3] >= 128)[1]
+    x0 = int(xs.min()) if len(xs) else 0
+    bw = int(xs.max()) - x0 + 1 if len(xs) else orig.width
+    interior = _erode_opaque(orig, px=1)
+    rx, ry, rw, rh = x0 + 2, clear_top, bw - 4, 22 - clear_top
     sub_int = interior[ry : ry + rh, rx : rx + rw]
 
     def _menu_txt_mask(rgb: np.ndarray) -> np.ndarray:
         r, g, b = rgb[..., 0], rgb[..., 1], rgb[..., 2]
-        # Warm tan-brown outline (r > b + 10) or white fill inside mint button
-        warm_ol = (r - b > 10) & (g < 222)
-        white_txt = (r > 224) & (g > 224) & (b > 215)
-        return (warm_ol | white_txt) & sub_int
+        # Clean mint/aqua/lime button bg has g >= 200 and (g >= r + 15 or b >= 220 with r < 200)
+        is_bg = (g >= 200) & ((g >= r + 15) | ((b >= 220) & (r < 200)))
+        return (~is_bg) & sub_int
 
-    img00 = gfx.inpaint_mask(c00, (rx, ry, rw, rh), _menu_txt_mask, dilate=1, iters=140)
-    img00 = _keep_alpha(c00, img00)
-    img00 = gfx.draw_ttf_text(
-        img00,
-        (7, 11, 34, 14),
-        texts["menu"],
+    img = gfx.inpaint_mask(orig, (rx, ry, rw, rh), _menu_txt_mask, dilate=1, iters=160)
+    # On brd_cha_01 c69, prevent any brown bleed downward from the green X icon's bottom outline at y=7
+    if clear_top == 8:
+        arr = np.array(img)
+        row8 = arr[8, x0 + 10 : x0 + 30, :3].astype(int)
+        # Restore warm/brown pixels at y=8 inside the aqua gloss zone to clean aqua
+        bad8 = (row8[:, 0] > row8[:, 2] - 25) | (row8[:, 1] < 215)
+        arr[8, x0 + 10 : x0 + 30][bad8] = (148, 246, 255, 255)
+        img = Image.fromarray(arr, "RGBA")
+    img = _keep_alpha(orig, img)
+    img = gfx.draw_ttf_text(
+        img,
+        (x0 + 3, 9, bw - 6, 13),
+        en,
         font_key="narrow-b",
         size=13,
         fill=(255, 255, 255, 255),
-        stroke=(2, (180, 139, 106, 255)),
+        stroke=(1, (180, 139, 106, 255)),
         align="c",
         valign="m",
         aa=False,
         alpha_thresh=90,
     )
-    gfx.save_out_cell(GROUP, stem, 0, _keep_alpha(c00, img00))
+    return _keep_alpha(orig, img)
+
+
+def _build_adv_menu(texts: dict[str, str]) -> int:
+    stem = "adv/cell/adv_menu"
+    # c00: 48x32 (button art in 0..39 x 0..23) round mint/blue tab 'メニュー' -> 'Menu'
+    c00 = gfx.load_orig_cell(GROUP, stem, 0)
+    gfx.save_out_cell(GROUP, stem, 0, _redraw_menu_tab_pill(c00, texts["menu"], clear_top=6))
 
     # c01..c04: 56x24 purple dropdown items with crisp 11px pixel font in bottom band y=13..22
     for ci, key in [(1, "back"), (2, "next"), (3, "skip"), (4, "window")]:
@@ -700,6 +719,14 @@ def _build_adv_menu(texts: dict[str, str]) -> int:
         )
         gfx.save_out_cell(GROUP, stem, ci, _keep_alpha(orig, img))
     return 5
+
+
+def _build_brd_cha_01(texts: dict[str, str]) -> int:
+    stem = "board/cell/brd_cha_01"
+    # c69: 40x24 round mint/blue X-button Menu tab on the main board bottom screen
+    c69 = gfx.load_orig_cell(GROUP, stem, 69)
+    gfx.save_out_cell(GROUP, stem, 69, _redraw_menu_tab_pill(c69, texts["menu"], clear_top=8))
+    return 1
 
 
 # ---------------------------------------------------------------------------
@@ -785,18 +812,19 @@ def _build_config(texts: dict[str, str]) -> int:
 
     # c04..c07: 152x32 pink-blue buttons
     # c05/c06 unique overlay is x=32..119, y=8..23; c07 unique overlay is x=40..103, y=8..23!
+    # Keep c07 clear strictly inside x=40..103 while centering 'Back' at x=76 (matching c04..c06).
     btn_specs = [
-        (4, "qsave", (32, 8, 88, 16)),
-        (5, "options", (32, 8, 88, 16)),
-        (6, "to_title", (32, 8, 88, 16)),
-        (7, "back", (40, 8, 64, 16)),
+        (4, "qsave", (32, 8, 88, 16), (32, 8, 88, 16)),
+        (5, "options", (32, 8, 88, 16), (32, 8, 88, 16)),
+        (6, "to_title", (32, 8, 88, 16), (32, 8, 88, 16)),
+        (7, "back", (40, 8, 64, 16), (48, 8, 56, 16)),
     ]
-    for ci, key, rect in btn_specs:
+    for ci, key, clear_r, draw_r in btn_specs:
         orig = gfx.load_orig_cell(GROUP, stem, ci)
-        img = gfx.clear_rect(orig, rect, mode="vgrad")
+        img = gfx.clear_rect(orig, clear_r, mode="vgrad")
         img = gfx.draw_ttf_text(
             img,
-            rect,
+            draw_r,
             texts[key],
             font_key="display",
             size=15,
@@ -1035,6 +1063,7 @@ def _redraw_minigame_oval(
     *,
     size: int = 12,
     xscale: float = 1.0,
+    spacing: int = 0,
     erode_px: int = 2,
     alpha_thresh: int = 90,
 ) -> Image.Image:
@@ -1060,7 +1089,7 @@ def _redraw_minigame_oval(
         align="c",
         valign="m",
         xscale=xscale,
-        spacing=0,
+        spacing=spacing,
         pad=0,
         aa=False,
         alpha_thresh=alpha_thresh,
@@ -1107,17 +1136,17 @@ def _build_extra_minia_pt(texts: dict[str, str]) -> int:
 
     # c10..c15: 6 character minigame ovals
     mg_specs = [
-        # (cell, key, clear_rect, draw_rect, bg_fn, size, xscale, erode_px, thresh)
-        (10, "cast_off",    (32, 16, 54, 29), (33, 18, 51, 22), bg_tan,      14, 1.0,  2, 90),
-        (11, "tebasaki",    (30,  7, 56, 29), (32,  7, 52, 26), bg_magenta,  12, 1.0,  2, 118),
-        (12, "treatment",   (31,  7, 56, 29), (30,  7, 53, 26), bg_coral,    12, 0.96, 1, 90),
-        (13, "stretching",  (32,  7, 54, 29), (32,  7, 52, 26), bg_lavender, 12, 0.96, 2, 90),
-        (14, "dash_catch",  (35,  7, 59, 29), (40,  7, 52, 26), bg_cyan,     13, 1.0,  2, 90),
-        (15, "worth_money", (34, 15, 60, 30), (36, 16, 54, 26), bg_teal,     11, 1.0,  2, 90),
+        # (cell, key, clear_rect, draw_rect, bg_fn, size, xscale, spacing, erode_px, thresh)
+        (10, "cast_off",    (32, 16, 54, 29), (33, 18, 51, 22), bg_tan,      14, 1.0,   0, 2, 90),
+        (11, "tebasaki",    (30,  7, 56, 29), (30,  9, 51, 24), bg_magenta,  11, 0.96, -2, 2, 112),
+        (12, "treatment",   (31,  7, 56, 29), (30,  7, 53, 26), bg_coral,    12, 0.96,  0, 1, 90),
+        (13, "stretching",  (32,  7, 54, 29), (30,  9, 50, 24), bg_lavender, 11, 0.92, -2, 2, 90),
+        (14, "dash_catch",  (35,  7, 59, 29), (40,  7, 52, 26), bg_cyan,     13, 1.0,   0, 2, 90),
+        (15, "worth_money", (34, 15, 60, 30), (36, 16, 54, 26), bg_teal,     11, 1.0,   0, 2, 90),
     ]
-    for ci, key, cr, dr, bg_fn, sz, xs, ep, th in mg_specs:
+    for ci, key, cr, dr, bg_fn, sz, xs, sp, ep, th in mg_specs:
         orig = gfx.load_orig_cell(GROUP, stem, ci)
-        gfx.save_out_cell(GROUP, stem, ci, _redraw_minigame_oval(orig, cr, dr, texts[key], bg_fn, size=sz, xscale=xs, erode_px=ep, alpha_thresh=th))
+        gfx.save_out_cell(GROUP, stem, ci, _redraw_minigame_oval(orig, cr, dr, texts[key], bg_fn, size=sz, xscale=xs, spacing=sp, erode_px=ep, alpha_thresh=th))
         count += 1
     return count
 
@@ -1149,6 +1178,7 @@ def build() -> int:
     total += _build_adv_menu(texts["adv/cell/adv_menu"])
     total += _build_brd_sts_chr00(texts["board/cell/brd_sts_chr00"])
     total += _build_config(texts["board/cell/config"])
+    total += _build_brd_cha_01(texts["board/cell/brd_cha_01"])
     total += _build_crs_chr(texts["select/cell/crs_chr"])
     total += _build_eiga_chr(texts["select/cell/eiga_chr"])
     total += _build_sentaku_chr(texts["select/cell/sentaku_chr"])

@@ -45,13 +45,13 @@ def _redraw_plaque(
     font_size: int,
     xscale: float = 0.90,
 ) -> Image.Image:
-    """Clear 柔軟体操 on the vertical-gradient silver plaque and draw bold 'Stretching Exercises'."""
+    """Clear 柔軟体操 on the vertical-gradient silver plaque (including bottom stub rows) and draw bold title."""
     arr = np.array(img.convert("RGBA"))
     arr[y0:y1, clear_x0:clear_x1] = arr[y0:y1, clean_col : clean_col + 1]
     out = Image.fromarray(arr, "RGBA")
     out = gfx.draw_ttf_text(
         out,
-        (clear_x0, y0 + 2, clear_x1 - clear_x0, y1 - y0 - 4),
+        (clear_x0, y0 + 2, clear_x1 - clear_x0, (y1 - 2) - y0 - 4),
         title,
         font_key="impact",
         size=font_size,
@@ -78,18 +78,17 @@ def _redraw_info00(labels: dict[str, str]) -> Image.Image:
         return is_white | is_purple | is_ribbon_overlap
 
     img = gfx.inpaint_mask(img, (35, 13, 187, 17), _top_mask, dilate=1, iters=120)
-    hint_str = f"\u2190  {labels['top_hint']}  \u2192"
     img = gfx.draw_ttf_text(
         img,
-        (14, 14, 228, 16),
-        hint_str,
+        (16, 13, 224, 16),
+        labels["top_hint"],
         font_key="display",
-        size=12,
+        size=13,
         fill=(255, 255, 255, 255),
         stroke=(2, (123, 98, 156, 255)),
         align="c",
         valign="m",
-        xscale=0.96,
+        xscale=0.92,
         aa=False,
         alpha_thresh=90,
     )
@@ -140,10 +139,10 @@ def _redraw_info00(labels: dict[str, str]) -> Image.Image:
     img = gfx.inpaint_mask(img, (58, 167, 140, 21), _bot_mask, dilate=1, iters=120)
     img = gfx.draw_ttf_text(
         img,
-        (28, 168, 200, 19),
+        (40, 168, 176, 18),
         labels["bot_hint"],
-        font_key="display",
-        size=13,
+        font_key="display-eb",
+        size=15,
         fill=(255, 255, 255, 255),
         stroke=(2, (24, 131, 156, 255)),
         align="c",
@@ -163,7 +162,7 @@ def _redraw_info01(labels: dict[str, str]) -> Image.Image:
         clear_x0=39,
         clear_x1=217,
         y0=80,
-        y1=125,
+        y1=127,
         font_size=28,
         xscale=0.84,
     )
@@ -195,7 +194,7 @@ def _redraw_info02(labels: dict[str, str]) -> Image.Image:
         clear_x0=51,
         clear_x1=205,
         y0=20,
-        y1=59,
+        y1=61,
         font_size=24,
         xscale=0.82,
     )
@@ -275,7 +274,7 @@ def _redraw_info03(labels: dict[str, str]) -> Image.Image:
         clear_x0=51,
         clear_x1=205,
         y0=22,
-        y1=60,
+        y1=62,
         font_size=24,
         xscale=0.82,
     )
@@ -287,31 +286,31 @@ def _redraw_info03(labels: dict[str, str]) -> Image.Image:
     img = _clear_cyan_text(img, 140, 114, 156, 124)
 
     lines = labels["box_text"].split("\n")
-    # Draw lines 0..2 full width (x=140..220), lines 3..4 cleanly right of ponytail (x=154..220)
+    # Draw lines 0..2 strictly inside cyan inner margin (x=142..218), lines 3..4 right of ponytail (x=154..218)
     img = gfx.draw_ttf_text(
         img,
-        (140, 73, 81, 38),
+        (142, 74, 76, 36),
         "\n".join(lines[:3]),
         font_key="narrow-b",
-        size=11,
+        size=10,
         fill=CHARCOAL,
         align="l",
         valign="t",
-        xscale=0.92,
-        spacing=-3,
+        xscale=0.90,
+        spacing=-2,
         aa=True,
     )
     img = gfx.draw_ttf_text(
         img,
-        (154, 110, 67, 25),
+        (154, 109, 64, 24),
         "\n".join(lines[3:]),
         font_key="narrow-b",
-        size=11,
+        size=10,
         fill=CHARCOAL,
         align="l",
         valign="t",
-        xscale=0.95,
-        spacing=-3,
+        xscale=0.92,
+        spacing=-2,
         aa=True,
     )
 
@@ -453,7 +452,7 @@ def _redraw_bg_up(labels: dict[str, str]) -> Image.Image:
         clear_x0=37,
         clear_x1=220,
         y0=8,
-        y1=54,
+        y1=56,
         font_size=28,
         xscale=0.84,
     )
@@ -539,6 +538,7 @@ def _redraw_bg_up(labels: dict[str, str]) -> Image.Image:
 
     _clear_non_red_blue(141, 121, 174, 138, clear_red=False)   # この inside red oval
     _clear_non_red_blue(174, 121, 215, 138, clear_red=False)   # 部分で right of red oval
+    _clear_non_red_blue(138, 138, 176, 142, clear_red=False)   # stray gray specks just below red oval
     _clear_non_red_blue(176, 138, 215, 142, clear_red=True)    # top of red キープ! right of red oval
     _clear_non_red_blue(133, 141, 217, 155, clear_red=True)    # ゲージをキープ！ on line 2
     img = Image.fromarray(arr, "RGBA")
@@ -572,11 +572,11 @@ def _redraw_bg_up(labels: dict[str, str]) -> Image.Image:
     kw = "KEEP"
     rest = l2[len(kw) :].lstrip()
     f_cat = gfx.load_font("narrow-b", 11)
-    xs = 0.86
+    xs = 0.78
     w_kw = int(round(f_cat.getlength(kw) * xs))
     w_rest = int(round(f_cat.getlength(rest) * xs))
-    gap = 3
-    x_l2 = 177 - (w_kw + gap + w_rest) // 2
+    gap = 2
+    x_l2 = 176 - (w_kw + gap + w_rest) // 2
     img = gfx.draw_ttf_text(
         img,
         (x_l2, 142, w_kw + 4, 14),

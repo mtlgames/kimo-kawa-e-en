@@ -122,19 +122,18 @@ def _redraw_info00(labels: dict[str, str]) -> Image.Image:
 
     img = gfx.inpaint_mask(img, (35, 13, 187, 17), _top_text_mask, dilate=1, iters=120)
 
-    # Draw crisp arrows + English top hint using Baloo 2
-    hint_str = f"\u2190  {labels['top_hint']}  \u2192"
+    # Draw crisp arrows + English top hint using Baloo 2 (unified with mg00..02)
     img = gfx.draw_ttf_text(
         img,
-        (14, 14, 228, 16),
-        hint_str,
+        (16, 13, 224, 16),
+        labels["top_hint"],
         font_key="display",
-        size=12,
+        size=13,
         fill=(255, 255, 255, 255),
         stroke=(2, (123, 98, 156, 255)),
         align="c",
         valign="m",
-        xscale=0.96,
+        xscale=0.92,
         aa=False,
         alpha_thresh=90,
     )
@@ -190,10 +189,10 @@ def _redraw_info00(labels: dict[str, str]) -> Image.Image:
     img = gfx.inpaint_mask(img, (58, 167, 140, 21), _bot_text_mask, dilate=1, iters=120)
     img = gfx.draw_ttf_text(
         img,
-        (28, 168, 200, 19),
+        (40, 168, 176, 18),
         labels["bot_hint"],
-        font_key="display",
-        size=13,
+        font_key="display-eb",
+        size=15,
         fill=(255, 255, 255, 255),
         stroke=(2, (41, 139, 164, 255)),
         align="c",
@@ -236,7 +235,7 @@ def _redraw_info01(labels: dict[str, str]) -> Image.Image:
         alpha_thresh=90,
     )
 
-    # 3. 時の神 -> Time God (overlaps top of left brown blob at x=24..34, y=91..98 — preserve brown!)
+    # 3. 時の神 -> God of Time (overlaps top of left brown blob at x=24..34, y=91..98 — preserve brown!)
     def _purple_white_mask(rgb: np.ndarray) -> np.ndarray:
         r, g, b = rgb[..., 0], rgb[..., 1], rgb[..., 2]
         # Brown blob has R > B + 20 (around [156, 115, 106])
@@ -247,14 +246,16 @@ def _redraw_info01(labels: dict[str, str]) -> Image.Image:
     img = gfx.inpaint_mask(img, (25, 84, 38, 15), _purple_white_mask, dilate=1, iters=100)
     img = gfx.draw_ttf_text(
         img,
-        (26, 83, 44, 16),
+        (25, 82, 46, 15),
         labels["time_god"],
         font_key="narrow-b",
-        size=11,
+        size=10,
         fill=(255, 255, 255, 255),
         stroke=(1, PURPLE_OUTLINE),
         align="l",
         valign="m",
+        xscale=0.88,
+        pad=0,
         aa=False,
         alpha_thresh=90,
     )
@@ -275,8 +276,9 @@ def _redraw_info01(labels: dict[str, str]) -> Image.Image:
         alpha_thresh=90,
     )
 
-    # 5. Chibi Doris speech bubble: ・・・。 -> ...
+    # 5. Chibi Doris speech bubble: ・・・。 -> ... (also clear bottom-right '。' speck at x=155..160, y=97)
     img = gfx.clear_rect(img, (124, 87, 42, 10), mode="solid", color=(255, 255, 255))
+    img = gfx.clear_rect(img, (155, 97, 6, 1), mode="solid", color=(255, 255, 255))
     img = gfx.draw_ttf_text(
         img,
         (124, 84, 42, 14),

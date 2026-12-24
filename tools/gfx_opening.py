@@ -1,7 +1,8 @@
 """gfx_opening.py: Graphics generator for the 7 opening attract-reel character bio sprite sheets.
 
 Reads gfx/opening.tsv and writes gfx/out/opening/<stem>/cNN.png.
-All 7 sprite sheets share palette opening/cell/tx_00.NCLR (15-step sky-blue to white ramp).
+opening/cell/tx_00 uses opening/cell/tx_00.NCLR (sky-blue fill idx 2, white outline idx 14).
+opening/cell/tx01_* use opening/cell/tx_01.NCLR (pink fill idx 2, white outline idx 5).
 """
 import sys
 from pathlib import Path
@@ -12,16 +13,18 @@ sys.path.insert(0, str(ROOT / "tools"))
 import gfx  # noqa: E402
 
 GROUP = "opening"
-PAL_STEM = "opening/cell/tx_00"
+PAL_HEADER = "opening/cell/tx_00"
+PAL_BIO = "opening/cell/tx_01"
 TSV = ROOT / "gfx" / f"{GROUP}.tsv"
 
 FILL_BLUE = (82, 164, 222, 255)
+FILL_PINK = (255, 123, 180, 255)
 OUTLINE_WHITE = (255, 255, 255, 255)
 
 
 def _redraw_header(cell_idx: int, en: str) -> Image.Image:
     """Redraw opening/cell/tx_00 c00..c05 (Name / Race header cells)."""
-    orig = gfx.load_orig_cell(GROUP, "opening/cell/tx_00", cell_idx, pal_stem=PAL_STEM)
+    orig = gfx.load_orig_cell(GROUP, "opening/cell/tx_00", cell_idx, pal_stem=PAL_HEADER)
     w, h = orig.size
     img = Image.new("RGBA", (w, h), (0, 0, 0, 0))
 
@@ -86,7 +89,7 @@ def _redraw_header(cell_idx: int, en: str) -> Image.Image:
 
 def _redraw_bio(stem: str, en: str) -> Image.Image:
     """Redraw opening/cell/tx01_* c00 character bio paragraph sprites using crisp 11px pixel font."""
-    orig = gfx.load_orig_cell(GROUP, stem, 0, pal_stem=PAL_STEM)
+    orig = gfx.load_orig_cell(GROUP, stem, 0, pal_stem=PAL_BIO)
     w, h = orig.size
     img = Image.new("RGBA", (w, h), (0, 0, 0, 0))
     nlines = len(en.split("\n"))
@@ -100,7 +103,7 @@ def _redraw_bio(stem: str, en: str) -> Image.Image:
         img,
         (1, 0, w - 2, h),
         en,
-        fill=FILL_BLUE,
+        fill=FILL_PINK,
         outline=OUTLINE_WHITE,
         align="l",
         valign="m",

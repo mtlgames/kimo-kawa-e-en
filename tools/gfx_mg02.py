@@ -208,11 +208,11 @@ def _redraw_info02(labels: dict[str, str]) -> Image.Image:
         valign="m",
     )
 
-    # 3. Bottom cream-yellow box interior (x=45..216, y=152..175)
-    img = gfx.clear_rect(img, (45, 152, 172, 23), mode="solid", color=(246, 230, 172))
+    # 3. Bottom cream-yellow box interior (strictly inside orange border x=44..211, y=152..175)
+    img = gfx.clear_rect(img, (46, 153, 164, 21), mode="solid", color=(246, 230, 172))
     img = gfx.draw_pixel_text(
         img,
-        (46, 152, 170, 23),
+        (46, 152, 164, 23),
         labels["box"],
         fill=(82, 32, 32, 255),
         align="c",
@@ -256,11 +256,11 @@ def _redraw_info03(labels: dict[str, str]) -> Image.Image:
         fill=(65, 24, 24, 255), outline=(230, 238, 230, 255), align="c", valign="m",
     )
 
-    # 3. Bottom cream-yellow box interior (x=45..216, y=152..175)
-    img = gfx.clear_rect(img, (45, 152, 172, 23), mode="solid", color=(246, 230, 172))
+    # 3. Bottom cream-yellow box interior (strictly inside orange border x=44..211, y=152..175)
+    img = gfx.clear_rect(img, (46, 153, 164, 21), mode="solid", color=(246, 230, 172))
     img = gfx.draw_pixel_text(
         img,
-        (46, 152, 170, 23),
+        (46, 152, 164, 23),
         labels["box"],
         fill=(82, 32, 32, 255),
         align="c",

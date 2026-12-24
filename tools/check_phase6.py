@@ -4,7 +4,7 @@ Verifies every Phase 6 done-when criterion from SKILL.md:
   1. tools/batches.py lint (all 9,863 entries translated, 0 width/encoding/glossary/honorific/stub errors)
   2. tools/export_boxes.py --check (boxes.py width gate + exact VWF pixel/line/byte budgets)
   3. $SKILL/scripts/qa_gate.py check work/qa/story/manifest.tsv work/qa/story/verdicts (11/11 chapters ok)
-  4. tools/gfx.py --check (all 124 BG screens + 33 Sprite sheets across 82 in-scope rows present & lossless importable)
+  4. tools/gfx.py --check (all 124 BG screens + 34 Sprite sheets across 83 in-scope rows present & lossless importable)
   5. tools/check.py (full pytest suite + batches.py check)
 """
 import subprocess

@@ -97,18 +97,17 @@ def _redraw_info00(labels: dict[str, str]) -> Image.Image:
         return is_white | is_purple | is_edge
 
     img = gfx.inpaint_mask(img, (35, 13, 187, 17), _top_mask, dilate=1, iters=120)
-    hint_str = f"\u2190  {labels['top_hint']}  \u2192"
     img = gfx.draw_ttf_text(
         img,
-        (14, 14, 228, 16),
-        hint_str,
+        (16, 13, 224, 16),
+        labels["top_hint"],
         font_key="display",
-        size=12,
+        size=13,
         fill=(255, 255, 255, 255),
         stroke=(2, (123, 98, 156, 255)),
         align="c",
         valign="m",
-        xscale=0.96,
+        xscale=0.92,
         aa=False,
         alpha_thresh=90,
     )
@@ -158,10 +157,10 @@ def _redraw_info00(labels: dict[str, str]) -> Image.Image:
     img = gfx.inpaint_mask(img, (58, 167, 140, 21), _bot_mask, dilate=1, iters=120)
     img = gfx.draw_ttf_text(
         img,
-        (28, 168, 200, 19),
+        (40, 168, 176, 18),
         labels["bot_hint"],
-        font_key="display",
-        size=13,
+        font_key="display-eb",
+        size=15,
         fill=(255, 255, 255, 255),
         stroke=(2, (41, 139, 164, 255)),
         align="c",

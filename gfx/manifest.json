@@ -1282,7 +1282,7 @@
    "group": "opening",
    "stem": "opening/cell/tx01_bbg",
    "ext": ".NCBR",
-   "pal": "opening/cell/tx_00",
+   "pal": "opening/cell/tx_01",
    "dups": [],
    "ncells": 1
   },
@@ -1290,7 +1290,7 @@
    "group": "opening",
    "stem": "opening/cell/tx01_gul",
    "ext": ".NCBR",
-   "pal": "opening/cell/tx_00",
+   "pal": "opening/cell/tx_01",
    "dups": [],
    "ncells": 1
   },
@@ -1298,7 +1298,7 @@
    "group": "opening",
    "stem": "opening/cell/tx01_kbs",
    "ext": ".NCBR",
-   "pal": "opening/cell/tx_00",
+   "pal": "opening/cell/tx_01",
    "dups": [],
    "ncells": 1
   },
@@ -1306,7 +1306,7 @@
    "group": "opening",
    "stem": "opening/cell/tx01_ojm",
    "ext": ".NCBR",
-   "pal": "opening/cell/tx_00",
+   "pal": "opening/cell/tx_01",
    "dups": [],
    "ncells": 1
   },
@@ -1314,7 +1314,7 @@
    "group": "opening",
    "stem": "opening/cell/tx01_pet",
    "ext": ".NCBR",
-   "pal": "opening/cell/tx_00",
+   "pal": "opening/cell/tx_01",
    "dups": [],
    "ncells": 1
   },
@@ -1322,7 +1322,7 @@
    "group": "opening",
    "stem": "opening/cell/tx01_tns",
    "ext": ".NCBR",
-   "pal": "opening/cell/tx_00",
+   "pal": "opening/cell/tx_01",
    "dups": [],
    "ncells": 1
   },
@@ -1365,6 +1365,14 @@
    "pal": "board/cell/config",
    "dups": [],
    "ncells": 17
+  },
+  {
+   "group": "ui_spr",
+   "stem": "board/cell/brd_cha_01",
+   "ext": ".NCBR",
+   "pal": "board/cell/brd_cha_01",
+   "dups": [],
+   "ncells": 70
   },
   {
    "group": "ui_spr",

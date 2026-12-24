@@ -66,6 +66,7 @@ board/cell/config	c06	to_title	タイトルへ	To Title
 board/cell/config	c07	back	もどる	Back
 board/cell/config	c09	yes	はい	Yes
 board/cell/config	c10	no	いいえ	No
+board/cell/brd_cha_01	c69	menu	メニュー	Menu
 select/cell/crs_chr	c00	course_select	コース選択	Course Select
 select/cell/crs_chr	c01	remedial	学校補習	Remedial Classes
 select/cell/crs_chr	c02	overseas	海外旅行	Overseas Trip

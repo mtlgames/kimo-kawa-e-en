@@ -1,11 +1,11 @@
 stem	label	jp	en
-mg03/screen/03cst_info00	top_hint	←十字ボタンでせつめいページ送り→	Use D-Pad to flip pages
+mg03/screen/03cst_info00	top_hint	←十字ボタンでせつめいページ送り→	← D-Pad: Flip How to Play pages →
 mg03/screen/03cst_info00	btn_info	せつめい	How to Play
 mg03/screen/03cst_info00	btn_start	はじめる	Start
-mg03/screen/03cst_info00	bot_hint	Aボタンではじめるよ。	Press the A Button to start.
+mg03/screen/03cst_info00	bot_hint	Aボタンではじめるよ。	Press A to start!
 mg03/screen/03cst_info01	time_limit	制限時間。	Time limit.
 mg03/screen/03cst_info01	sec	秒	sec
-mg03/screen/03cst_info01	time_god	時の神	Time God
+mg03/screen/03cst_info01	time_god	時の神	God of Time
 mg03/screen/03cst_info01	dont_run_out	無くなるとやばい	Don't let it run out!
 mg03/screen/03cst_info01	dots	・・・。	...
 mg03/screen/03cst_info01	doris	どりす	Doris

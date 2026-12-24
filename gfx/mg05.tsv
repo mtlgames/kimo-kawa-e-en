@@ -1,8 +1,8 @@
 stem	label	jp	en
-mg05/screen/05str_info00	top_hint	←十字ボタンでせつめいページ送り→	Use D-Pad to flip pages
+mg05/screen/05str_info00	top_hint	←十字ボタンでせつめいページ送り→	← D-Pad: Flip How to Play pages →
 mg05/screen/05str_info00	btn_info	せつめい	How to Play
 mg05/screen/05str_info00	btn_start	はじめる	Start
-mg05/screen/05str_info00	bot_hint	Aボタンではじめるよ。	Press the A Button to start.
+mg05/screen/05str_info00	bot_hint	Aボタンではじめるよ。	Press A to start!
 mg05/screen/05str_info01	title	柔軟体操	Stretching Exercises
 mg05/screen/05str_info02	title	柔軟体操	Stretching Exercises
 mg05/screen/05str_info02	box_top	タッチペン連打で\n柔軟度の負担ゲージ\n上昇します。	Tap fast with the\nstylus to raise the\nStrain Gauge.
