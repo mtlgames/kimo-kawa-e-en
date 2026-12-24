@@ -4,10 +4,11 @@ Modes:
   - `--identity`: unpack and repack NitroFS, all 352 script/*.bin files, LC12.NFTR, and ARM9
     speaker table with zero edits and verify byte-identical output against the original dump.
   - Default build (`--lang en`): apply proportional ASCII font (fonts/vwf_11px.png -> LC12.NFTR),
-    verified ARM9 engine patches (tools/arm9_patch.py), and insert translated strings from
-    script/speakers.json and script/adv/*.json (keeping original bytes for empty/keep entries).
+    verified ARM9 engine patches (tools/arm9_patch.py), insert translated strings from
+    script/speakers.json and script/adv/*.json, and re-import all 124 BG + 34 SPR redrawn
+    graphics from gfx/out/ (pass `--no-gfx` to skip graphics re-import).
   - `--marker`: replace every translatable string with a box-id marker string (Phase 5 engine spike
-    and leftover-Japanese detection).
+    and leftover-Japanese detection; skips graphics unless `--gfx` is passed).
   - `--qa ID=TEXT` (repeatable): override specific string IDs with literal text (use \\n for line
     breaks) for width-gate pixel rulers and the glyph torture test.
 """
@@ -99,19 +100,19 @@ def _encode_text(table: tbl.Table, text: str, entry_id: str) -> bytes:
     return raw
 
 
-def build_rom(
+def build_rom_with_meta(
     orig: bytes,
     *,
     identity: bool = False,
     lang: str = "en",
     marker: bool = False,
-    with_gfx: bool = False,
+    with_gfx: bool | None = None,
     qa_overrides: dict[str, str] | None = None,
     script_dir: Path = SCRIPT_DIR,
     tbl_dir: Path = TBL_DIR,
     font_sheet: Path = font_en.FONT_PNG,
-) -> bytes:
-    """Unpack, optionally patch/translate, and repack the NDS ROM image."""
+) -> tuple[bytes, dict]:
+    """Unpack, optionally patch/translate, and repack the NDS ROM image, returning (bytes, build_meta)."""
     rom = ndspy.rom.NintendoDSRom(orig)
 
     if identity:
@@ -123,11 +124,13 @@ def build_rom(
         rom.files[font_fid] = nftr.pack(font)
         speakers = arm9_text.unpack_speakers(rom.arm9, base=rom.arm9RamAddress)
         rom.arm9 = arm9_text.pack_speakers_inplace(rom.arm9, speakers, base=rom.arm9RamAddress)
-        return ndsrom.save(rom, orig)
+        return ndsrom.save(rom, orig), {"arm9_writes": [], "changed_nitro_files": set(), "counts": {}}
 
+    do_gfx = (not marker) if with_gfx is None else bool(with_gfx)
     overrides = dict(qa_overrides or {})
     target_tbl_path = tbl_dir / f"{lang}.tbl"
     en_table = tbl.Table.load(target_tbl_path)
+    changed_nitro_files: set[str] = set()
 
     # 1. Patch LC12.NFTR with proportional ASCII glyphs
     font_fid = rom.filenames.idOf("LC12.NFTR")
@@ -135,43 +138,62 @@ def build_rom(
     font = font_en.patch_nftr(font, sheet_path=font_sheet)
     widths = font_en.char_widths(font)
     rom.files[font_fid] = nftr.pack(font)
+    changed_nitro_files.add("LC12.NFTR")
 
     # 2. Load script JSONs
     speakers_doc, adv_docs = _load_script_jsons(script_dir)
 
-    # 3. Apply ARM9 engine patches + speaker names
-    patched_arm9, _writes = arm9_patch.apply_patches(rom.arm9, base=rom.arm9RamAddress)
+    # 3. Apply ARM9 engine patches + speaker names (recording exact writes for romdiff.py)
+    orig_arm9 = bytes(rom.arm9)
+    patched_arm9, patch_writes = arm9_patch.apply_patches(orig_arm9, base=rom.arm9RamAddress)
     spk_table = arm9_text.unpack_speakers(patched_arm9, base=rom.arm9RamAddress)
     spk_entries = speakers_doc["entries"]
     if len(spk_entries) != arm9_text.SPEAKER_COUNT:
         raise ValueError(f"speakers.json has {len(spk_entries)} entries, expected {arm9_text.SPEAKER_COUNT}")
 
     new_spk_raws = list(spk_table.entries)
+    spk_written = 0
+    spk_expected = 0
     for e in spk_entries:
         idx = e["index"]
         eid = e["id"]
         if eid in overrides:
             new_spk_raws[idx] = _encode_text(en_table, overrides[eid], eid)
+            spk_written += 1
+            spk_expected += 1
         elif e.get("status") == "keep":
             continue
         elif marker:
             new_spk_raws[idx] = _encode_text(en_table, make_marker(e, widths), eid)
+            spk_written += 1
+            spk_expected += 1
         else:
             tr = e.get(lang, "")
             if tr:
+                spk_expected += 1
                 new_spk_raws[idx] = _encode_text(en_table, tr, eid)
+                spk_written += 1
+
+    if spk_written != spk_expected:
+        raise ValueError(f"speaker write count mismatch: {spk_written} != {spk_expected}")
 
     spk_table.entries = new_spk_raws
-    rom.arm9 = arm9_text.pack_speakers_auto(patched_arm9, spk_table, base=rom.arm9RamAddress)
+    rom.arm9, spk_writes = arm9_text.pack_speakers_auto_with_writes(
+        patched_arm9, spk_table, base=rom.arm9RamAddress, orig_arm9=orig_arm9
+    )
+    arm9_writes = patch_writes + spk_writes
 
     # 4. Insert script/*.bin dialogue and choices (recomputing all relative jumps)
     written_docs = 0
+    script_entries_written = 0
+    script_entries_expected = 0
     for nitro_path, fid in scriptbin.iter_script_files(rom):
         stem = nitro_path[len("script/") : -4]
         sf = scriptbin.unpack(rom.files[fid])
         doc = adv_docs.get(stem)
         if doc is not None:
             written_docs += 1
+            changed_nitro_files.add(nitro_path)
             for e in doc["entries"]:
                 eid = e["id"]
                 cmd = sf.commands[e["cmd_idx"]]
@@ -183,20 +205,30 @@ def build_rom(
                 if eid in overrides:
                     raw = _encode_text(en_table, overrides[eid], eid)
                     cmd.set_text_bytes(raw)
+                    script_entries_written += 1
+                    script_entries_expected += 1
                 elif e.get("status") == "keep":
                     continue
                 elif marker:
                     raw = _encode_text(en_table, make_marker(e, widths), eid)
                     cmd.set_text_bytes(raw)
+                    script_entries_written += 1
+                    script_entries_expected += 1
                 else:
                     tr = e.get(lang, "")
                     if tr:
+                        script_entries_expected += 1
                         raw = _encode_text(en_table, tr, eid)
                         cmd.set_text_bytes(raw)
+                        script_entries_written += 1
         rom.files[fid] = scriptbin.pack(sf)
 
     if written_docs != len(adv_docs):
         raise ValueError(f"wrote {written_docs} script JSONs, expected {len(adv_docs)}")
+    if script_entries_written != script_entries_expected:
+        raise ValueError(
+            f"script entry write count mismatch: {script_entries_written} != {script_entries_expected}"
+        )
 
     # Verify all --qa override IDs actually matched an entry
     all_ids = {e["id"] for e in spk_entries}
@@ -206,10 +238,53 @@ def build_rom(
     if unknown_qa:
         raise ValueError(f"unknown --qa override id(s): {', '.join(unknown_qa)}")
 
-    if with_gfx:
-        gfx.apply_to_rom(rom)
+    # 5. Re-import redrawn graphics (default on for non-marker builds)
+    gfx_files: set[str] = set()
+    if do_gfx:
+        gfx_files = gfx.apply_to_rom(rom, strict=True)
+        changed_nitro_files |= gfx_files
 
-    return ndsrom.save(rom, orig)
+    rebuilt = ndsrom.save(rom, orig)
+    meta = {
+        "arm9_writes": arm9_writes,
+        "changed_nitro_files": changed_nitro_files,
+        "counts": {
+            "speakers_written": spk_written,
+            "speakers_expected": spk_expected,
+            "scripts_written": written_docs,
+            "script_entries_written": script_entries_written,
+            "script_entries_expected": script_entries_expected,
+            "gfx_files_written": len(gfx_files),
+        },
+    }
+    return rebuilt, meta
+
+
+def build_rom(
+    orig: bytes,
+    *,
+    identity: bool = False,
+    lang: str = "en",
+    marker: bool = False,
+    with_gfx: bool | None = None,
+    qa_overrides: dict[str, str] | None = None,
+    script_dir: Path = SCRIPT_DIR,
+    tbl_dir: Path = TBL_DIR,
+    font_sheet: Path = font_en.FONT_PNG,
+) -> bytes:
+    """Unpack, optionally patch/translate, and repack the NDS ROM image."""
+    rebuilt, _meta = build_rom_with_meta(
+        orig,
+        identity=identity,
+        lang=lang,
+        marker=marker,
+        with_gfx=with_gfx,
+        qa_overrides=qa_overrides,
+        script_dir=script_dir,
+        tbl_dir=tbl_dir,
+        font_sheet=font_sheet,
+    )
+    return rebuilt
 
 
 def parse_qa_args(items: list[str] | None) -> dict[str, str]:
@@ -233,7 +308,7 @@ def build(
     identity: bool = False,
     lang: str = "en",
     marker: bool = False,
-    with_gfx: bool = False,
+    with_gfx: bool | None = None,
     qa_overrides: dict[str, str] | None = None,
 ) -> Path:
     check_rom.check()
@@ -252,7 +327,9 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--identity", action="store_true", help="Unpack and repack with no edits and verify byte-identical output.")
     ap.add_argument("--lang", default="en", help="Target language code (default: en).")
     ap.add_argument("--marker", action="store_true", help="Build a Phase 5 marker ROM with [id] placeholders.")
-    ap.add_argument("--gfx", action="store_true", help="Re-import redrawn graphics from gfx/out/ into NitroFS.")
+    g_gfx = ap.add_mutually_exclusive_group()
+    g_gfx.add_argument("--gfx", action="store_true", help="Explicitly enable graphics re-import (default for non-marker builds).")
+    g_gfx.add_argument("--no-gfx", action="store_true", help="Skip graphics re-import (text/font/code only).")
     ap.add_argument("--qa", action="append", metavar="ID=TEXT", help="Override a specific string ID (repeatable).")
     ap.add_argument("-o", "--out", type=Path, default=None, help="Output ROM path.")
     args = ap.parse_args(argv)
@@ -272,8 +349,9 @@ def main(argv: list[str] | None = None) -> int:
         print("identical")
         return 0
 
+    with_gfx: bool | None = True if args.gfx else (False if args.no_gfx else None)
     qa_map = parse_qa_args(args.qa)
-    path = build(out=args.out, identity=False, lang=args.lang, marker=args.marker, with_gfx=args.gfx, qa_overrides=qa_map)
+    path = build(out=args.out, identity=False, lang=args.lang, marker=args.marker, with_gfx=with_gfx, qa_overrides=qa_map)
     print(path)
     return 0
 

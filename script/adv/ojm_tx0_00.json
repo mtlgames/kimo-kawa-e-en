@@ -210,7 +210,7 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 28,
    "jp": "それじゃ、いただきま……ん？",
-   "en": "All right, thanks for the food... Huh?",
+   "en": "All right, thanks for the-- ...Huh?",
    "status": "done",
    "notes": ""
   },
@@ -587,7 +587,7 @@
    "speaker": "姶良（あいら）",
    "orig_len": 88,
    "jp": "いいからいいから！　このそばを\\n沢山茹でた茹で汁には、そば粉の\\n養分がたっぷり入ってるのよ",
-   "en": "Oh, hush! The water from boiling\\nall these noodles is packed\\nwith buckwheat nutrients!",
+   "en": "Oh, hush! The water from boiling\\nthis soba so thoroughly is packed\\nwith buckwheat nutrients!",
    "status": "done",
    "notes": ""
   },
@@ -601,7 +601,7 @@
    "speaker": "姶良（あいら）",
    "orig_len": 56,
    "jp": "だから今日のお昼は\\nざるそばじゃなくて\\n蕎麦湯！ってことで",
-   "en": "So today's lunch isn't zaru\\nsoba, it's soba-yu! End of story!",
+   "en": "So today's lunch isn't cold\\nsoba, it's soba-yu! End of story!",
    "status": "done",
    "notes": ""
   },
@@ -615,7 +615,7 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 16,
    "jp": "なんだかなあ……",
-   "en": "What is going on here...",
+   "en": "Man, I don't even know anymore...",
    "status": "done",
    "notes": ""
   }

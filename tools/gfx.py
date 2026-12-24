@@ -519,14 +519,40 @@ def check_all(rom_path: Path = DUMP) -> int:
     return 1 if (missing or errors) else 0
 
 
-def apply_to_rom(rom) -> int:
-    """Re-import all present gfx/out/ PNGs (and their documented duplicates) into `rom`. Returns asset count."""
+def expected_nitro_files() -> set[str]:
+    """Return the exact set of NitroFS file paths written by apply_to_rom()."""
     manifest = load_manifest()
-    count = 0
+    files: set[str] = set()
+    for item in manifest["bg"]:
+        for s in (item["stem"], *item["dups"]):
+            files.add(s + ".NCGR")
+            files.add(s + ".NSCR")
+    for item in manifest["spr"]:
+        ext = item["ext"]
+        for s in (item["stem"], *item["dups"]):
+            files.add(s + ext)
+            files.add(s + ".NCER")
+    return files
+
+
+def apply_to_rom(rom, *, strict: bool = True) -> set[str]:
+    """Re-import all gfx/out/ PNGs (and their documented duplicates) into `rom`.
+
+    When `strict=True`, raises FileNotFoundError if any asset listed in `gfx/manifest.json`
+    is missing from `gfx/out/`, ensuring no graphics table is silently skipped.
+    Returns the set of modified NitroFS file paths.
+    """
+    manifest = load_manifest()
+    touched: set[str] = set()
+    bg_count = 0
+    spr_count = 0
+
     for item in manifest["bg"]:
         grp, stem, pal, dups = item["group"], item["stem"], item["pal"], item["dups"]
         out_p = GFX_OUT / grp / (stem.replace("/", "__") + ".png")
         if not out_p.exists():
+            if strict:
+                raise FileNotFoundError(f"missing redrawn BG graphic: {out_p}")
             continue
         img = Image.open(out_p).convert("RGBA")
         nclr = rom.files[rom.filenames.idOf(pal + ".NCLR")]
@@ -536,18 +562,22 @@ def apply_to_rom(rom) -> int:
         new_ncgr, new_nscr = ng.import_bg(nclr, rom.files[ncgr_fid], rom.files[nscr_fid], img, transparent_zero=t0)
         rom.files[ncgr_fid] = new_ncgr
         rom.files[nscr_fid] = new_nscr
+        touched.add(stem + ".NCGR")
+        touched.add(stem + ".NSCR")
         for d in dups:
             rom.files[rom.filenames.idOf(d + ".NCGR")] = new_ncgr
             rom.files[rom.filenames.idOf(d + ".NSCR")] = new_nscr
-        count += 1
+            touched.add(d + ".NCGR")
+            touched.add(d + ".NSCR")
+        bg_count += 1
 
     for item in manifest["spr"]:
         grp, stem, ext, pal, dups = item["group"], item["stem"], item["ext"], item["pal"], item["dups"]
         cdir = GFX_OUT / grp / stem.replace("/", "__")
-        if not cdir.is_dir():
-            continue
-        cell_files = sorted(cdir.glob("c[0-9][0-9].png"))
+        cell_files = sorted(cdir.glob("c[0-9][0-9].png")) if cdir.is_dir() else []
         if not cell_files:
+            if strict:
+                raise FileNotFoundError(f"missing redrawn SPR graphic cells: {cdir}")
             continue
         edits = {int(p.stem[1:]): Image.open(p).convert("RGBA") for p in cell_files}
         nclr = rom.files[rom.filenames.idOf(pal + ".NCLR")]
@@ -556,11 +586,20 @@ def apply_to_rom(rom) -> int:
         new_ncbr, new_ncer = ng.import_cells(nclr, rom.files[ncbr_fid], rom.files[ncer_fid], edits)
         rom.files[ncbr_fid] = new_ncbr
         rom.files[ncer_fid] = new_ncer
+        touched.add(stem + ext)
+        touched.add(stem + ".NCER")
         for d in dups:
             rom.files[rom.filenames.idOf(d + ext)] = new_ncbr
             rom.files[rom.filenames.idOf(d + ".NCER")] = new_ncer
-        count += 1
-    return count
+            touched.add(d + ext)
+            touched.add(d + ".NCER")
+        spr_count += 1
+
+    if strict and (bg_count != len(manifest["bg"]) or spr_count != len(manifest["spr"])):
+        raise ValueError(
+            f"gfx import mismatch: wrote {bg_count}/{len(manifest['bg'])} BG, {spr_count}/{len(manifest['spr'])} SPR"
+        )
+    return touched
 
 
 def main(argv: list[str] | None = None) -> int:

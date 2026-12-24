@@ -89,15 +89,31 @@ def pack_speakers_inplace(arm9: bytes, table: SpeakerTable, base: int = ARM9_RAM
     return bytes(out)
 
 
-def pack_speakers_auto(arm9: bytes, table: SpeakerTable, base: int = ARM9_RAM_BASE) -> bytes:
+def pack_speakers_auto_with_writes(
+    arm9: bytes,
+    table: SpeakerTable,
+    base: int = ARM9_RAM_BASE,
+    *,
+    orig_arm9: bytes | None = None,
+) -> tuple[bytes, list[tuple[int, bytes, bytes, str]]]:
     """Pack speaker strings in-place if they fit in the original 432B pool, else append a 3rd autoload block.
 
-    When relocating to 0x020A0480, zeros the vacated 432B original pool so leftover-Japanese scans stay clean.
+    Returns (new_arm9, writes) where each write record is (arm9_off, expected_orig_bytes, new_bytes, label)
+    suitable for `romdiff.check(orig_arm9, new_arm9, [], writes)`.
     """
     if len(table.entries) != SPEAKER_COUNT:
         raise ValueError(f"expected {SPEAKER_COUNT} speaker entries, got {len(table.entries)}")
     if sorted(table.pool_order) != list(range(SPEAKER_COUNT)):
         raise ValueError("pool_order must be a permutation of 0..44")
+
+    ref = orig_arm9 if orig_arm9 is not None else arm9
+    writes: list[tuple[int, bytes, bytes, str]] = []
+
+    def _orig_slice(off: int, n: int) -> bytes:
+        chunk = ref[off : off + n]
+        if len(chunk) < n:
+            chunk = chunk + b"\xff" * (n - len(chunk))
+        return chunk
 
     pool = bytearray()
     rel_offs = [0] * SPEAKER_COUNT
@@ -112,8 +128,13 @@ def pack_speakers_auto(arm9: bytes, table: SpeakerTable, base: int = ARM9_RAM_BA
             pool.append(0)
 
     pool_cap = SPEAKER_POOL_END_VA - SPEAKER_POOL_START_VA
+    tbl_off = SPEAKER_TABLE_VA - base
+    orig_pool_off = SPEAKER_POOL_START_VA - base
     if len(pool) <= pool_cap:
-        return pack_speakers_inplace(arm9, table, base=base)
+        res = pack_speakers_inplace(arm9, table, base=base)
+        writes.append((tbl_off, _orig_slice(tbl_off, 4 * SPEAKER_COUNT), res[tbl_off : tbl_off + 4 * SPEAKER_COUNT], "speaker_ptr_table"))
+        writes.append((orig_pool_off, _orig_slice(orig_pool_off, pool_cap), res[orig_pool_off : orig_pool_off + pool_cap], "speaker_pool_inplace"))
+        return res, writes
 
     # Relocate to a 3rd resident autoload block at 0x020A0480 (32-byte aligned for cacheline safety).
     mp_off = MODULE_PARAMS_VA - base
@@ -140,18 +161,39 @@ def pack_speakers_auto(arm9: bytes, table: SpeakerTable, base: int = ARM9_RAM_BA
     new_al_list_end_va = new_al_list_va + len(orig_al_entries) + len(new_al_entry)
 
     out = bytearray(arm9[:al_list_off])
-    out.extend(pool)
-    out.extend(orig_al_entries)
-    out.extend(new_al_entry)
+    tail = bytes(pool) + orig_al_entries + new_al_entry
+    out.extend(tail)
 
     # Update module params (keep bss_end = ORIG_ARENA_LO_VA so crt0 does NOT zero our autoload block!)
-    struct.pack_into("<2I", out, mp_off, new_al_list_va, new_al_list_end_va)
+    mp_new = struct.pack("<2I", new_al_list_va, new_al_list_end_va)
+    out[mp_off : mp_off + 8] = mp_new
+    writes.append((mp_off, _orig_slice(mp_off, 8), mp_new, "module_params_autoload_ptrs"))
+
     # Raise OS_GetInitArenaLo so the heap starts above our relocated speaker pool
-    struct.pack_into("<I", out, arena_off, new_arena_lo)
+    arena_new = struct.pack("<I", new_arena_lo)
+    out[arena_off : arena_off + 4] = arena_new
+    writes.append((arena_off, _orig_slice(arena_off, 4), arena_new, "arena_lo_literal"))
+
     # Zero the vacated original 432B speaker pool
-    orig_pool_off = SPEAKER_POOL_START_VA - base
-    out[orig_pool_off : orig_pool_off + pool_cap] = b"\x00" * pool_cap
+    zero_pool = b"\x00" * pool_cap
+    out[orig_pool_off : orig_pool_off + pool_cap] = zero_pool
+    writes.append((orig_pool_off, _orig_slice(orig_pool_off, pool_cap), zero_pool, "vacated_speaker_pool_zeroed"))
+
     # Repoint all 45 speaker table entries
     ptrs = [dest_va + rel_offs[i] for i in range(SPEAKER_COUNT)]
-    struct.pack_into(f"<{SPEAKER_COUNT}I", out, SPEAKER_TABLE_VA - base, *ptrs)
-    return bytes(out)
+    ptrs_new = struct.pack(f"<{SPEAKER_COUNT}I", *ptrs)
+    out[tbl_off : tbl_off + len(ptrs_new)] = ptrs_new
+    writes.append((tbl_off, _orig_slice(tbl_off, len(ptrs_new)), ptrs_new, "speaker_ptr_table"))
+
+    # Appended 3rd autoload block + relocated autoload list
+    writes.append((al_list_off, _orig_slice(al_list_off, len(tail)), tail, "speaker_autoload_block"))
+    return bytes(out), writes
+
+
+def pack_speakers_auto(arm9: bytes, table: SpeakerTable, base: int = ARM9_RAM_BASE) -> bytes:
+    """Pack speaker strings in-place if they fit in the original 432B pool, else append a 3rd autoload block.
+
+    When relocating to 0x020A0480, zeros the vacated 432B original pool so leftover-Japanese scans stay clean.
+    """
+    res, _writes = pack_speakers_auto_with_writes(arm9, table, base=base)
+    return res

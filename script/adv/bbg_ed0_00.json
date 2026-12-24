@@ -322,7 +322,7 @@
    "speaker": "男",
    "orig_len": 52,
    "jp": "！　あの坊主、\\nはにぃちゃんの家の\\nカギを持ってるぞ！",
-   "en": "! That brat has the key\\nto Honey-chan's house!",
+   "en": "Wait--! That brat has the\\nkey to Honey-chan's house!",
    "status": "done",
    "notes": ""
   },
@@ -1638,7 +1638,7 @@
    "speaker": "珊瑚（さんご）",
    "orig_len": 84,
    "jp": "うちに伝わる家宝のペンダント。\\n珊瑚、姶良にひどいことしちゃった\\nから……これ、あげる",
-   "en": "It's a family heirloom pendant passed\\ndown in my home. Sango did something\\nawful to you, Aira, so... take it.",
+   "en": "It's an heirloom pendant from\\nSango's family. Sango did something\\nawful to you, Aira, so... take it.",
    "status": "done",
    "notes": ""
   },
@@ -2240,7 +2240,7 @@
    "speaker": "聖羅（せいら）",
    "orig_len": 62,
    "jp": "今日は海夢の退院祝いと、\\n新しい家族の誕生日記念\\nってことだから",
-   "en": "Today's to celebrate Kaimu getting\\nout of the hospital, plus the\\nbirthday of our new family, so...",
+   "en": "Today's to celebrate Kaimu\\ngetting out of the hospital, plus\\nthe birth of our new family, so...",
    "status": "done",
    "notes": ""
   },

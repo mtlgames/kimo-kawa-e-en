@@ -490,7 +490,7 @@
    "speaker": "ドリス",
    "orig_len": 72,
    "jp": "知リ合イナンテ関係ジャナイワ。\\nダッテアノヒト、魔界ノ女王\\nサマナンダモノ",
-   "en": "We are hardly mere acquaintances.\\nAfter all, that woman is the\\nQueen of the Demon Realm.",
+   "en": "We are hardly mere acquaintances. After\\nall, she is the Queen of the Demon Realm.",
    "status": "done",
    "notes": ""
   },
@@ -588,7 +588,7 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 90,
    "jp": "そこまでしてわざわざ下界にきた\\n理由はなんだ！？　人間界への\\n干渉は、原則禁止のはずだろ！？",
-   "en": "Why go to all this trouble just to cross\\nonto the surface?! Interfering with\\nthe Human World is forbidden, isn't it?!",
+   "en": "Why go to all this trouble just to come\\nto the surface?! Interfering with\\nthe Human World is forbidden, isn't it?!",
    "status": "done",
    "notes": ""
   },
@@ -602,7 +602,7 @@
    "speaker": "ゴモリー",
    "orig_len": 98,
    "jp": "おや。よく知ってるじゃないか。コ\\nロネの入れ知恵かい？　ま。そんな\\nことはどうでもいいんだけどね……",
-   "en": "Oh my, quite well-informed,\\naren't you? Korone's handiwork?\\nWell, none of that matters now...",
+   "en": "Oh my, quite well-informed,\\naren't you? Did Korone fill you in?\\nWell, none of that matters now...",
    "status": "done",
    "notes": ""
   },
@@ -630,7 +630,7 @@
    "speaker": "ゴモリー",
    "orig_len": 86,
    "jp": "ふう。仕方がないねえ……私が下界\\nに下りてきた理由、それは海夢。\\nおまえを連れにきたんだ",
-   "en": "Hmph, very well... The reason I crossed onto\\nthe surface, Kaimu, is to take you with me.",
+   "en": "Hmph, very well... The reason I came to\\nthe surface, Kaimu, is to take you with me.",
    "status": "done",
    "notes": ""
   },
@@ -2954,7 +2954,7 @@
    "speaker": "ドリス",
    "orig_len": 61,
    "jp": "人形だった頃のワタシって、なんて\\nこっけいだったのでしょうね？",
-   "en": "How silly I must've seemed\\nback when I was a puppet, huh?",
+   "en": "How silly I must've seemed back\\nwhen I was a puppet, don't you think?",
    "status": "done",
    "notes": ""
   },

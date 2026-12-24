@@ -854,7 +854,7 @@
    "speaker": "コロネ",
    "orig_len": 66,
    "jp": "ええ。本来、魔族が許可なく\\n下界にやってくるのは\\n原則禁止ですからね",
-   "en": "Indeed. In principle, demons are\\nstrictly forbidden from crossing\\nonto the surface without permission.",
+   "en": "Indeed. In principle, demons are\\nstrictly forbidden from entering\\nthe Human World without permission.",
    "status": "done",
    "notes": ""
   },
@@ -1162,7 +1162,7 @@
    "speaker": "ゴモリー",
    "orig_len": 66,
    "jp": "そうだ、おまえは魔王の子だが、\\n出生が出生なだけに\\n魔界の戸籍がない",
-   "en": "Indeed. You are the Demon King's child,\\nyet given the circumstances of your\\nbirth, you have no Demon Realm registry.",
+   "en": "Precisely. You are the Demon King's child, yet\\ngiven the circumstances of your birth, you\\naren't listed in the Demon Realm registry.",
    "status": "done",
    "notes": ""
   },
@@ -1736,7 +1736,7 @@
    "speaker": "ゴモリー",
    "orig_len": 51,
    "jp": "おまえたち……それなら二人、\\n一緒に消し飛ぶがいい！",
-   "en": "Fine then... Both of you can\\nbe blown to bits together!",
+   "en": "Then perish together--be\\nblown to bits, the both of you!",
    "status": "done",
    "notes": ""
   },
@@ -3234,7 +3234,7 @@
    "speaker": "姶良（あいら）",
    "orig_len": 28,
    "jp": "ついでなんだからね、ついで！",
-   "en": "It's only while I'm at it, got\\nthat?! Only while I'm at it!",
+   "en": "I'm only doing it while I'm at it,\\ngot that?! Only while I'm at it!",
    "status": "done",
    "notes": ""
   },

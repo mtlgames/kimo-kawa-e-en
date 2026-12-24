@@ -223,7 +223,7 @@
    "speaker": "珊瑚（さんご）",
    "orig_len": 33,
    "jp": "ごめん、珊瑚が悪かったよ。\\n許して",
-   "en": "Sorry, Sango messed up. Forgive me, okay?",
+   "en": "Sorry, Sango was in the\\nwrong. Forgive Sango?",
    "status": "done",
    "notes": ""
   },
@@ -265,7 +265,7 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 74,
    "jp": "俺が仲裁に入ってなかったら、\\n取っ組み合いになってたかもな……\\n危ない危ない",
-   "en": "If I hadn't stepped in to mediate, they\\nmight've come to blows... Close call.",
+   "en": "If I hadn't stepped in to break it up, they\\nmight've come to blows... That was close.",
    "status": "done",
    "notes": ""
   },
@@ -279,7 +279,7 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 45,
    "jp": "だめだろ、サリエル。\\n一方的に相手を責めちゃ。",
-   "en": "That's not fair, Sariel. You\\ncan't just blame the other side.",
+   "en": "That's not fair, Sariel. You can't\\njust put all the blame on her.",
    "status": "done",
    "notes": ""
   },
@@ -363,7 +363,7 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 74,
    "jp": "俺が仲裁に入ってなかったら、\\n取っ組み合いになってたかもな……\\n危ない危ない",
-   "en": "If I hadn't stepped in to mediate, they\\nmight've come to blows... Close call.",
+   "en": "If I hadn't stepped in to break it up, they\\nmight've come to blows... That was close.",
    "status": "done",
    "notes": ""
   },
