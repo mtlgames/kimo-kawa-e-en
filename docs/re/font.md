@@ -51,10 +51,17 @@ There are only **4** text draw call sites in the entire game:
 3. **No automatic line wrapping:** The engine only wraps on explicit `0x0A` (`\n`). English must be pre-wrapped using the exact pixel widths from our `LC12.NFTR` `HDWC` table against the measured box width in Phase 5.
 4. **Line height:** `vSpace = 3`, `linefeed = 11` -> `14` px per line (`0x0E` in `0x02025E20`). Canvas height is `112` px (dialogue box visible area holds 3–4 lines; exact visible pixel width/height to be measured in-game during Phase 5 width gate).
 
-## Recommended Phase 5 font & engine spike plan
+## Phase 5 implementation & measured box budgets (`verified`)
 
-1. Add a `PAMC` type-0 direct CMAP block for `0x0020 .. 0x007E` (95 ASCII glyphs, plus any needed accented/typographic symbols if desired) to `LC12.NFTR`, using an open-licence crisp 11 px pixel font (`docs/fonts.md`) with proportional `HDWC` `(left, width, advance)` values.
-2. Patch `0x02025D18` (`mov r0, #0`) and `0x02025EB8` (`add r0, r0, #0`) for clean VWF kerning across instant + typewriter modes.
-3. Patch `0x02048618` to center speaker names by exact pixel width `(112 - px) // 2`.
-4. Patch `0x0202DAC0` (`mov r1, #0x100`) to double the backlog entry buffer from 114 to 256 bytes.
-5. Verify all 4 text sites (speaker, dialogue typewriter + instant + backlog, choices, save-screen play time) in cold-boot DeSmuME shots.
+Implemented in `tools/font_en.py`, `fonts/vwf_11px.png`, `tools/arm9_patch.py`, `tools/arm9_text.py`, and `docs/boxes.tsv`, verified in cold-boot DeSmuME shots (`docs/boxes/*.png`):
+
+1. **Proportional ASCII font (`fonts/vwf_11px.png` -> `LC12.NFTR`):** 95 custom 11×11 1bpp glyphs (`0x20..0x7E`, MIT licence, `docs/fonts.md`; 8 px cap height, 6 px x-height, 2 px descender) appended via a `HDWC` block and a front-inserted `PAMC` type-0 CMAP block. Fullwidth `０..９` (`0x824F..0x8258`) and `：` (`0x8146`) advance bumped from 12 to 14 so Save/Load play time (`HH：MM`) stays pixel-identical after `hSpace -> 0`.
+2. **ARM9 engine patches (`tools/arm9_patch.py`):**
+   - `0x02025C20` (`TextBox::init`), `0x02025D18` (`DrawText1` instant), `0x02025EB8` (`DrawText1` typewriter): `hSpace` `2 -> 0` (fixes first-frame speaker width calculation too).
+   - `0x020483FC`: dialogue `X` `0x0A -> 0x10` (centers the `28×14` = `224×112` px canvas with symmetric 14 px margins inside the `x=2..253` dialogue frame; keeping `28×14` = 392 tiles avoids overlapping adjacent OBJ VRAM sprites on row 4 of 3-choice menus).
+   - `0x02048628..0x02048640` (`SpeakerCenterX`): exact pixel centering `max(4, (113 - width_px) >> 1)` inside the `x=2..109` (108 px) nameplate inner frame.
+   - `0x0202DAC0`: backlog ring buffer stride `0x72` (114B) -> `0x120` (288B), verified live in Backlog UI (D-pad Left) with a 243-byte 3-line dialogue + 100 px speaker.
+3. **Measured box limits (`docs/boxes.tsv`, `boxes.py` exit 0):**
+   - `speaker`: **100 px** (4 px symmetric margins; hard inner limit 104 px), 1 line max.
+   - `dialogue` (and Backlog): **224 px** hard clip (220 px comfortable target), **3 lines max** (`Y=145`, pitch 14 px; original JP max is 3 visible lines), <= 255 bytes.
+   - `choice`: **220 px** (7 px left / 9 px right margin inside `x=10..245` bar; hard clip 224 px across all 4 rows `H0` + `C1..C3`), exact `choice_count + 1` lines, <= 255 bytes.

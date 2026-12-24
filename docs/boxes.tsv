@@ -1,0 +1,7 @@
+# Kimo Kawa E! (NDS) measured text-box budgets (Phase 5 width gate)
+# Format: group<TAB>wrap<TAB>line_max<TAB>shot<TAB>note
+# All 3 text groups render through LC12.NFTR proportional VWF (fonts/vwf_11px.png, hSpace=0).
+# Exact pixel widths, line counts, and u8 byte limits (<=255B) are enforced by tools/export_boxes.py.
+speaker	px	100	docs/boxes/speaker.png	14x2 tile (112x16 px) nameplate, inner frame x=2..109 (108 px); SpeakerCenterX max(4,(113-w)>>1); 100 px gives 4 px symmetric margin (hard inner limit 104 px); 1 line max.
+dialogue	px	224	docs/boxes/dialogue.png	28x14 tile (224x112 px) canvas at X=16 (symmetric 14 px margins inside x=2..253 frame); 224 px exact hard clip (220 px comfortable target); 3 lines max (Y=145, pitch 14 px); <=255B; shared by Backlog (288B slot stride).
+choice	px	220	docs/boxes/choice.png	28x14 tile (224x112 px) canvas at X=17 (inside x=10..245 choice bar); 220 px gives 7 px left / 9 px right margin across all 4 rows (H0 + C1..C3, pitch 32 px, hard clip 224 px); exact choice_count+1 lines; <=255B.
