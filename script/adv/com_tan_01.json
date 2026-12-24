@@ -1,0 +1,120 @@
+{
+ "source": "script/com_tan_01.bin",
+ "comments": [
+  "誕生日（コロネ編）"
+ ],
+ "entries": [
+  {
+   "id": "com_tan_01:0000",
+   "cmd_idx": 16,
+   "offset": "0x0000F0",
+   "opcode": "0x0034",
+   "box": "dialogue",
+   "speaker_id": 0,
+   "speaker": "コロネ",
+   "orig_len": 25,
+   "jp": "あの、海夢さん。\\nこれ……",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "com_tan_01:0001",
+   "cmd_idx": 23,
+   "offset": "0x000155",
+   "opcode": "0x0034",
+   "box": "dialogue",
+   "speaker_id": 6,
+   "speaker": "海夢（かいむ）",
+   "orig_len": 6,
+   "jp": "うん？",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "com_tan_01:0002",
+   "cmd_idx": 27,
+   "offset": "0x000185",
+   "opcode": "0x0034",
+   "box": "dialogue",
+   "speaker_id": 0,
+   "speaker": "コロネ",
+   "orig_len": 45,
+   "jp": "プレゼント、ですの。\\n受け取ってもらえますか？",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "com_tan_01:0003",
+   "cmd_idx": 29,
+   "offset": "0x0001C4",
+   "opcode": "0x0034",
+   "box": "dialogue",
+   "speaker_id": 6,
+   "speaker": "海夢（かいむ）",
+   "orig_len": 42,
+   "jp": "モチロンだよ。\\nサンキュ。\\n開けてもいいか？",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "com_tan_01:0004",
+   "cmd_idx": 34,
+   "offset": "0x00022E",
+   "opcode": "0x0034",
+   "box": "dialogue",
+   "speaker_id": 0,
+   "speaker": "コロネ",
+   "orig_len": 14,
+   "jp": "もちろんですの",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "com_tan_01:0005",
+   "cmd_idx": 38,
+   "offset": "0x000262",
+   "opcode": "0x0034",
+   "box": "dialogue",
+   "speaker_id": 6,
+   "speaker": "海夢（かいむ）",
+   "orig_len": 22,
+   "jp": "……こ、これ、肉？……",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "com_tan_01:0006",
+   "cmd_idx": 42,
+   "offset": "0x0002A2",
+   "opcode": "0x0034",
+   "box": "dialogue",
+   "speaker_id": 0,
+   "speaker": "コロネ",
+   "orig_len": 60,
+   "jp": "ええ。\\n太ももの、一番噛み応えのある、\\nおいしいところですのよ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "com_tan_01:0007",
+   "cmd_idx": 44,
+   "offset": "0x0002F0",
+   "opcode": "0x0034",
+   "box": "dialogue",
+   "speaker_id": 6,
+   "speaker": "海夢（かいむ）",
+   "orig_len": 29,
+   "jp": "あ、そうなんだ……\\nははは……",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

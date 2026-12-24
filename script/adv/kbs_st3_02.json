@@ -1,0 +1,76 @@
+{
+ "source": "script/kbs_st3_02.bin",
+ "comments": [],
+ "entries": [
+  {
+   "id": "kbs_st3_02:0000",
+   "cmd_idx": 2,
+   "offset": "0x000018",
+   "opcode": "0x0034",
+   "box": "dialogue",
+   "speaker_id": 0,
+   "speaker": "コロネ",
+   "orig_len": 22,
+   "jp": "うぅ～ん、うぅ～ん……",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "kbs_st3_02:0001",
+   "cmd_idx": 6,
+   "offset": "0x000060",
+   "opcode": "0x0034",
+   "box": "dialogue",
+   "speaker_id": 0,
+   "speaker": "コロネ",
+   "orig_len": 35,
+   "jp": "かゆい……\\nかゆいですのぉぉ～……っ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "kbs_st3_02:0002",
+   "cmd_idx": 8,
+   "offset": "0x000095",
+   "opcode": "0x0034",
+   "box": "dialogue",
+   "speaker_id": 6,
+   "speaker": "海夢（かいむ）",
+   "orig_len": 66,
+   "jp": "……まったく、しょうがないな。\\n少しだけ好きにさせて\\nおいてあげるか",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "kbs_st3_02:0003",
+   "cmd_idx": 12,
+   "offset": "0x0000FD",
+   "opcode": "0x0034",
+   "box": "dialogue",
+   "speaker_id": 0,
+   "speaker": "コロネ",
+   "orig_len": 24,
+   "jp": "うぅ～ん、うぅ～ん……っ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "kbs_st3_02:0004",
+   "cmd_idx": 14,
+   "offset": "0x000127",
+   "opcode": "0x0034",
+   "box": "dialogue",
+   "speaker_id": 6,
+   "speaker": "海夢（かいむ）",
+   "orig_len": 28,
+   "jp": "後から洗濯、大変そうだな……",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

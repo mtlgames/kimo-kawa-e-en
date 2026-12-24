@@ -1,0 +1,64 @@
+{
+ "source": "script/com_idf_00.bin",
+ "comments": [
+  "共通02_移動（学校補習編・帰）"
+ ],
+ "entries": [
+  {
+   "id": "com_idf_00:0000",
+   "cmd_idx": 7,
+   "offset": "0x000069",
+   "opcode": "0x0034",
+   "box": "dialogue",
+   "speaker_id": 6,
+   "speaker": "海夢（かいむ）",
+   "orig_len": 68,
+   "jp": "ふう、長かった補習が\\nやっと終わったぞ！！\\n基礎勉強もばっちりしたし。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "com_idf_00:0001",
+   "cmd_idx": 9,
+   "offset": "0x0000BF",
+   "opcode": "0x0034",
+   "box": "dialogue",
+   "speaker_id": 6,
+   "speaker": "海夢（かいむ）",
+   "orig_len": 20,
+   "jp": "やっぱり家が一番だ…",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "com_idf_00:0002",
+   "cmd_idx": 11,
+   "offset": "0x0000E5",
+   "opcode": "0x0034",
+   "box": "dialogue",
+   "speaker_id": 6,
+   "speaker": "海夢（かいむ）",
+   "orig_len": 74,
+   "jp": "勉強ばっかりかと思ったけど、\\n七夕まつりも行ったし、\\nけっこう充実してたな！",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "com_idf_00:0003",
+   "cmd_idx": 13,
+   "offset": "0x000141",
+   "opcode": "0x0034",
+   "box": "dialogue",
+   "speaker_id": 6,
+   "speaker": "海夢（かいむ）",
+   "orig_len": 30,
+   "jp": "よーし、また明日から頑張るぞ！",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

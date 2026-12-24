@@ -1,0 +1,47 @@
+{
+ "source": "script/utl_11.bin",
+ "comments": [],
+ "entries": [
+  {
+   "id": "utl_11:0000",
+   "cmd_idx": 2,
+   "offset": "0x000014",
+   "opcode": "0x0036",
+   "box": "choice",
+   "choice_count": 2,
+   "orig_len": 76,
+   "jp": "【姶良の必須フラグセット】\\n必須イベントを１進行\\n必須イベントを１進行（予備）",
+   "en": "",
+   "status": "todo",
+   "notes": "debug utility script (unreachable)"
+  },
+  {
+   "id": "utl_11:0001",
+   "cmd_idx": 7,
+   "offset": "0x000090",
+   "opcode": "0x0034",
+   "box": "dialogue",
+   "speaker_id": 44,
+   "speaker": "",
+   "orig_len": 30,
+   "jp": "必須イベントを１進行させました",
+   "en": "",
+   "status": "todo",
+   "notes": "debug utility script (unreachable)"
+  },
+  {
+   "id": "utl_11:0002",
+   "cmd_idx": 11,
+   "offset": "0x0000D4",
+   "opcode": "0x0034",
+   "box": "dialogue",
+   "speaker_id": 44,
+   "speaker": "",
+   "orig_len": 30,
+   "jp": "必須イベントを１進行させました",
+   "en": "",
+   "status": "todo",
+   "notes": "debug utility script (unreachable)"
+  }
+ ]
+}

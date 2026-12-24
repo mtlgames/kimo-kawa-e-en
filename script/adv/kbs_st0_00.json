@@ -1,0 +1,77 @@
+{
+ "source": "script/kbs_st0_00.bin",
+ "comments": [
+  "コロネしつけ0"
+ ],
+ "entries": [
+  {
+   "id": "kbs_st0_00:0000",
+   "cmd_idx": 20,
+   "offset": "0x00012B",
+   "opcode": "0x0034",
+   "box": "dialogue",
+   "speaker_id": 0,
+   "speaker": "コロネ",
+   "orig_len": 14,
+   "jp": "ああ、退屈です",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "kbs_st0_00:0001",
+   "cmd_idx": 22,
+   "offset": "0x00014B",
+   "opcode": "0x0034",
+   "box": "dialogue",
+   "speaker_id": 6,
+   "speaker": "海夢（かいむ）",
+   "orig_len": 22,
+   "jp": "どうした。やぶから棒に",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "kbs_st0_00:0002",
+   "cmd_idx": 26,
+   "offset": "0x00018B",
+   "opcode": "0x0034",
+   "box": "dialogue",
+   "speaker_id": 0,
+   "speaker": "コロネ",
+   "orig_len": 76,
+   "jp": "家のことも大抵済ませて\\nしまいましたし、ご飯までには\\nまだ時間がありますし……",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "kbs_st0_00:0003",
+   "cmd_idx": 28,
+   "offset": "0x0001E9",
+   "opcode": "0x0034",
+   "box": "dialogue",
+   "speaker_id": 6,
+   "speaker": "海夢（かいむ）",
+   "orig_len": 22,
+   "jp": "うーん、そうだなぁ……",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "kbs_st0_00:0004",
+   "cmd_idx": 30,
+   "offset": "0x000211",
+   "opcode": "0x0036",
+   "box": "choice",
+   "choice_count": 2,
+   "orig_len": 58,
+   "jp": "【さて、どうしようか…】\\n休むように言う\\n一緒に遊んであげる",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

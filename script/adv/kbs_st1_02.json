@@ -1,0 +1,62 @@
+{
+ "source": "script/kbs_st1_02.bin",
+ "comments": [],
+ "entries": [
+  {
+   "id": "kbs_st1_02:0000",
+   "cmd_idx": 4,
+   "offset": "0x00003C",
+   "opcode": "0x0034",
+   "box": "dialogue",
+   "speaker_id": 0,
+   "speaker": "コロネ",
+   "orig_len": 18,
+   "jp": "ふんふふんふ～ん♪",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "kbs_st1_02:0001",
+   "cmd_idx": 6,
+   "offset": "0x000060",
+   "opcode": "0x0034",
+   "box": "dialogue",
+   "speaker_id": 6,
+   "speaker": "海夢（かいむ）",
+   "orig_len": 76,
+   "jp": "……まあ、せっかく楽しそうに\\n掃除してるんだし、好きに\\nさせてあげてもいいかな",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "kbs_st1_02:0002",
+   "cmd_idx": 8,
+   "offset": "0x0000BE",
+   "opcode": "0x0034",
+   "box": "dialogue",
+   "speaker_id": 6,
+   "speaker": "海夢（かいむ）",
+   "orig_len": 33,
+   "jp": "夕飯までには終わらせろよ、\\nコロネ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "kbs_st1_02:0003",
+   "cmd_idx": 11,
+   "offset": "0x0000FB",
+   "opcode": "0x0034",
+   "box": "dialogue",
+   "speaker_id": 0,
+   "speaker": "コロネ",
+   "orig_len": 20,
+   "jp": "はい。お任せですの♪",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

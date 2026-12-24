@@ -1,0 +1,61 @@
+{
+ "source": "script/utl_12.bin",
+ "comments": [],
+ "entries": [
+  {
+   "id": "utl_12:0000",
+   "cmd_idx": 2,
+   "offset": "0x000014",
+   "opcode": "0x0036",
+   "box": "choice",
+   "choice_count": 3,
+   "orig_len": 49,
+   "jp": "【クリア回数カウント】\\n０に戻す\\n１にする\\n＋１する",
+   "en": "",
+   "status": "todo",
+   "notes": "debug utility script (unreachable)"
+  },
+  {
+   "id": "utl_12:0001",
+   "cmd_idx": 8,
+   "offset": "0x00007F",
+   "opcode": "0x0034",
+   "box": "dialogue",
+   "speaker_id": 44,
+   "speaker": "",
+   "orig_len": 18,
+   "jp": "０にセットしました",
+   "en": "",
+   "status": "todo",
+   "notes": "debug utility script (unreachable)"
+  },
+  {
+   "id": "utl_12:0002",
+   "cmd_idx": 12,
+   "offset": "0x0000B7",
+   "opcode": "0x0034",
+   "box": "dialogue",
+   "speaker_id": 44,
+   "speaker": "",
+   "orig_len": 18,
+   "jp": "１にセットしました",
+   "en": "",
+   "status": "todo",
+   "notes": "debug utility script (unreachable)"
+  },
+  {
+   "id": "utl_12:0003",
+   "cmd_idx": 16,
+   "offset": "0x0000EB",
+   "opcode": "0x0034",
+   "box": "dialogue",
+   "speaker_id": 44,
+   "speaker": "",
+   "orig_len": 12,
+   "jp": "＋１しました",
+   "en": "",
+   "status": "todo",
+   "notes": "debug utility script (unreachable)"
+  }
+ ]
+}

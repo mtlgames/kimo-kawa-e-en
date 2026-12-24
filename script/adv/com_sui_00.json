@@ -1,0 +1,64 @@
+{
+ "source": "script/com_sui_00.bin",
+ "comments": [
+  "水泳大会"
+ ],
+ "entries": [
+  {
+   "id": "com_sui_00:0000",
+   "cmd_idx": 6,
+   "offset": "0x000042",
+   "opcode": "0x0034",
+   "box": "dialogue",
+   "speaker_id": 6,
+   "speaker": "海夢（かいむ）",
+   "orig_len": 72,
+   "jp": "さて……\\n今日は学校の水泳大会なんだよな。\\nそろそろ準備して行かないと……",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "com_sui_00:0001",
+   "cmd_idx": 8,
+   "offset": "0x00009C",
+   "opcode": "0x0034",
+   "box": "dialogue",
+   "speaker_id": 6,
+   "speaker": "海夢（かいむ）",
+   "orig_len": 43,
+   "jp": "折角だから、\\n誰かに応援に来てもらおうかな。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "com_sui_00:0002",
+   "cmd_idx": 10,
+   "offset": "0x0000D9",
+   "opcode": "0x0034",
+   "box": "dialogue",
+   "speaker_id": 6,
+   "speaker": "海夢（かいむ）",
+   "orig_len": 49,
+   "jp": "母さんは相変らず仕事で、\\n見に来ないだろうから……",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "com_sui_00:0003",
+   "cmd_idx": 12,
+   "offset": "0x00011C",
+   "opcode": "0x0034",
+   "box": "dialogue",
+   "speaker_id": 6,
+   "speaker": "海夢（かいむ）",
+   "orig_len": 16,
+   "jp": "誰を誘おうか……",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

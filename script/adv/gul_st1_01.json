@@ -1,0 +1,76 @@
+{
+ "source": "script/gul_st1_01.bin",
+ "comments": [],
+ "entries": [
+  {
+   "id": "gul_st1_01:0000",
+   "cmd_idx": 0,
+   "offset": "0x000004",
+   "opcode": "0x0034",
+   "box": "dialogue",
+   "speaker_id": 6,
+   "speaker": "海夢（かいむ）",
+   "orig_len": 49,
+   "jp": "う～ん、あんまり厳しくしすぎても\\nいけないだろうし",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "gul_st1_01:0001",
+   "cmd_idx": 2,
+   "offset": "0x000047",
+   "opcode": "0x0034",
+   "box": "dialogue",
+   "speaker_id": 6,
+   "speaker": "海夢（かいむ）",
+   "orig_len": 62,
+   "jp": "まあ、またあとで遊ぶって\\nいうことなら、\\nここは大目に見てやるか",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "gul_st1_01:0002",
+   "cmd_idx": 7,
+   "offset": "0x0000C5",
+   "opcode": "0x0034",
+   "box": "dialogue",
+   "speaker_id": 1,
+   "speaker": "まろん",
+   "orig_len": 8,
+   "jp": "わーい！",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "gul_st1_01:0003",
+   "cmd_idx": 9,
+   "offset": "0x0000DF",
+   "opcode": "0x0034",
+   "box": "dialogue",
+   "speaker_id": 6,
+   "speaker": "海夢（かいむ）",
+   "orig_len": 57,
+   "jp": "その代わり、最後に、ちゃんと\\n片づけるまで見張ってるからな",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "gul_st1_01:0004",
+   "cmd_idx": 15,
+   "offset": "0x00015E",
+   "opcode": "0x0034",
+   "box": "dialogue",
+   "speaker_id": 1,
+   "speaker": "まろん",
+   "orig_len": 10,
+   "jp": "はうん……",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

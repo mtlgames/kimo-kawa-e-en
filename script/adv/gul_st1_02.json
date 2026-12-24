@@ -1,0 +1,62 @@
+{
+ "source": "script/gul_st1_02.bin",
+ "comments": [],
+ "entries": [
+  {
+   "id": "gul_st1_02:0000",
+   "cmd_idx": 0,
+   "offset": "0x000004",
+   "opcode": "0x0034",
+   "box": "dialogue",
+   "speaker_id": 6,
+   "speaker": "海夢（かいむ）",
+   "orig_len": 53,
+   "jp": "ちゃんと片付けないと、\\nもうおもちゃ使わせてあげないぞ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "gul_st1_02:0001",
+   "cmd_idx": 4,
+   "offset": "0x000063",
+   "opcode": "0x0034",
+   "box": "dialogue",
+   "speaker_id": 1,
+   "speaker": "まろん",
+   "orig_len": 24,
+   "jp": "っ……そ、それもやだ……",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "gul_st1_02:0002",
+   "cmd_idx": 6,
+   "offset": "0x00008D",
+   "opcode": "0x0034",
+   "box": "dialogue",
+   "speaker_id": 6,
+   "speaker": "海夢（かいむ）",
+   "orig_len": 70,
+   "jp": "だろ？　さ、判ったら、とっとと\\n片付ける。俺も一緒に\\nやってあげるからさ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "gul_st1_02:0003",
+   "cmd_idx": 10,
+   "offset": "0x0000FD",
+   "opcode": "0x0034",
+   "box": "dialogue",
+   "speaker_id": 1,
+   "speaker": "まろん",
+   "orig_len": 10,
+   "jp": "う……うん",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

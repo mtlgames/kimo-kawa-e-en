@@ -1,0 +1,36 @@
+{
+ "source": "script/com_bon_00.bin",
+ "comments": [
+  "共通06_盆踊り(分岐用)"
+ ],
+ "entries": [
+  {
+   "id": "com_bon_00:0000",
+   "cmd_idx": 5,
+   "offset": "0x000045",
+   "opcode": "0x0034",
+   "box": "dialogue",
+   "speaker_id": 6,
+   "speaker": "海夢（かいむ）",
+   "orig_len": 51,
+   "jp": "ああ、そういえば、\\n今日は町内の盆踊り大会の日だっけ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "com_bon_00:0001",
+   "cmd_idx": 7,
+   "offset": "0x00008A",
+   "opcode": "0x0034",
+   "box": "dialogue",
+   "speaker_id": 6,
+   "speaker": "海夢（かいむ）",
+   "orig_len": 47,
+   "jp": "せっかくだから、\\n誰か誘って、顔出してみようかな",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

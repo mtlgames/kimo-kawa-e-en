@@ -1,0 +1,50 @@
+{
+ "source": "script/com_hnb_00.bin",
+ "comments": [
+  "共通06_花火大会"
+ ],
+ "entries": [
+  {
+   "id": "com_hnb_00:0000",
+   "cmd_idx": 5,
+   "offset": "0x00003F",
+   "opcode": "0x0034",
+   "box": "dialogue",
+   "speaker_id": 6,
+   "speaker": "海夢（かいむ）",
+   "orig_len": 33,
+   "jp": "そうだ。\\n今夜は花火大会だったっけ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "com_hnb_00:0001",
+   "cmd_idx": 7,
+   "offset": "0x000072",
+   "opcode": "0x0034",
+   "box": "dialogue",
+   "speaker_id": 6,
+   "speaker": "海夢（かいむ）",
+   "orig_len": 48,
+   "jp": "花火だけなら\\nうちの二階からでも\\n見られるけど……",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "com_hnb_00:0002",
+   "cmd_idx": 9,
+   "offset": "0x0000B4",
+   "opcode": "0x0034",
+   "box": "dialogue",
+   "speaker_id": 6,
+   "speaker": "海夢（かいむ）",
+   "orig_len": 53,
+   "jp": "今年はせっかくだから、\\n誰かを誘って外に見にいこうかな",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

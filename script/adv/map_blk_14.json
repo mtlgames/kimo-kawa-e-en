@@ -1,0 +1,20 @@
+{
+ "source": "script/map_blk_14.bin",
+ "comments": [],
+ "entries": [
+  {
+   "id": "map_blk_14:0000",
+   "cmd_idx": 1,
+   "offset": "0x00000E",
+   "opcode": "0x0034",
+   "box": "dialogue",
+   "speaker_id": 44,
+   "speaker": "",
+   "orig_len": 24,
+   "jp": "こんなマスに何の用だい？",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,91 @@
+{
+ "source": "script/com_tbm_00.bin",
+ "comments": [
+  "七夕祭り"
+ ],
+ "entries": [
+  {
+   "id": "com_tbm_00:0000",
+   "cmd_idx": 5,
+   "offset": "0x000038",
+   "opcode": "0x0034",
+   "box": "dialogue",
+   "speaker_id": 6,
+   "speaker": "海夢（かいむ）",
+   "orig_len": 55,
+   "jp": "たまにはテレビでもつけるか。\\nいい番組やってないかな……",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "com_tbm_00:0001",
+   "cmd_idx": 10,
+   "offset": "0x00009F",
+   "opcode": "0x0034",
+   "box": "dialogue",
+   "speaker_id": 12,
+   "speaker": "アナウンサー",
+   "orig_len": 76,
+   "jp": "次のニュースです。昨日から、\\n風間町で七夕祭りが始まり、\\n町をにぎわせています",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "com_tbm_00:0002",
+   "cmd_idx": 12,
+   "offset": "0x0000FD",
+   "opcode": "0x0034",
+   "box": "dialogue",
+   "speaker_id": 6,
+   "speaker": "海夢（かいむ）",
+   "orig_len": 39,
+   "jp": "ああ、そういえば、\\n七夕祭りの時期だっけ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "com_tbm_00:0003",
+   "cmd_idx": 15,
+   "offset": "0x000140",
+   "opcode": "0x0034",
+   "box": "dialogue",
+   "speaker_id": 12,
+   "speaker": "アナウンサー",
+   "orig_len": 57,
+   "jp": "祭りは本日最終日を迎え、\\n最大の盛り上がりを見せる模様です",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "com_tbm_00:0004",
+   "cmd_idx": 17,
+   "offset": "0x00018B",
+   "opcode": "0x0034",
+   "box": "dialogue",
+   "speaker_id": 6,
+   "speaker": "海夢（かいむ）",
+   "orig_len": 84,
+   "jp": "ああ、今日が最終日なのか。\\n最近はあんまり外出してないから、\\n誰か誘って一緒に行くかな",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "com_tbm_00:0005",
+   "cmd_idx": 19,
+   "offset": "0x0001F1",
+   "opcode": "0x0036",
+   "box": "choice",
+   "choice_count": 2,
+   "orig_len": 44,
+   "jp": "【誰を誘うかな…】\\nまろんを誘う\\nドリスを誘う",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

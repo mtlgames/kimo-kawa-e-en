@@ -1,0 +1,76 @@
+{
+ "source": "script/gul_sg0_01.bin",
+ "comments": [],
+ "entries": [
+  {
+   "id": "gul_sg0_01:0000",
+   "cmd_idx": 0,
+   "offset": "0x000004",
+   "opcode": "0x0034",
+   "box": "dialogue",
+   "speaker_id": 6,
+   "speaker": "海夢（かいむ）",
+   "orig_len": 64,
+   "jp": "そうは言ってもな、人間界にいる\\n以上は人間界の様式に\\n従わないとな",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "gul_sg0_01:0001",
+   "cmd_idx": 2,
+   "offset": "0x000056",
+   "opcode": "0x0034",
+   "box": "dialogue",
+   "speaker_id": 6,
+   "speaker": "海夢（かいむ）",
+   "orig_len": 45,
+   "jp": "ほらっ、少しずつでいいから、\\n俺と一緒に食べて",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "gul_sg0_01:0002",
+   "cmd_idx": 6,
+   "offset": "0x0000AD",
+   "opcode": "0x0034",
+   "box": "dialogue",
+   "speaker_id": 1,
+   "speaker": "まろん",
+   "orig_len": 74,
+   "jp": "うぅー……ちょんなの、\\nごぱんじゃない！　あちし、\\nごぱん探ち、いってくゆ！",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "gul_sg0_01:0003",
+   "cmd_idx": 11,
+   "offset": "0x00012B",
+   "opcode": "0x0034",
+   "box": "dialogue",
+   "speaker_id": 6,
+   "speaker": "海夢（かいむ）",
+   "orig_len": 18,
+   "jp": "あ、こら、まろん！",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "gul_sg0_01:0004",
+   "cmd_idx": 13,
+   "offset": "0x00014F",
+   "opcode": "0x0034",
+   "box": "dialogue",
+   "speaker_id": 6,
+   "speaker": "海夢（かいむ）",
+   "orig_len": 55,
+   "jp": "行っちゃったか。まろん相手には、\\n少し優しすぎたかな……",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

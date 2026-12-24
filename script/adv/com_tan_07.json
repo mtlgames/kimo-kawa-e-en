@@ -1,0 +1,106 @@
+{
+ "source": "script/com_tan_07.bin",
+ "comments": [
+  "誕生日（シナリオ合流）"
+ ],
+ "entries": [
+  {
+   "id": "com_tan_07:0000",
+   "cmd_idx": 13,
+   "offset": "0x0000CE",
+   "opcode": "0x0034",
+   "box": "dialogue",
+   "speaker_id": 6,
+   "speaker": "海夢（かいむ）",
+   "orig_len": 54,
+   "jp": "ともあれ、\\nこんなにお祝いされたのなんて、\\n初めてだよ。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "com_tan_07:0001",
+   "cmd_idx": 15,
+   "offset": "0x000116",
+   "opcode": "0x0034",
+   "box": "dialogue",
+   "speaker_id": 6,
+   "speaker": "海夢（かいむ）",
+   "orig_len": 26,
+   "jp": "みんな、ホントにサンキュな",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "com_tan_07:0002",
+   "cmd_idx": 21,
+   "offset": "0x000172",
+   "opcode": "0x0034",
+   "box": "dialogue",
+   "speaker_id": 0,
+   "speaker": "コロネ",
+   "orig_len": 8,
+   "jp": "いえいえ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "com_tan_07:0003",
+   "cmd_idx": 27,
+   "offset": "0x0001BC",
+   "opcode": "0x0034",
+   "box": "dialogue",
+   "speaker_id": 5,
+   "speaker": "姶良（あいら）",
+   "orig_len": 16,
+   "jp": "どういたしまして",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "com_tan_07:0004",
+   "cmd_idx": 29,
+   "offset": "0x0001DE",
+   "opcode": "0x0034",
+   "box": "dialogue",
+   "speaker_id": 6,
+   "speaker": "海夢（かいむ）",
+   "orig_len": 30,
+   "jp": "それじゃ今日はお開きにしようか",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "com_tan_07:0005",
+   "cmd_idx": 33,
+   "offset": "0x000226",
+   "opcode": "0x0034",
+   "box": "dialogue",
+   "speaker_id": 0,
+   "speaker": "コロネ",
+   "orig_len": 37,
+   "jp": "そうですわね。\\nもう夜も遅いですし……",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "com_tan_07:0006",
+   "cmd_idx": 35,
+   "offset": "0x00025D",
+   "opcode": "0x0034",
+   "box": "dialogue",
+   "speaker_id": 6,
+   "speaker": "海夢（かいむ）",
+   "orig_len": 53,
+   "jp": "みんな、今日は本当にサンキュ。\\nこれからも、よろしくな",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "source": "script/utl_00.bin",
+ "comments": [],
+ "entries": [
+  {
+   "id": "utl_00:0000",
+   "cmd_idx": 2,
+   "offset": "0x000014",
+   "opcode": "0x0036",
+   "box": "choice",
+   "choice_count": 3,
+   "orig_len": 97,
+   "jp": "【コロネのしつけ度・感情度】\\nしつけ１００：感情７０\\nしつけ７０　：感情６９\\nしつけ６９　：感情７０",
+   "en": "",
+   "status": "todo",
+   "notes": "debug utility script (unreachable)"
+  },
+  {
+   "id": "utl_00:0001",
+   "cmd_idx": 9,
+   "offset": "0x0000C1",
+   "opcode": "0x0034",
+   "box": "dialogue",
+   "speaker_id": 44,
+   "speaker": "",
+   "orig_len": 41,
+   "jp": "しつけ１００\\n感情値１００にセットしました",
+   "en": "",
+   "status": "todo",
+   "notes": "debug utility script (unreachable)"
+  },
+  {
+   "id": "utl_00:0002",
+   "cmd_idx": 14,
+   "offset": "0x000122",
+   "opcode": "0x0034",
+   "box": "dialogue",
+   "speaker_id": 44,
+   "speaker": "",
+   "orig_len": 37,
+   "jp": "しつけ７０\\n感情値６９にセットしました",
+   "en": "",
+   "status": "todo",
+   "notes": "debug utility script (unreachable)"
+  },
+  {
+   "id": "utl_00:0003",
+   "cmd_idx": 19,
+   "offset": "0x00017F",
+   "opcode": "0x0034",
+   "box": "dialogue",
+   "speaker_id": 44,
+   "speaker": "",
+   "orig_len": 37,
+   "jp": "しつけ６９\\n感情値７０にセットしました",
+   "en": "",
+   "status": "todo",
+   "notes": "debug utility script (unreachable)"
+  }
+ ]
+}

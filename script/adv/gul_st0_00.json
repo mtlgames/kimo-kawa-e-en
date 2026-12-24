@@ -1,0 +1,63 @@
+{
+ "source": "script/gul_st0_00.bin",
+ "comments": [
+  "まろんしつけ0"
+ ],
+ "entries": [
+  {
+   "id": "gul_st0_00:0000",
+   "cmd_idx": 13,
+   "offset": "0x0000C5",
+   "opcode": "0x0034",
+   "box": "dialogue",
+   "speaker_id": 6,
+   "speaker": "海夢（かいむ）",
+   "orig_len": 86,
+   "jp": "ふーっ、体力づくりのための\\nランニングってのは、さすがに\\n真夏にするべきじゃなかったかな",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "gul_st0_00:0001",
+   "cmd_idx": 15,
+   "offset": "0x00012D",
+   "opcode": "0x0034",
+   "box": "dialogue",
+   "speaker_id": 6,
+   "speaker": "海夢（かいむ）",
+   "orig_len": 39,
+   "jp": "ちょっと、この辺で\\n一休みするか……ん？",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "gul_st0_00:0002",
+   "cmd_idx": 20,
+   "offset": "0x000188",
+   "opcode": "0x0034",
+   "box": "dialogue",
+   "speaker_id": 6,
+   "speaker": "海夢（かいむ）",
+   "orig_len": 72,
+   "jp": "あんなところに、まろんがいるぞ。\\nスコップなんか持って、\\nどこへ行くんだ？",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "gul_st0_00:0003",
+   "cmd_idx": 24,
+   "offset": "0x0001FA",
+   "opcode": "0x0036",
+   "box": "choice",
+   "choice_count": 2,
+   "orig_len": 54,
+   "jp": "【さて、どうしようか…】\\nついて行く\\n気にする必要もない",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

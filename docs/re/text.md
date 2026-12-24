@@ -67,7 +67,7 @@ Every caller to the VM stream seek function `0x0202EAB8` (3 total callers in ARM
 - Remaining 15 files:
   - `script/com_eig_00.bin` (9 lines, movie event — translate; verify trigger during Phase 2/8).
   - `script/map_pt3_00.bin` (0 text commands).
-  - `script/utl_00.bin .. utl_12.bin` (13 developer debug/flag-setter utility scripts, e.g., `しつけ１００ 感情値１００にセットしました`, 43 lines total — keep untranslated or translate cleanly; note in `script/keep_jp.txt` if unreachable).
+  - `script/utl_00.bin .. utl_12.bin` (13 developer debug/flag-setter utility scripts, e.g., `しつけ１００ 感情値１００にセットしました`, 69 entries total across dialogue and choices — extracted into `script/adv/utl_*.json` and tagged in `notes`; translate or list in `script/keep_jp.txt`).
 
 ## ARM9 text ranges & pointer tables (`verified`)
 
@@ -81,4 +81,10 @@ Full scan of `arm9.bin` (`0x02000000 .. 0x02068AD8`) and all callers of text-ren
 2. **Save/Load play-time formatter (`0x0204D008`):**
    - Fullwidth digits `０`..`９` at `0x0205C98C` (10 × 3-byte NUL-terminated entries) and `：` at `0x02067B68`.
    - Formats `HH：MM` into `[r4 + 0xF8]` and draws via `0x02025CB4` at `0x0204C924`. Keep native digits/colon (or use ASCII if spacing is verified on the save screen).
-3. **No other Japanese strings exist in `arm9.bin` or `bin/*.bin`.**
+3. **No other Japanese strings exist in `arm9.bin` or `bin/*.bin`** (verified by unmasked Shift-JIS scans of ARM9 `.rodata`/`.data` and all 28 `bin/*.bin` files, plus CP932/UTF-16LE character-name searches across all of `arm9.bin` in `tests/test_extract.py`).
+4. **NDS cartridge icon/banner (`iconBanner`):** All 6 UTF-16LE title slots (JP/EN/FR/DE/IT/ES at `0x240..0x83F`) contain `キモかわE!\nGenterprise` (non-script DS home-menu title; optional update in Phase 7).
+
+## Extracted format & tables (`verified`)
+
+- **Tables:** `tbl/jp.tbl` (all 6,953 `LC12.NFTR` Shift-JIS codes + `0A=\n` + ASCII `0x20..0x7E`, 100% bijective) and `tbl/en.tbl` (`0A=\n` + ASCII `0x20..0x7E` minus `\` + 10 native `LC12.NFTR` symbols: `…`, `―`, `♪`, `★`, `☆`, `×`, `→`, `←`, `↑`, `↓`), decoded/encoded via `tools/tbl.py`.
+- **Extracted JSONs (`tools/extract.py`):** 311 files, 9,863 entries total (`script/speakers.json`: 45 speakers; `script/adv/<stem>.json`: 310 scripts holding 9,662 dialogue + 156 choice entries, with `0x0033` comments preserved as non-translatable file metadata). All 9,863 IDs (`speaker:00..44`, `<stem>:0000..`) match `tools/debug/run_viewer.py` and roundtrip byte-exact back to the original ROM binaries (`tests/test_extract.py`).

@@ -1,0 +1,105 @@
+{
+ "source": "script/kbs_tx0_00.bin",
+ "comments": [
+  "コロネテキスト0"
+ ],
+ "entries": [
+  {
+   "id": "kbs_tx0_00:0000",
+   "cmd_idx": 18,
+   "offset": "0x000115",
+   "opcode": "0x0034",
+   "box": "dialogue",
+   "speaker_id": 0,
+   "speaker": "コロネ",
+   "orig_len": 10,
+   "jp": "う～………",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "kbs_tx0_00:0001",
+   "cmd_idx": 20,
+   "offset": "0x000131",
+   "opcode": "0x0034",
+   "box": "dialogue",
+   "speaker_id": 6,
+   "speaker": "海夢（かいむ）",
+   "orig_len": 60,
+   "jp": "あれ、コロネだ……\\nあんなに険しい顔して、\\n何を見ているんだ？",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "kbs_tx0_00:0002",
+   "cmd_idx": 23,
+   "offset": "0x000189",
+   "opcode": "0x0034",
+   "box": "dialogue",
+   "speaker_id": 40,
+   "speaker": "ねこ",
+   "orig_len": 10,
+   "jp": "ふーっ……",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "kbs_tx0_00:0003",
+   "cmd_idx": 25,
+   "offset": "0x0001A5",
+   "opcode": "0x0034",
+   "box": "dialogue",
+   "speaker_id": 6,
+   "speaker": "海夢（かいむ）",
+   "orig_len": 49,
+   "jp": "猫？　しかも毛を逆立てて、\\nなんだか怒ってる感じだ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "kbs_tx0_00:0004",
+   "cmd_idx": 27,
+   "offset": "0x0001E8",
+   "opcode": "0x0034",
+   "box": "dialogue",
+   "speaker_id": 6,
+   "speaker": "海夢（かいむ）",
+   "orig_len": 45,
+   "jp": "もしかして……コロネ、\\n猫とケンカしてるのか？",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "kbs_tx0_00:0005",
+   "cmd_idx": 29,
+   "offset": "0x000227",
+   "opcode": "0x0034",
+   "box": "dialogue",
+   "speaker_id": 6,
+   "speaker": "海夢（かいむ）",
+   "orig_len": 18,
+   "jp": "どうしようかな……",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "kbs_tx0_00:0006",
+   "cmd_idx": 31,
+   "offset": "0x00024B",
+   "opcode": "0x0036",
+   "box": "choice",
+   "choice_count": 2,
+   "orig_len": 52,
+   "jp": "【さて、どうしようか…】\\nケンカを止める\\nほうっておく",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

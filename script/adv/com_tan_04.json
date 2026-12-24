@@ -1,0 +1,120 @@
+{
+ "source": "script/com_tan_04.bin",
+ "comments": [
+  "誕生日（ドリス編）"
+ ],
+ "entries": [
+  {
+   "id": "com_tan_04:0000",
+   "cmd_idx": 13,
+   "offset": "0x0000BA",
+   "opcode": "0x0034",
+   "box": "dialogue",
+   "speaker_id": 3,
+   "speaker": "ドリス",
+   "orig_len": 45,
+   "jp": "アノ……コレ、\\nワタシカラの誕生日ノオ祝イ……",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "com_tan_04:0001",
+   "cmd_idx": 20,
+   "offset": "0x000133",
+   "opcode": "0x0034",
+   "box": "dialogue",
+   "speaker_id": 6,
+   "speaker": "海夢（かいむ）",
+   "orig_len": 47,
+   "jp": "わあ、なんだかわざわざ悪いな、\\nサンキュ、ドリス",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "com_tan_04:0002",
+   "cmd_idx": 24,
+   "offset": "0x00018C",
+   "opcode": "0x0034",
+   "box": "dialogue",
+   "speaker_id": 3,
+   "speaker": "ドリス",
+   "orig_len": 8,
+   "jp": "イエイエ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "com_tan_04:0003",
+   "cmd_idx": 27,
+   "offset": "0x0001B0",
+   "opcode": "0x0034",
+   "box": "dialogue",
+   "speaker_id": 6,
+   "speaker": "海夢（かいむ）",
+   "orig_len": 24,
+   "jp": "何が入ってるんだろう……",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "com_tan_04:0004",
+   "cmd_idx": 29,
+   "offset": "0x0001DA",
+   "opcode": "0x0034",
+   "box": "dialogue",
+   "speaker_id": 6,
+   "speaker": "海夢（かいむ）",
+   "orig_len": 4,
+   "jp": "！！",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "com_tan_04:0005",
+   "cmd_idx": 33,
+   "offset": "0x000208",
+   "opcode": "0x0034",
+   "box": "dialogue",
+   "speaker_id": 3,
+   "speaker": "ドリス",
+   "orig_len": 26,
+   "jp": "気ニ入ッテイタダケマシタ？",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "com_tan_04:0006",
+   "cmd_idx": 35,
+   "offset": "0x000234",
+   "opcode": "0x0034",
+   "box": "dialogue",
+   "speaker_id": 6,
+   "speaker": "海夢（かいむ）",
+   "orig_len": 25,
+   "jp": "あ……ああ。\\nサンキュ……",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "com_tan_04:0007",
+   "cmd_idx": 37,
+   "offset": "0x00025F",
+   "opcode": "0x0034",
+   "box": "dialogue",
+   "speaker_id": 6,
+   "speaker": "海夢（かいむ）",
+   "orig_len": 64,
+   "jp": "あー、びっくりした。\\n腕のパーツを\\nリボンつきでもらってもなあ……",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

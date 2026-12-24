@@ -1,0 +1,48 @@
+{
+ "source": "script/com_eig_01.bin",
+ "comments": [],
+ "entries": [
+  {
+   "id": "com_eig_01:0000",
+   "cmd_idx": 3,
+   "offset": "0x00001E",
+   "opcode": "0x0034",
+   "box": "dialogue",
+   "speaker_id": 6,
+   "speaker": "海夢（かいむ）",
+   "orig_len": 33,
+   "jp": "時間もあることだし\\n映画でも観よう",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "com_eig_01:0001",
+   "cmd_idx": 5,
+   "offset": "0x000051",
+   "opcode": "0x0034",
+   "box": "dialogue",
+   "speaker_id": 6,
+   "speaker": "海夢（かいむ）",
+   "orig_len": 49,
+   "jp": "一人で観るのも寂しいし……\\n誰か誘ってみようかなぁ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "com_eig_01:0002",
+   "cmd_idx": 7,
+   "offset": "0x000094",
+   "opcode": "0x0034",
+   "box": "dialogue",
+   "speaker_id": 6,
+   "speaker": "海夢（かいむ）",
+   "orig_len": 24,
+   "jp": "あ、あそこにいるのは……",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

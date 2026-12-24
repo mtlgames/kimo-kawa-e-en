@@ -1,0 +1,120 @@
+{
+ "source": "script/com_tan_02.bin",
+ "comments": [
+  "誕生日（まろん編）"
+ ],
+ "entries": [
+  {
+   "id": "com_tan_02:0000",
+   "cmd_idx": 13,
+   "offset": "0x0000BA",
+   "opcode": "0x0034",
+   "box": "dialogue",
+   "speaker_id": 1,
+   "speaker": "まろん",
+   "orig_len": 10,
+   "jp": "海夢、こで",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "com_tan_02:0001",
+   "cmd_idx": 20,
+   "offset": "0x000110",
+   "opcode": "0x0034",
+   "box": "dialogue",
+   "speaker_id": 6,
+   "speaker": "海夢（かいむ）",
+   "orig_len": 8,
+   "jp": "なんだ？",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "com_tan_02:0002",
+   "cmd_idx": 25,
+   "offset": "0x000158",
+   "opcode": "0x0034",
+   "box": "dialogue",
+   "speaker_id": 1,
+   "speaker": "まろん",
+   "orig_len": 10,
+   "jp": "ぷれぜんと",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "com_tan_02:0003",
+   "cmd_idx": 27,
+   "offset": "0x000174",
+   "opcode": "0x0034",
+   "box": "dialogue",
+   "speaker_id": 6,
+   "speaker": "海夢（かいむ）",
+   "orig_len": 50,
+   "jp": "え……いいのか！？　\\nサンキュな。\\n開けてもいいか？",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "com_tan_02:0004",
+   "cmd_idx": 35,
+   "offset": "0x000200",
+   "opcode": "0x0034",
+   "box": "dialogue",
+   "speaker_id": 1,
+   "speaker": "まろん",
+   "orig_len": 6,
+   "jp": "こくり",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "com_tan_02:0005",
+   "cmd_idx": 38,
+   "offset": "0x000222",
+   "opcode": "0x0034",
+   "box": "dialogue",
+   "speaker_id": 6,
+   "speaker": "海夢（かいむ）",
+   "orig_len": 26,
+   "jp": "何が入ってるんだろ……ん？",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "com_tan_02:0006",
+   "cmd_idx": 43,
+   "offset": "0x00027C",
+   "opcode": "0x0034",
+   "box": "dialogue",
+   "speaker_id": 1,
+   "speaker": "まろん",
+   "orig_len": 18,
+   "jp": "いいニオイ、ちゅる",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "com_tan_02:0007",
+   "cmd_idx": 45,
+   "offset": "0x0002A0",
+   "opcode": "0x0034",
+   "box": "dialogue",
+   "speaker_id": 6,
+   "speaker": "海夢（かいむ）",
+   "orig_len": 41,
+   "jp": "う、うん、まあそうだな。\\nサンキュ、まろん",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}
