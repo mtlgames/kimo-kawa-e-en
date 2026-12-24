@@ -12,8 +12,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 53,
    "jp": "ちゃんと片付けないと、\\nもうおもちゃ使わせてあげないぞ",
-   "en": "",
-   "status": "todo",
+   "en": "If you don't clean up properly, I won't\\nlet you play with any toys anymore.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -26,8 +26,8 @@
    "speaker": "まろん",
    "orig_len": 24,
    "jp": "っ……そ、それもやだ……",
-   "en": "",
-   "status": "todo",
+   "en": "Guh... I-I don't want that either...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -40,8 +40,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 70,
    "jp": "だろ？　さ、判ったら、とっとと\\n片付ける。俺も一緒に\\nやってあげるからさ",
-   "en": "",
-   "status": "todo",
+   "en": "See? Now that you get it, let's clean\\nup right away. I'll help you out, too.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -54,8 +54,8 @@
    "speaker": "まろん",
    "orig_len": 10,
    "jp": "う……うん",
-   "en": "",
-   "status": "todo",
+   "en": "O...Okay.",
+   "status": "done",
    "notes": ""
   }
  ]

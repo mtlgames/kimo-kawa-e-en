@@ -14,8 +14,8 @@
    "speaker": "？",
    "orig_len": 59,
    "jp": "うーん、あいつはいったい、\\nどこに隠れているというのだろう？",
-   "en": "",
-   "status": "todo",
+   "en": "Hmm, just where on earth\\ncould they be hiding?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -28,8 +28,8 @@
    "speaker": "？",
    "orig_len": 65,
    "jp": "この町のどこかに住んでるってこと\\nだけは、下調べでわかったけど……",
-   "en": "",
-   "status": "todo",
+   "en": "My investigation only narrowed it down\\nto somewhere in this town, though...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,8 +42,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 55,
    "jp": "あ、助けてやったのに、\\nお礼も言わずに行っちゃったやつだ",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, it's the girl who took off without\\nsaying thanks after I helped her.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -56,8 +56,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 30,
    "jp": "さすがに一言、言っておかないと",
-   "en": "",
-   "status": "todo",
+   "en": "I've really gotta say something to her.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -70,8 +70,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 22,
    "jp": "おい、そこの魔界っ子！",
-   "en": "",
-   "status": "todo",
+   "en": "Hey! You there, Demon Realm girl!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -84,8 +84,8 @@
    "speaker": "？",
    "orig_len": 8,
    "jp": "……え？",
-   "en": "",
-   "status": "todo",
+   "en": "...Huh?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -98,8 +98,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 70,
    "jp": "人に助けてもらっておきながら、\\nお礼も言わないってのは\\nどういう了見だ？",
-   "en": "",
-   "status": "todo",
+   "en": "What kind of attitude is it to let someone\\nhelp you and not even say thank you?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -112,8 +112,8 @@
    "speaker": "？",
    "orig_len": 35,
    "jp": "え？　あなた……\\n私の姿が見えるの？",
-   "en": "",
-   "status": "todo",
+   "en": "Huh? You... can see me?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,8 +126,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 49,
    "jp": "誰の目から見ても、\\nはっきりくっきり見えると思うが",
-   "en": "",
-   "status": "todo",
+   "en": "Pretty sure you're crystal\\nclear to anyone with eyes.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -140,8 +140,8 @@
    "speaker": "？",
    "orig_len": 60,
    "jp": "えっ！？　人間界って、\\n天使は目に見えない\\nものではないのか？",
-   "en": "",
-   "status": "todo",
+   "en": "Wha--?! Wait, aren't Angels supposed\\nto be invisible in the Human World?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 86,
    "jp": "いったいどこから、そんな適当な\\n情報がでてくるのやら……\\nそれよりおまえは天使だったのか",
-   "en": "",
-   "status": "todo",
+   "en": "Where on earth did you get such\\nbogus info...? Wait, so you're an Angel?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -168,8 +168,8 @@
    "speaker": "？",
    "orig_len": 4,
    "jp": "ええ",
-   "en": "",
-   "status": "todo",
+   "en": "Indeed.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -182,8 +182,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 82,
    "jp": "ふーん、天使ってこういうもん\\nだったんだ……もっと、清楚な\\n感じだと思ってたんだけど",
-   "en": "",
-   "status": "todo",
+   "en": "Huh, so that's what Angels are\\nlike... I always pictured them\\nas more refined and demure.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -196,8 +196,8 @@
    "speaker": "？",
    "orig_len": 55,
    "jp": "しっ、失礼な！　わ、私はちゃんと\\n清潔で潔癖で純潔です！",
-   "en": "",
-   "status": "todo",
+   "en": "H-How rude! I-I am thoroughly\\nspotless, scrupulous, and pure!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -210,8 +210,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 51,
    "jp": "まぁ、いいけど。名前は何？\\n俺は川浦海夢っていうんだ",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah, whatever. What's your\\nname? I'm Kaimu Kawaura.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -224,8 +224,8 @@
    "speaker": "サリエル",
    "orig_len": 51,
    "jp": "あ、私は、サリエルと申します。\\n以後、お見知りおきを",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, my name is Sariel. Pleased\\nto make your acquaintance.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -238,8 +238,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 28,
    "jp": "わかった……じゃあ、サリエル",
-   "en": "",
-   "status": "todo",
+   "en": "Got it... Well then, Sariel.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -252,8 +252,8 @@
    "speaker": "サリエル",
    "orig_len": 20,
    "jp": "うん？　なんですか？",
-   "en": "",
-   "status": "todo",
+   "en": "Hm? What is it?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -266,8 +266,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 55,
    "jp": "おまえさ、前に公園の木に\\n引っかかってたこと、覚えてる？",
-   "en": "",
-   "status": "todo",
+   "en": "Remember earlier when you got\\nstuck in a tree at the park?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -280,8 +280,8 @@
    "speaker": "サリエル",
    "orig_len": 72,
    "jp": "え、あ、はいはい。\\n服が木に引っかかっちゃって、\\n取るのに苦労した、あれね",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, ah, yes, yes! When my clothes\\nsnagged on a branch and I had\\nsuch trouble getting free, right?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -294,8 +294,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 70,
    "jp": "おまえ、あのとき俺が外すの\\n手伝ったのに、何も言わずに\\n飛んでいっただろ",
-   "en": "",
-   "status": "todo",
+   "en": "I'm the one who helped get you unstuck,\\nand you flew off without saying a word.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -308,8 +308,8 @@
    "speaker": "サリエル",
    "orig_len": 35,
    "jp": "え！？\\n海夢が、手伝ってくれてたの？",
-   "en": "",
-   "status": "todo",
+   "en": "What?! You were helping me, Kaimu?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -322,8 +322,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 35,
    "jp": "それすら、\\n気づいてなかったのか……",
-   "en": "",
-   "status": "todo",
+   "en": "You didn't even notice that much...?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -336,8 +336,8 @@
    "speaker": "サリエル",
    "orig_len": 35,
    "jp": "そうだったんだ。\\nその節はありがとう",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, I see. Thank you for\\nyour help back then.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -350,8 +350,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 41,
    "jp": "ふうん。\\nちょっと促せばできるんじゃないか",
-   "en": "",
-   "status": "todo",
+   "en": "Huh. Guess you can do it\\njust fine with a little nudge.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -364,8 +364,8 @@
    "speaker": "サリエル",
    "orig_len": 18,
    "jp": "なんだか屈辱的……",
-   "en": "",
-   "status": "todo",
+   "en": "Somehow, that feels humiliating...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -378,8 +378,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 61,
    "jp": "挨拶は大事だからな。……あれ？\\n良く見たらおまえ、片翼なんだな",
-   "en": "",
-   "status": "todo",
+   "en": "Manners matter, you know. ...Wait,\\nlooking closely, you only have one wing?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -392,8 +392,8 @@
    "speaker": "サリエル",
    "orig_len": 6,
    "jp": "あっ！",
-   "en": "",
-   "status": "todo",
+   "en": "Ah!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -406,8 +406,8 @@
    "speaker": "サリエル",
    "orig_len": 6,
    "jp": "あんっ",
-   "en": "",
-   "status": "todo",
+   "en": "Aah...!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -420,8 +420,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 30,
    "jp": "へえ、こんなふうになってるんだ",
-   "en": "",
-   "status": "todo",
+   "en": "Whoa, so that's what it looks like.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -434,8 +434,8 @@
    "speaker": "サリエル",
    "orig_len": 26,
    "jp": "あっ……そ、そこは……いや",
-   "en": "",
-   "status": "todo",
+   "en": "Ah... N-Not there... don't...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -448,8 +448,8 @@
    "speaker": "サリエル",
    "orig_len": 14,
    "jp": "う、いたっ……",
-   "en": "",
-   "status": "todo",
+   "en": "O-Ow...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -462,8 +462,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 28,
    "jp": "あ、ごめん。痛くしちゃったか",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, sorry. Did I hurt you?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -476,8 +476,8 @@
    "speaker": "サリエル",
    "orig_len": 26,
    "jp": "あーん、やめちゃったの……",
-   "en": "",
-   "status": "todo",
+   "en": "Aww, you stopped...?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -490,8 +490,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 78,
    "jp": "あれ、サリエル、さっきまで\\n痛がってたのに、手を離した途端\\nもの寂しげな顔に……",
-   "en": "",
-   "status": "todo",
+   "en": "Wait... Sariel was acting like it hurt\\na second ago, and the moment\\nI let go she looks all lonely...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -504,8 +504,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 20,
    "jp": "んじゃ、もう一回……",
-   "en": "",
-   "status": "todo",
+   "en": "Well then, one more time...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -518,8 +518,8 @@
    "speaker": "サリエル",
    "orig_len": 32,
    "jp": "いたたたたたっ、痛い、もっとっ！",
-   "en": "",
-   "status": "todo",
+   "en": "O-Ow-ow-ow-ow, it hurts, more!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -532,8 +532,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 26,
    "jp": "この辺で勘弁しといてやるか",
-   "en": "",
-   "status": "todo",
+   "en": "Guess I'll let you off the hook there.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -546,8 +546,8 @@
    "speaker": "サリエル",
    "orig_len": 6,
    "jp": "あ……",
-   "en": "",
-   "status": "todo",
+   "en": "Ah...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -560,8 +560,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 59,
    "jp": "こ、この反応……こいつって、\\nもしかして……そういうキャラ？",
-   "en": "",
-   "status": "todo",
+   "en": "Th-That reaction... Wait, is\\nshe... THAT kind of character?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -574,8 +574,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 26,
    "jp": "い、色々と大丈夫なのか！？",
-   "en": "",
-   "status": "todo",
+   "en": "I-Is this really okay on all kinds of levels?!",
+   "status": "done",
    "notes": ""
   }
  ]

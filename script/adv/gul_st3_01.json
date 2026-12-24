@@ -12,8 +12,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 8,
    "jp": "えいっ！",
-   "en": "",
-   "status": "todo",
+   "en": "Hyah!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -26,8 +26,8 @@
    "speaker": "まろん",
    "orig_len": 8,
    "jp": "わっ！？",
-   "en": "",
-   "status": "todo",
+   "en": "Whoa?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -40,8 +40,8 @@
    "speaker": "テバサキ",
    "orig_len": 6,
    "jp": "ぴぴ？",
-   "en": "",
-   "status": "todo",
+   "en": "Chirp?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -54,8 +54,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 72,
    "jp": "ふぅ……なんとか間に合った\\nみたいだな。とっさに服を\\n掴んで正解だった……",
-   "en": "",
-   "status": "todo",
+   "en": "Phew... Looks like I made it just in time. Good\\nthing I grabbed her clothes on reflex...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -68,8 +68,8 @@
    "speaker": "まろん",
    "orig_len": 51,
    "jp": "うぅ……おちりいちゃ～い……\\n海夢、なにちゅるの～！",
-   "en": "",
-   "status": "todo",
+   "en": "Owww... My butt hurtsh~...\\nKaimu, whatcha doing~?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -82,8 +82,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 41,
    "jp": "おまえがテバサキを\\n食べようとしたからだ！",
-   "en": "",
-   "status": "todo",
+   "en": "Because you tried to eat Tebasaki!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -96,8 +96,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 70,
    "jp": "痛いと思うなら、これに懲りて\\nテバサキを食べようとするのを\\nやめるんだな",
-   "en": "",
-   "status": "todo",
+   "en": "If it hurts, let that be a lesson\\nand stop trying to eat Tebasaki.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "まろん",
    "orig_len": 28,
    "jp": "うー……おいちそうらのに……",
-   "en": "",
-   "status": "todo",
+   "en": "Ugh... Even though he looksh sho yummyy...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -124,8 +124,8 @@
    "speaker": "テバサキ",
    "orig_len": 6,
    "jp": "ぴぴぴ",
-   "en": "",
-   "status": "todo",
+   "en": "Chirp-chirp-chirp!",
+   "status": "done",
    "notes": ""
   }
  ]

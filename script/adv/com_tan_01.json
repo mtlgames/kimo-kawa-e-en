@@ -14,8 +14,8 @@
    "speaker": "コロネ",
    "orig_len": 25,
    "jp": "あの、海夢さん。\\nこれ……",
-   "en": "",
-   "status": "todo",
+   "en": "Um, Kaimu-san. Here...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -28,8 +28,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 6,
    "jp": "うん？",
-   "en": "",
-   "status": "todo",
+   "en": "Hm?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,8 +42,8 @@
    "speaker": "コロネ",
    "orig_len": 45,
    "jp": "プレゼント、ですの。\\n受け取ってもらえますか？",
-   "en": "",
-   "status": "todo",
+   "en": "It's a present. Would you kindly accept it?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -56,8 +56,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 42,
    "jp": "モチロンだよ。\\nサンキュ。\\n開けてもいいか？",
-   "en": "",
-   "status": "todo",
+   "en": "Of course! Thanks. Mind if I open it?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -70,8 +70,8 @@
    "speaker": "コロネ",
    "orig_len": 14,
    "jp": "もちろんですの",
-   "en": "",
-   "status": "todo",
+   "en": "By all means!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -84,8 +84,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 22,
    "jp": "……こ、これ、肉？……",
-   "en": "",
-   "status": "todo",
+   "en": "...I-Is this... meat...?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -98,8 +98,8 @@
    "speaker": "コロネ",
    "orig_len": 60,
    "jp": "ええ。\\n太ももの、一番噛み応えのある、\\nおいしいところですのよ",
-   "en": "",
-   "status": "todo",
+   "en": "Why, yes. It's the thigh--the\\nchewiest, most delectable cut of all.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -112,8 +112,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 29,
    "jp": "あ、そうなんだ……\\nははは……",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, is that right... Hahaha...",
+   "status": "done",
    "notes": ""
   }
  ]

@@ -14,8 +14,8 @@
    "speaker": "珊瑚（さんご）",
    "orig_len": 12,
    "jp": "ほら、海夢！",
-   "en": "",
-   "status": "todo",
+   "en": "Here, Kaimu!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -28,8 +28,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 17,
    "jp": "ん？　\\nなんだこれ",
-   "en": "",
-   "status": "todo",
+   "en": "Hm? What's this?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,8 +42,8 @@
    "speaker": "珊瑚（さんご）",
    "orig_len": 22,
    "jp": "誕生日のプレゼントだよ",
-   "en": "",
-   "status": "todo",
+   "en": "It's a birthday present!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -56,8 +56,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 43,
    "jp": "おお、わざわざ用意してくたのか？　\\nサンキュ",
-   "en": "",
-   "status": "todo",
+   "en": "Whoa, you went out of your\\nway to get me one? Thanks!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -70,8 +70,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 14,
    "jp": "こ、これは……",
-   "en": "",
-   "status": "todo",
+   "en": "Th-This is...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -84,8 +84,8 @@
    "speaker": "珊瑚（さんご）",
    "orig_len": 33,
    "jp": "キレイでしょ？　\\n川原で集めたんだ",
-   "en": "",
-   "status": "todo",
+   "en": "Pretty, right? I collected\\n'em down by the riverbed!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -98,8 +98,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 41,
    "jp": "う、うん、キレイだね、\\nガラスのかけら……",
-   "en": "",
-   "status": "todo",
+   "en": "Y-Yeah, they're real pretty...\\nthese shards of broken glass...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -112,8 +112,8 @@
    "speaker": "珊瑚（さんご）",
    "orig_len": 64,
    "jp": "珊瑚、一生懸命\\n川原探したんだから、\\nなくしたら承知しないからね！",
-   "en": "",
-   "status": "todo",
+   "en": "Sango searched the whole riverbed super\\nhard for those, so don't you dare lose 'em!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,8 +126,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 8,
    "jp": "はいはい",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah, yeah.",
+   "status": "done",
    "notes": ""
   }
  ]

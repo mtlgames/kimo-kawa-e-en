@@ -14,8 +14,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 51,
    "jp": "これから少し遠出するけど、\\nサリエルも一緒に来るか？",
-   "en": "",
-   "status": "todo",
+   "en": "I'm heading a little ways out of\\ntown--wanna come along, Sariel?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -28,8 +28,8 @@
    "speaker": "サリエル",
    "orig_len": 28,
    "jp": "はい。ぜひ同行させてください",
-   "en": "",
-   "status": "todo",
+   "en": "Yes! Please allow me to accompany you.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,8 +42,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 22,
    "jp": "電車に乗っていくからな",
-   "en": "",
-   "status": "todo",
+   "en": "We're taking the train, okay?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -56,8 +56,8 @@
    "speaker": "サリエル",
    "orig_len": 43,
    "jp": "電車ですか。\\n翼で飛んでいけば、早いのですが",
-   "en": "",
-   "status": "todo",
+   "en": "The train? Flying there on my\\nwing would be faster, though.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -70,8 +70,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 66,
    "jp": "俺に翼があるわけないだろ。\\nそれに、電車だって\\nそれなりに早いんだぞ",
-   "en": "",
-   "status": "todo",
+   "en": "Like I've got wings! Besides, trains\\nare pretty fast in their own right.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -84,8 +84,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 72,
    "jp": "人が歩くと何十分も\\nかかるような場所が、数分で\\n行けるようになったんだから",
-   "en": "",
-   "status": "todo",
+   "en": "Places that used to take dozens of minutes\\non foot only take a few minutes now.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -98,8 +98,8 @@
    "speaker": "サリエル",
    "orig_len": 16,
    "jp": "文明の利器ですね",
-   "en": "",
-   "status": "todo",
+   "en": "A marvel of civilization, indeed.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -112,8 +112,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 55,
    "jp": "ま、そういうことだ。おまえにも\\nいい社会勉強になるだろう",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah, something like that. It'll be\\na good life lesson for you too.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,8 +126,8 @@
    "speaker": "サリエル",
    "orig_len": 4,
    "jp": "はい",
-   "en": "",
-   "status": "todo",
+   "en": "Yes.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -140,8 +140,8 @@
    "speaker": "サリエル",
    "orig_len": 24,
    "jp": "うわっ……すごい人ですね",
-   "en": "",
-   "status": "todo",
+   "en": "Whoa... What an incredible crowd.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 51,
    "jp": "どうも、乗る時間帯を間違えた\\nみたいだな……ぎゅむっ",
-   "en": "",
-   "status": "todo",
+   "en": "Looks like we picked the\\nwrong time to ride... Urgh!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -168,8 +168,8 @@
    "speaker": "サリエル",
    "orig_len": 45,
    "jp": "うぎゅっ……か、体がっ、\\n押しつぶされてますっ",
-   "en": "",
-   "status": "todo",
+   "en": "Ugggh... M-My body's being squished flat!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -182,8 +182,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 49,
    "jp": "し、しかたがない。\\n少しの間、がまんしよう……あっ",
-   "en": "",
-   "status": "todo",
+   "en": "N-Nothing we can do about it.\\nJust bear with it for a bit... Whoa!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -196,8 +196,8 @@
    "speaker": "サリエル",
    "orig_len": 6,
    "jp": "あ……",
-   "en": "",
-   "status": "todo",
+   "en": "Ah...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -210,8 +210,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 30,
    "jp": "わ、悪い。背中から押されて……",
-   "en": "",
-   "status": "todo",
+   "en": "S-Sorry. Someone pushed me from behind...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -224,8 +224,8 @@
    "speaker": "サリエル",
    "orig_len": 60,
    "jp": "いえ。良いのです。\\n海夢と密着するの、\\n気持ちいいですから……",
-   "en": "",
-   "status": "todo",
+   "en": "No, it is quite all right. Being pressed so\\nclose against you feels wonderful, Kaimu...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -238,8 +238,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 78,
    "jp": "……言葉に出してそんなこと\\n言うなよ。こっちまで恥ずかしく\\nなってくるじゃないか",
-   "en": "",
-   "status": "todo",
+   "en": "...Don't say stuff like that out loud.\\nYou're making me embarrassed too!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -252,8 +252,8 @@
    "speaker": "サリエル",
    "orig_len": 80,
    "jp": "すいません。でも……嗚呼、\\nこの肌と肌が強くぶつかり合う\\n感じが、たまらなく……っ",
-   "en": "",
-   "status": "todo",
+   "en": "My apologies. Still... Ohh, this\\nfeeling of skin pressing so firmly\\nagainst skin is just irresistible...!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -266,8 +266,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 74,
    "jp": "うう……暑いやら柔らかいやら……\\n早いところここから\\n抜け出したいんだが……",
-   "en": "",
-   "status": "todo",
+   "en": "Ugh... It's so hot and soft... I really wanna\\nget out of here as fast as possible...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -280,8 +280,8 @@
    "speaker": "アナウンス",
    "orig_len": 49,
    "jp": "え～、次は、北風間～、北風間～。\\nお出口、左側です",
-   "en": "",
-   "status": "todo",
+   "en": "Next stop: Kita-Kazama, Kita-Kazama.\\nThe doors on the left side will open.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -294,8 +294,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 47,
    "jp": "おっ、あそこに座ってる人、\\n降りる準備を始めたぞ",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, the person sitting over\\nthere is getting ready to get off.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -308,8 +308,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 74,
    "jp": "一人分だけど、今から準備して\\nおけば、なんとかあの席を\\n確保できそうだな……",
-   "en": "",
-   "status": "todo",
+   "en": "It's only one seat, but if we get ready\\nnow, we might manage to snag it...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -321,8 +321,8 @@
    "choice_count": 2,
    "orig_len": 54,
    "jp": "【さて、どうしようか…】\\nサリエルに座らせる\\n自分が座る",
-   "en": "",
-   "status": "todo",
+   "en": "[Now, what to do...]\\nLet Sariel have the seat\\nTake the seat myself",
+   "status": "done",
    "notes": ""
   },
   {
@@ -335,8 +335,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 14,
    "jp": "おい、サリエル",
-   "en": "",
-   "status": "todo",
+   "en": "Hey, Sariel.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -349,8 +349,8 @@
    "speaker": "サリエル",
    "orig_len": 14,
    "jp": "なんでしょう？",
-   "en": "",
-   "status": "todo",
+   "en": "Yes, what is it?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -363,8 +363,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 90,
    "jp": "あそこに座ってる客が次の駅で\\n降りそうだから、あの人が立ち\\n上がったらすぐにあの席に座るんだ",
-   "en": "",
-   "status": "todo",
+   "en": "Looks like the passenger sitting over\\nthere is getting off at the next stop. The\\nsecond they stand up, grab that seat.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -377,8 +377,8 @@
    "speaker": "サリエル",
    "orig_len": 4,
    "jp": "え？",
-   "en": "",
-   "status": "todo",
+   "en": "Huh?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -391,8 +391,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 82,
    "jp": "ラッシュの席は早いもの\\n勝ちだからな。一瞬の気の緩みが\\n敗北の元だ。気合入れて行けよ",
-   "en": "",
-   "status": "todo",
+   "en": "During rush hour, seats are first come,\\nfirst served. One second of hesitation\\nmeans defeat. Give it everything you've got!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -405,8 +405,8 @@
    "speaker": "サリエル",
    "orig_len": 24,
    "jp": "わかりました。頑張ります",
-   "en": "",
-   "status": "todo",
+   "en": "Understood. I will do my best!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -419,8 +419,8 @@
    "speaker": "アナウンス",
    "orig_len": 74,
    "jp": "北風間～、北風間～。お出口、\\n左側です。お忘れ物のないよう、\\nご注意ください",
-   "en": "",
-   "status": "todo",
+   "en": "Kita-Kazama, Kita-Kazama. The doors on\\nthe left side will open. Please be sure\\nnot to leave any belongings behind.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -433,8 +433,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 12,
    "jp": "ほら、行けっ",
-   "en": "",
-   "status": "todo",
+   "en": "Come on, go!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -447,8 +447,8 @@
    "speaker": "サリエル",
    "orig_len": 12,
    "jp": "は……はいっ",
-   "en": "",
-   "status": "todo",
+   "en": "Y... Yes!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -461,8 +461,8 @@
    "speaker": "サリエル",
    "orig_len": 4,
    "jp": "……",
-   "en": "",
-   "status": "todo",
+   "en": "...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -475,8 +475,8 @@
    "speaker": "サリエル",
    "orig_len": 16,
    "jp": "海夢、座ったよ！",
-   "en": "",
-   "status": "todo",
+   "en": "Kaimu, I got the seat!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -489,8 +489,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 24,
    "jp": "バカ！　大きな声出すな！",
-   "en": "",
-   "status": "todo",
+   "en": "Dummy! Don't yell so loud!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -503,8 +503,8 @@
    "speaker": "サリエル",
    "orig_len": 6,
    "jp": "あ……",
-   "en": "",
-   "status": "todo",
+   "en": "Ah...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -517,8 +517,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 92,
    "jp": "それに、電車の中で走るな。\\nめちゃくちゃ周囲に迷惑かけてるか\\nら、白い目で見られてるじゃないか",
-   "en": "",
-   "status": "todo",
+   "en": "And don't run inside a train! You made\\na huge nuisance of yourself--look\\nat all the glares we're getting!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -531,8 +531,8 @@
    "speaker": "サリエル",
    "orig_len": 26,
    "jp": "はっ！　そ、そうですね……",
-   "en": "",
-   "status": "todo",
+   "en": "Gasp! Y-You're right...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -545,8 +545,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 59,
    "jp": "うう、おかげで駅に降りるまで、\\nものすごく気まずいじゃないか",
-   "en": "",
-   "status": "todo",
+   "en": "Ugh, now it's gonna be super\\nawkward until we get to our stop.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -559,8 +559,8 @@
    "speaker": "サリエル",
    "orig_len": 20,
    "jp": "ご、ごめんなさい……",
-   "en": "",
-   "status": "todo",
+   "en": "I-I'm sorry...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -573,8 +573,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 39,
    "jp": "……罰として、後から\\n『お尻ペンペン』な",
-   "en": "",
-   "status": "todo",
+   "en": "...As punishment, you're\\ngetting a \"Spanking\" later.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -587,8 +587,8 @@
    "speaker": "サリエル",
    "orig_len": 16,
    "jp": "お尻、ペンペン？",
-   "en": "",
-   "status": "todo",
+   "en": "A... spanking?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -601,8 +601,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 62,
    "jp": "おまえにとっては、\\nただの快楽にしかならない\\nかもしれないけどな",
-   "en": "",
-   "status": "todo",
+   "en": "Though for you, that might just\\nend up being pure pleasure.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -615,8 +615,8 @@
    "speaker": "サリエル",
    "orig_len": 45,
    "jp": "そうなのですか？\\nそれは……今から楽しみですっ",
-   "en": "",
-   "status": "todo",
+   "en": "Is that so? Then... I can hardly wait!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -629,8 +629,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 22,
    "jp": "少しは反省しただろう？",
-   "en": "",
-   "status": "todo",
+   "en": "You learned your lesson a little, didn't you?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -643,8 +643,8 @@
    "speaker": "アナウンス",
    "orig_len": 74,
    "jp": "北風間～、北風間～。お出口、\\n左側です。お忘れ物のないよう、\\nご注意ください",
-   "en": "",
-   "status": "todo",
+   "en": "Kita-Kazama, Kita-Kazama. The doors on\\nthe left side will open. Please be sure\\nnot to leave any belongings behind.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -657,8 +657,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 37,
    "jp": "よし、あの人が席を立ったぞ！\\nいまだっ",
-   "en": "",
-   "status": "todo",
+   "en": "All right, they stood up! Now's my chance!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -671,8 +671,8 @@
    "speaker": "サリエル",
    "orig_len": 8,
    "jp": "あっ……",
-   "en": "",
-   "status": "todo",
+   "en": "Ah...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -685,8 +685,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 20,
    "jp": "よし、間に合った……",
-   "en": "",
-   "status": "todo",
+   "en": "Nice, made it in time...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -699,8 +699,8 @@
    "speaker": "サリエル",
    "orig_len": 30,
    "jp": "あ、海夢。席、見つかったんだね",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, Kaimu. You found a seat.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -713,8 +713,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 28,
    "jp": "ああ、一人分だけど少しは……",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah, only room for one, though...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -727,8 +727,8 @@
    "speaker": "サリエル",
    "orig_len": 6,
    "jp": "わっ！",
-   "en": "",
-   "status": "todo",
+   "en": "Whoa!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -741,8 +741,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 37,
    "jp": "サリエル、\\nしっかりつかまっておけよ！",
-   "en": "",
-   "status": "todo",
+   "en": "Hold on tight, Sariel!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -755,8 +755,8 @@
    "speaker": "サリエル",
    "orig_len": 28,
    "jp": "はい……っ、ぎゅむむむむ……",
-   "en": "",
-   "status": "todo",
+   "en": "Yes...! Mmmghhh...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -769,8 +769,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 90,
    "jp": "ふーっ、やっぱり、次の駅で降りる\\nとはいえ、少しでも座れると、\\n体力が全然ちがうんだよな……",
-   "en": "",
-   "status": "todo",
+   "en": "Phew... Even if we're getting off\\nat the next stop, sitting down even\\nbriefly saves so much energy...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -783,8 +783,8 @@
    "speaker": "サリエル",
    "orig_len": 24,
    "jp": "ぎゅ、ぎゅむっ、あっ……",
-   "en": "",
-   "status": "todo",
+   "en": "Mm-mmgh, ah...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -797,8 +797,8 @@
    "speaker": "サリエル",
    "orig_len": 55,
    "jp": "ああっ、またこのぎゅうぎゅうっ\\nとした感じ……あ、ああっ",
-   "en": "",
-   "status": "todo",
+   "en": "Aah, that tightly packed,\\nsquished feeling again... Ah, aah...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -811,8 +811,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 10,
    "jp": "大丈夫か？",
-   "en": "",
-   "status": "todo",
+   "en": "You okay?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -825,8 +825,8 @@
    "speaker": "サリエル",
    "orig_len": 84,
    "jp": "満員電車って……すごく、\\nいいものですね……この、押される\\nのが……やっぱり気持ちいい",
-   "en": "",
-   "status": "todo",
+   "en": "Packed trains really are... so\\nwonderful... Being squeezed like\\nthis... really does feel great...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -839,8 +839,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 63,
    "jp": "そ、そうなんだ。確かに、サリエル\\nにはちょうどいいかも知れないな",
-   "en": "",
-   "status": "todo",
+   "en": "I-Is that right? Guess it really\\nmight be right up your alley, Sariel.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -853,8 +853,8 @@
    "speaker": "サリエル",
    "orig_len": 28,
    "jp": "はい……ぎゅむっ、むむむっ！",
-   "en": "",
-   "status": "todo",
+   "en": "Yes... Mmph, mmmph!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -867,8 +867,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 78,
    "jp": "まあ俺たちも次の駅で降りるから、\\nあと少しだけ、その快感、\\n存分に楽しんでおきな",
-   "en": "",
-   "status": "todo",
+   "en": "Well, we're getting off at the next\\nstop anyway, so enjoy that pleasure\\nto your heart's content a little longer.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -881,8 +881,8 @@
    "speaker": "サリエル",
    "orig_len": 14,
    "jp": "は……はいっ！",
-   "en": "",
-   "status": "todo",
+   "en": "Y... Yes!",
+   "status": "done",
    "notes": ""
   }
  ]

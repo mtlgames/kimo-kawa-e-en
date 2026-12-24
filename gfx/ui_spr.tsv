@@ -1,0 +1,101 @@
+stem	cells	label	jp	en
+title/cell/title_push	c01	new_game	ニューゲーム	New Game
+title/cell/title_push	c02	continue	コンティニュー	Continue
+title/cell/title_push	c03	extras	おまけ	Extras
+title/cell/title_push	c04	options	オプション	Options
+title/cell/title_prt	c01,c08..c18,c52,c55	slot1	スロット1	Slot 1
+title/cell/title_prt	c02,c19..c29,c53,c56	slot2	スロット2	Slot 2
+title/cell/title_prt	c03,c30..c40,c54,c57	slot3	スロット3	Slot 3
+title/cell/title_prt	c18,c29,c40	qsave_thumb	中断データ	Quick-Save\nData
+title/cell/title_prt	c42	back	もどる	Back
+title/cell/title_prt	c43	erase_all	データ全消去	Erase All Data
+title/cell/title_prt	c47,c48	qsave_btn	中断データ	Quick-Save\nData
+save/cell/save_prt	c00	qsave_q	中断する？	Quick-Save?
+save/cell/save_prt	c01	save_q	セーブする？	Save?
+save/cell/save_prt	c02	slot1	スロット1	Slot 1
+save/cell/save_prt	c03	slot2	スロット2	Slot 2
+save/cell/save_prt	c04	slot3	スロット3	Slot 3
+save/cell/save_prt	c02..c04,c39	playthrough	周目	Run
+save/cell/save_prt	c02..c04,c39	late_night	深夜	Late Night
+save/cell/save_prt	c02..c04,c39	play_time	プレイじかん	Play Time
+save/cell/save_prt	c05	evening	夜	Evening
+save/cell/save_prt	c06	morning	午前	Morning
+save/cell/save_prt	c07	afternoon	午後	Afternoon
+save/cell/save_prt	c10	yes	はい	Yes
+save/cell/save_prt	c11	no	いいえ	No
+save/cell/save_prt	c34	qsave_thumb	中断データ	Quick-Save\nData
+save/cell/save_prt	c38	back	もどる	Back
+save/cell/load_prt	c00	start_game	ゲームをはじめる	Start Game
+save/cell/load_prt	c01	erase_q	データを消去する	Erase Data
+save/cell/load_prt	c02	slot1	スロット1	Slot 1
+save/cell/load_prt	c03	slot2	スロット2	Slot 2
+save/cell/load_prt	c04	slot3	スロット3	Slot 3
+save/cell/load_prt	c02..c04	playthrough	周目	Run
+save/cell/load_prt	c02..c04	late_night	深夜	Late Night
+save/cell/load_prt	c02..c04	play_time	プレイじかん	Play Time
+save/cell/load_prt	c05	evening	夜	Evening
+save/cell/load_prt	c06	morning	午前	Morning
+save/cell/load_prt	c07	afternoon	午後	Afternoon
+save/cell/load_prt	c08	erase_btn	データ消去	Erase Data
+save/cell/load_prt	c10	yes	はい	Yes
+save/cell/load_prt	c11	no	いいえ	No
+save/cell/load_prt	c34	qsave_thumb	中断データ	Quick-Save\nData
+save/cell/load_prt	c40	back	もどる	Back
+adv/cell/adv_menu	c00	menu	メニュー	Menu
+adv/cell/adv_menu	c01	back	もどる	Back
+adv/cell/adv_menu	c02	next	すすむ	Next
+adv/cell/adv_menu	c03	skip	スキップ	Skip
+adv/cell/adv_menu	c04	window	ウインドウ	Window
+board/cell/brd_sts_chr00	c35	maron_slice	まろん	Maron
+board/cell/brd_sts_chr00	c36	korone	コロネ	Korone
+board/cell/brd_sts_chr00	c37	maron	まろん	Maron
+board/cell/brd_sts_chr00	c38	sango	さんご	Sango
+board/cell/brd_sts_chr00	c39	doris	ドリス	Doris
+board/cell/brd_sts_chr00	c40	sariel	サリエル	Sariel
+board/cell/brd_sts_chr00	c41	aira	あいら	Aira
+board/cell/brd_sts_chr00	c78	morning	午前	Morning
+board/cell/brd_sts_chr00	c79	afternoon	午後	Afternoon
+board/cell/brd_sts_chr00	c80	evening	夜	Evening
+board/cell/brd_sts_chr00	c81	late_night	深夜	Late Night
+board/cell/config	c01	ret_title_q	タイトルへもどりますか？	Return to Title?
+board/cell/config	c02	qsave_q	ゲームを中断しますか？	Quick-Save Game?
+board/cell/config	c03	game_config	ゲームコンフィグ	Game Config
+board/cell/config	c04	qsave	ゲーム中断	Quick-Save
+board/cell/config	c05	options	オプション	Options
+board/cell/config	c06	to_title	タイトルへ	To Title
+board/cell/config	c07	back	もどる	Back
+board/cell/config	c09	yes	はい	Yes
+board/cell/config	c10	no	いいえ	No
+select/cell/crs_chr	c00	course_select	コース選択	Course Select
+select/cell/crs_chr	c01	remedial	学校補習	Remedial Classes
+select/cell/crs_chr	c02	overseas	海外旅行	Overseas Trip
+select/cell/crs_chr	c03	camp	林間学校	Mountain Camp
+select/cell/eiga_chr	c01	genre_select	ジャンル選択	Genre Select
+select/cell/eiga_chr	c02	comedy	コメディ	Comedy
+select/cell/eiga_chr	c03	animal	動物モノ	Animal
+select/cell/eiga_chr	c04	romance	恋愛モノ	Romance
+select/cell/eiga_chr	c05	historical	歴史モノ	Historical
+select/cell/eiga_chr	c06	horror	ホラー	Horror
+select/cell/eiga_chr	c07	success	サクセスストーリー	Success Story
+select/cell/sentaku_chr	c01	char_select	キャラクター選択	Character Select
+select/cell/sentaku_chr	c18	korone	コロネ	Korone
+select/cell/sentaku_chr	c19	maron	まろん	Maron
+select/cell/sentaku_chr	c20	sango	さんご	Sango
+select/cell/sentaku_chr	c22	aira	あいら	Aira
+select/cell/sentaku_chr	c23	sariel	サリエル	Sariel
+select/cell/sentaku_chr	c24	doris	ドリス	Doris
+extra/cell/extra_cg_pt	c00	cg_mode	CGモード	CG Mode
+extra/cell/extra_minia_pt	c00	character	キャラ別	Character
+extra/cell/extra_minia_pt	c07	spanking	お尻ペンペン	Spanking
+extra/cell/extra_minia_pt	c08	cg_mode	CGモード	CG Mode
+extra/cell/extra_minia_pt	c09	back	もどる	Back
+extra/cell/extra_minia_pt	c10	cast_off	キャスト・オフ	Cast-Off
+extra/cell/extra_minia_pt	c11	tebasaki	九死にテバサキ	Tebasaki\nin Peril
+extra/cell/extra_minia_pt	c12	treatment	治療は迅速に！	Quick\nTreatment!
+extra/cell/extra_minia_pt	c13	stretching	柔軟体操	Stretching\nExercises
+extra/cell/extra_minia_pt	c14	dash_catch	ダッシュ&キャッチ	Dash &\nCatch
+extra/cell/extra_minia_pt	c15	worth_money	お金の価値は…	The Worth\nof Money...
+extra/cell/extra_minib_pt	c00	spanking	お尻ペンペン	Spanking
+extra/cell/extra_minib_pt	c07	character	キャラ別	Character
+extra/cell/extra_minib_pt	c08	cg_mode	CGモード	CG Mode
+extra/cell/extra_minib_pt	c09	back	もどる	Back

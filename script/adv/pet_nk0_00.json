@@ -14,8 +14,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 24,
    "jp": "ドリス……もう寝たかな？",
-   "en": "",
-   "status": "todo",
+   "en": "Doris... Are you asleep yet?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -28,8 +28,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 32,
    "jp": "うわっ！　な、なんだあの光は！？",
-   "en": "",
-   "status": "todo",
+   "en": "Whoa! Wh-What's that glow?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,8 +42,8 @@
    "speaker": "ドリス",
    "orig_len": 8,
    "jp": "…………",
-   "en": "",
-   "status": "todo",
+   "en": "...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -56,8 +56,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 61,
    "jp": "……な、なんだ……ドリスの目が\\n光ってるだけか。起きてたんだな",
-   "en": "",
-   "status": "todo",
+   "en": "...Phew, it's just Doris's eyes\\nglowing. So you're still awake.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -70,8 +70,8 @@
    "speaker": "ドリス",
    "orig_len": 12,
    "jp": "海夢サン……",
-   "en": "",
-   "status": "todo",
+   "en": "Kaimu-san...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -84,8 +84,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 49,
    "jp": "ぞくっ……と、とりあえず、\\n部屋の灯り、つけるぞ？",
-   "en": "",
-   "status": "todo",
+   "en": "Brrr... L-Let me turn the\\nroom light on first, okay?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -98,8 +98,8 @@
    "speaker": "ドリス",
    "orig_len": 12,
    "jp": "ハ、ハイ……",
-   "en": "",
-   "status": "todo",
+   "en": "Y-Yes...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -112,8 +112,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 30,
    "jp": "どうしたんだ？　眠れないのか？",
-   "en": "",
-   "status": "todo",
+   "en": "What's wrong? Can't sleep?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,8 +126,8 @@
    "speaker": "ドリス",
    "orig_len": 55,
    "jp": "ハイ……チョット、今日ハ昼寝ヲ\\nタップリシテシマイマシテ",
-   "en": "",
-   "status": "todo",
+   "en": "Yes... I took rather a long\\nnap earlier today, you see.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -140,8 +140,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 32,
    "jp": "ああ、そういえば寝てたな、豪快に",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, now that you mention\\nit, you really did crash hard.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "ドリス",
    "orig_len": 82,
    "jp": "ハイ……今日ハ風モアッテ、\\nトテモ涼シクテ気持チヨカッタモノ\\nデスカラ、ツイツイ……",
-   "en": "",
-   "status": "todo",
+   "en": "Yes... There was a lovely cool\\nbreeze today, and it felt so\\npleasant that I simply drifted off...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -168,8 +168,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 59,
    "jp": "あんまり気持ちがいい天気っていう\\nのも、困りものなんだな……",
-   "en": "",
-   "status": "todo",
+   "en": "Guess weather that's TOO nice\\ncan be a problem in its own way...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -182,8 +182,8 @@
    "speaker": "ドリス",
    "orig_len": 61,
    "jp": "ソレデ、ドウヤッテ眠気ヲ誘オウ\\nカト、考エテイタトコロナノデス",
-   "en": "",
-   "status": "todo",
+   "en": "So I was just thinking about how I\\nmight coax myself into feeling sleepy.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -196,8 +196,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 47,
    "jp": "そうだなあ……\\nそしたら、本でも読んでやろうか？",
-   "en": "",
-   "status": "todo",
+   "en": "Hmm... Then how about I read a book to you?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -210,8 +210,8 @@
    "speaker": "ドリス",
    "orig_len": 18,
    "jp": "エ？　本当デスカ？",
-   "en": "",
-   "status": "todo",
+   "en": "Oh? Truly?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -224,8 +224,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 84,
    "jp": "目を閉じて、物語に思いを馳せ\\nながら夢の世界に行く、って\\nいうのも、いいんじゃないか？",
-   "en": "",
-   "status": "todo",
+   "en": "Closing your eyes and drifting off\\nto dreamland while picturing a story\\nsounds pretty nice, doesn't it?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -238,8 +238,8 @@
    "speaker": "ドリス",
    "orig_len": 57,
    "jp": "素晴ラシイデス！　ソレナラ\\nワタシ、ユックリ寝ラレソウデス",
-   "en": "",
-   "status": "todo",
+   "en": "How wonderful! That sounds like\\nit will help me fall fast asleep.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -252,8 +252,8 @@
    "speaker": "ドリス",
    "orig_len": 22,
    "jp": "アリガトウゴザイマス！",
-   "en": "",
-   "status": "todo",
+   "en": "Thank you very much!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -266,8 +266,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 47,
    "jp": "ははは。そんな、\\n俺の手を取って喜ばなくても……",
-   "en": "",
-   "status": "todo",
+   "en": "Hahaha. You don't have to grab\\nmy hands and get THAT excited...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -280,8 +280,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 49,
    "jp": "よし、それじゃあ、よさそうな\\n本を持ってきてやるな",
-   "en": "",
-   "status": "todo",
+   "en": "All right, then I'll go grab\\na good book for you.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -294,8 +294,8 @@
    "speaker": "ドリス",
    "orig_len": 4,
    "jp": "ハイ",
-   "en": "",
-   "status": "todo",
+   "en": "Yes.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -308,8 +308,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 35,
    "jp": "さて……\\nどんな本を読んでやろうかな",
-   "en": "",
-   "status": "todo",
+   "en": "Now then... What kind of\\nbook should I read to her?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -321,8 +321,8 @@
    "choice_count": 2,
    "orig_len": 66,
    "jp": "【どちらの本にしようかな？】\\n心温まる童話\\n身の毛もよだつホラー小説",
-   "en": "",
-   "status": "todo",
+   "en": "[Which book should I pick?]\\nA heartwarming fairy tale\\nA spine-chilling horror novel",
+   "status": "done",
    "notes": ""
   },
   {
@@ -335,8 +335,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 82,
    "jp": "やっぱり寝しなに読み聞かせる本\\nって言ったら、童話だよな。\\nこのあたりの本でいいかな",
-   "en": "",
-   "status": "todo",
+   "en": "When it comes to bedtime stories,\\nyou can't beat a fairy tale.\\nSomething like this should do.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -349,8 +349,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 22,
    "jp": "よし、それじゃあ読むぞ",
-   "en": "",
-   "status": "todo",
+   "en": "All right, I'll start reading.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -363,8 +363,8 @@
    "speaker": "ドリス",
    "orig_len": 4,
    "jp": "ハイ",
-   "en": "",
-   "status": "todo",
+   "en": "Yes.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -377,8 +377,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 35,
    "jp": "『むかしむかし、\\nあるところに……』",
-   "en": "",
-   "status": "todo",
+   "en": "\"Once upon a time, long, long ago...\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -391,8 +391,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 57,
    "jp": "『そして、おじいさんといつまでも\\n幸せに暮らしましたとさ』",
-   "en": "",
-   "status": "todo",
+   "en": "\"...And they lived happily\\never after with the old man.\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -405,8 +405,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 20,
    "jp": "ふう……眠ったかな？",
-   "en": "",
-   "status": "todo",
+   "en": "Phew... Did she fall asleep?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -419,8 +419,8 @@
    "speaker": "ドリス",
    "orig_len": 98,
    "jp": "アア……大変素敵ナオ話デシタワ。\\n特ニらすとデ、今マデ自分勝手ダッ\\nタ主人公ガ、初メテ人ノタメニ……",
-   "en": "",
-   "status": "todo",
+   "en": "Oh... That was a truly wonderful story.\\nEspecially the ending, when the selfish\\nprotagonist finally acted for others...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -433,8 +433,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 12,
    "jp": "あちゃー……",
-   "en": "",
-   "status": "todo",
+   "en": "Uh-oh...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -447,8 +447,8 @@
    "speaker": "ドリス",
    "orig_len": 51,
    "jp": "ネエ、次ハドンナオ話シヲ聞カセテ\\nモラエルノデスカ？",
-   "en": "",
-   "status": "todo",
+   "en": "Say, what sort of story\\nwill you read to me next?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -461,8 +461,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 57,
    "jp": "話に引き込まれすぎて、逆に目が\\nさえちゃったみたいだな……",
-   "en": "",
-   "status": "todo",
+   "en": "She got so absorbed in the story\\nthat she's wide awake now...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -475,8 +475,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 51,
    "jp": "何がいいのか、良くわからないから\\n適当に持っていくか",
-   "en": "",
-   "status": "todo",
+   "en": "I don't really know what's good, so\\nI'll just grab something at random.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -489,8 +489,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 68,
    "jp": "どれどれ……『学校の身の毛も\\nよだつ怪談特選集』。\\nああ、ホラー小説か",
-   "en": "",
-   "status": "todo",
+   "en": "Let's see... \"Best Spine-Chilling School\\nGhost Stories.\" Oh, a horror novel.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -503,8 +503,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 55,
    "jp": "ま、いいだろ。丁度俺も買っただけ\\nでまだ読んでなかったし",
-   "en": "",
-   "status": "todo",
+   "en": "Eh, why not. I actually bought this and\\nnever got around to reading it anyway.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -517,8 +517,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 26,
    "jp": "よし、それじゃあはじめるぞ",
-   "en": "",
-   "status": "todo",
+   "en": "All right, I'm starting.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -531,8 +531,8 @@
    "speaker": "ドリス",
    "orig_len": 4,
    "jp": "ハイ",
-   "en": "",
-   "status": "todo",
+   "en": "Yes.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -545,8 +545,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 57,
    "jp": "『それはそれは、誰も知らない\\n知ってはいけない、物語……』",
-   "en": "",
-   "status": "todo",
+   "en": "\"This is a tale that no one knows--a\\ntale that must never be known...\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -559,8 +559,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 56,
    "jp": "『そして、暗闇の中……\\nピチャ……ピチャと\\n不気味な音が』",
-   "en": "",
-   "status": "todo",
+   "en": "\"And then, out of the darkness... an\\neerie wet sound... squelch, squelch...\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -573,8 +573,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 45,
    "jp": "『だんだんこちらに\\n近づいてくるのが、判った』",
-   "en": "",
-   "status": "todo",
+   "en": "\"I realized it was slowly\\ncreeping closer toward me.\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -587,8 +587,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 54,
    "jp": "『体を震わせながら\\nその音から逃げるように\\n奥へ進むと』",
-   "en": "",
-   "status": "todo",
+   "en": "\"Trembling, I fled deeper inside\\nto escape the sound, and then...\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -601,8 +601,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 47,
    "jp": "『目の前に、怪しい光が、\\nぽうっと浮かんで……』",
-   "en": "",
-   "status": "todo",
+   "en": "\"Right before my eyes, an\\neerie light floated into view...\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -615,8 +615,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 10,
    "jp": "……っ！！",
-   "en": "",
-   "status": "todo",
+   "en": "...!!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -629,8 +629,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 51,
    "jp": "うー、怖っ！　読んでてだんだん\\n鳥肌が立ってきた……",
-   "en": "",
-   "status": "todo",
+   "en": "Ugh, creepy! I'm getting\\ngoosebumps just reading this...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -643,8 +643,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 86,
    "jp": "やっぱり、ホラーを寝しなに読むの\\nは間違ってたな……俺、夜中トイレ\\nに行けなくなりそうだ",
-   "en": "",
-   "status": "todo",
+   "en": "Reading horror before bed was\\na mistake after all... I won't be\\nable to use the bathroom tonight.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -657,8 +657,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 35,
    "jp": "なあドリス、やっぱり、\\n違う本に……",
-   "en": "",
-   "status": "todo",
+   "en": "Hey, Doris, maybe we should\\nswitch to a different book...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -671,8 +671,8 @@
    "speaker": "ドリス",
    "orig_len": 14,
    "jp": "……すー、すー",
-   "en": "",
-   "status": "todo",
+   "en": "...Zzz, zzz...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -685,8 +685,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 26,
    "jp": "……ドリス？　寝てるのか？",
-   "en": "",
-   "status": "todo",
+   "en": "...Doris? Are you asleep?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -699,8 +699,8 @@
    "speaker": "ドリス",
    "orig_len": 10,
    "jp": "すー、すー",
-   "en": "",
-   "status": "todo",
+   "en": "Zzz, zzz...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -713,8 +713,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 94,
    "jp": "寝ちゃってる……こんな身の毛も\\nよだつようなホラー小説って、眠気\\nを誘うほど心地いいものなのか？",
-   "en": "",
-   "status": "todo",
+   "en": "She's out cold... Is a spine-chilling\\nhorror novel really soothing\\nenough to put someone to sleep?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -727,8 +727,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 37,
    "jp": "それとも、\\nドリスが普通じゃないだけ？",
-   "en": "",
-   "status": "todo",
+   "en": "Or is Doris just not normal?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -741,8 +741,8 @@
    "speaker": "ドリス",
    "orig_len": 16,
    "jp": "むにゃむにゃ……",
-   "en": "",
-   "status": "todo",
+   "en": "Mumble, mumble...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -755,8 +755,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 43,
    "jp": "ま、なんにせよドリスが\\n寝てくれてよかったよ",
-   "en": "",
-   "status": "todo",
+   "en": "Well, either way, I'm glad Doris fell asleep.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -769,8 +769,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 55,
    "jp": "さて、俺は部屋に戻って、\\nこれから……この続きでも読むか",
-   "en": "",
-   "status": "todo",
+   "en": "Guess I'll head back to my room\\nand... read the rest of this.",
+   "status": "done",
    "notes": ""
   }
  ]

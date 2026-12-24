@@ -14,8 +14,8 @@
    "speaker": "サリエル",
    "orig_len": 32,
    "jp": "海夢、聞きたいことがあるのですが",
-   "en": "",
-   "status": "todo",
+   "en": "Kaimu, there is something\\nI would like to ask you.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -28,8 +28,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 8,
    "jp": "なんだ？",
-   "en": "",
-   "status": "todo",
+   "en": "What is it?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,8 +42,8 @@
    "speaker": "サリエル",
    "orig_len": 53,
    "jp": "あのたくさん並んだ四角い箱は、\\nいったい何なのですか？",
-   "en": "",
-   "status": "todo",
+   "en": "Just what on earth are all those\\nsquare boxes lined up over there?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -56,8 +56,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 26,
    "jp": "ああ、あれか。プリクラだよ",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, those? That's purikura.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -70,8 +70,8 @@
    "speaker": "サリエル",
    "orig_len": 10,
    "jp": "プリクラ？",
-   "en": "",
-   "status": "todo",
+   "en": "Purikura?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -84,8 +84,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 53,
    "jp": "友達とあの中で写真を撮って、\\nシールにしてもらう機械だ",
-   "en": "",
-   "status": "todo",
+   "en": "Machines where you take pictures with\\nfriends and print them out as stickers.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -98,8 +98,8 @@
    "speaker": "サリエル",
    "orig_len": 22,
    "jp": "ふむふむ、なるほど……",
-   "en": "",
-   "status": "todo",
+   "en": "Hmm, I see, I see...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -112,8 +112,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 82,
    "jp": "自分で好きな文字が書けたり\\n絵をつけたりもできるから、\\n女子が好んでよく撮ってるけど",
-   "en": "",
-   "status": "todo",
+   "en": "You can write whatever text you\\nwant or draw doodles on them,\\nso girls love taking them, but...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,8 +126,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 22,
    "jp": "俺は、あんまりだな……",
-   "en": "",
-   "status": "todo",
+   "en": "I'm not really into them...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -140,8 +140,8 @@
    "speaker": "サリエル",
    "orig_len": 8,
    "jp": "……海夢",
-   "en": "",
-   "status": "todo",
+   "en": "...Kaimu.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 35,
    "jp": "な、なんだよ。\\nその熱い眼差しは……",
-   "en": "",
-   "status": "todo",
+   "en": "Wh-What's with that intense stare...?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -168,8 +168,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 35,
    "jp": "もしかして……\\nやってみたい、のか？",
-   "en": "",
-   "status": "todo",
+   "en": "Wait... do you wanna try it?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -182,8 +182,8 @@
    "speaker": "サリエル",
    "orig_len": 35,
    "jp": "はい！　できれば、\\n海夢と一緒に……",
-   "en": "",
-   "status": "todo",
+   "en": "Yes! With you, Kaimu, if possible...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -196,8 +196,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 63,
    "jp": "しょうがないなあ。プリクラを一人\\nで撮るのは、むなしいからな……",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, all right. Taking purikura all by\\nyourself is pretty sad, after all...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -210,8 +210,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 32,
    "jp": "それじゃあ、手前のあそこで撮るぞ",
-   "en": "",
-   "status": "todo",
+   "en": "Okay, let's use that one right in front.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -224,8 +224,8 @@
    "speaker": "サリエル",
    "orig_len": 22,
    "jp": "ありがとうございますっ",
-   "en": "",
-   "status": "todo",
+   "en": "Thank you very much!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -238,8 +238,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 37,
    "jp": "さ、向こう側に行って、\\n落書きの時間だ",
-   "en": "",
-   "status": "todo",
+   "en": "All right, head around to the\\nother side--it's doodling time.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -252,8 +252,8 @@
    "speaker": "サリエル",
    "orig_len": 43,
    "jp": "これは、どんなことを\\n描けばよいのでしょう？",
-   "en": "",
-   "status": "todo",
+   "en": "What sort of things should I draw on this?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -266,8 +266,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 41,
    "jp": "好きなこと描けばいいんだよ。\\nたとえば……",
-   "en": "",
-   "status": "todo",
+   "en": "Whatever you want. For example...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -279,8 +279,8 @@
    "choice_count": 2,
    "orig_len": 50,
    "jp": "【何を書こうかな……】\\n名前を入れる\\n顔に落書きする",
-   "en": "",
-   "status": "todo",
+   "en": "[What should I draw...]\\nWrite our names\\nDoodle on her face",
+   "status": "done",
    "notes": ""
   },
   {
@@ -293,8 +293,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 14,
    "jp": "こんなふうにさ",
-   "en": "",
-   "status": "todo",
+   "en": "Like this.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -307,8 +307,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 26,
    "jp": "『海夢＆サリエル』……っと",
-   "en": "",
-   "status": "todo",
+   "en": "\"Kaimu & Sariel\"... There.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -321,8 +321,8 @@
    "speaker": "サリエル",
    "orig_len": 49,
    "jp": "なるほど。名前を描けば\\nいいのですね。では私も……",
-   "en": "",
-   "status": "todo",
+   "en": "I see. So we just write our\\nnames! Then I shall too...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -335,8 +335,8 @@
    "speaker": "サリエル",
    "orig_len": 18,
    "jp": "『海夢＆サリ』……",
-   "en": "",
-   "status": "todo",
+   "en": "\"Kaimu & Sar\"...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -349,8 +349,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 47,
    "jp": "あっ、おい！　同じことを\\n二度描くやつがいるか！",
-   "en": "",
-   "status": "todo",
+   "en": "H-Hey! Who writes the\\nexact same thing twice?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -363,8 +363,8 @@
    "speaker": "サリエル",
    "orig_len": 63,
    "jp": "あ、そうでした。すいません……\\nこれ、どうしたらよいのでしょう？",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, right. My apologies...\\nWhat should I do about this?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -377,8 +377,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 61,
    "jp": "ほら、ここにケシゴムツールが\\nあるから。これ押して、文字を消せ",
-   "en": "",
-   "status": "todo",
+   "en": "Look, there's an eraser tool right\\nhere. Tap that and erase the letters.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -391,8 +391,8 @@
    "speaker": "サリエル",
    "orig_len": 39,
    "jp": "あ、はい。ケシゴム押して、\\nけしけし……",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, yes. Tap the eraser, and rub, rub...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -405,8 +405,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 41,
    "jp": "あっ、俺が描いた方の\\n名前を消しやがって！",
-   "en": "",
-   "status": "todo",
+   "en": "Hey! You erased the names I wrote instead!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -419,8 +419,8 @@
    "speaker": "サリエル",
    "orig_len": 16,
    "jp": "あっ、しまった！",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, oops!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -433,8 +433,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 57,
    "jp": "もう、どうしてくれるんだ。\\n急いでおまえのやつに書きたせ！",
-   "en": "",
-   "status": "todo",
+   "en": "Man, look what you did! Hurry\\nup and finish writing yours!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -447,8 +447,8 @@
    "speaker": "サリエル",
    "orig_len": 24,
    "jp": "は、はい！　ええとっ……",
-   "en": "",
-   "status": "todo",
+   "en": "Y-Yes! Um...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -461,8 +461,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 30,
    "jp": "あーあ、時間切れになっちゃった",
-   "en": "",
-   "status": "todo",
+   "en": "Aww, we ran out of time.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -475,8 +475,8 @@
    "speaker": "サリエル",
    "orig_len": 49,
    "jp": "ううっ、『海夢＆サリー』\\nになってしまいました……",
-   "en": "",
-   "status": "todo",
+   "en": "Ugh, it came out reading \"Kaimu & Sarie\"...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -489,8 +489,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 70,
    "jp": "なんだか魔法が使えそうな\\n名前だな……。よし、これから\\nサリーって呼ぶか",
-   "en": "",
-   "status": "todo",
+   "en": "Sounds like a magical girl's name... All\\nright, guess I'll call you Sarie from now on.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -503,8 +503,8 @@
    "speaker": "サリエル",
    "orig_len": 22,
    "jp": "そ、それはご勘弁を……",
-   "en": "",
-   "status": "todo",
+   "en": "P-Please spare me that...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -517,8 +517,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 18,
    "jp": "こんなかんじに……",
-   "en": "",
-   "status": "todo",
+   "en": "Kind of like this...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -531,8 +531,8 @@
    "speaker": "サリエル",
    "orig_len": 28,
    "jp": "あっ！　私の顔に、何をっ……",
-   "en": "",
-   "status": "todo",
+   "en": "Ah! What are you doing to my face...?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -545,8 +545,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 64,
    "jp": "こうやって、ちょび髭\\nつけたりとか、他にも……\\nよし、今度は赤だな",
-   "en": "",
-   "status": "todo",
+   "en": "You draw a little mustache like\\nthis, and also... Okay, red next.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -559,8 +559,8 @@
    "speaker": "サリエル",
    "orig_len": 22,
    "jp": "ちょ、ちょっと、海夢！",
-   "en": "",
-   "status": "todo",
+   "en": "H-Hold on, Kaimu!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -573,8 +573,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 74,
    "jp": "うんうん、うずまきほっぺも\\nいいなあ。あとは……\\nスタンプ機能も使ってみるか",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah, yeah, swirly cheeks look\\ngreat too. And let's see... maybe\\ntry the stamp feature as well.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -587,8 +587,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 22,
    "jp": "ええと、これとかいいな",
-   "en": "",
-   "status": "todo",
+   "en": "Let's see, this one's good.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -601,8 +601,8 @@
    "speaker": "サリエル",
    "orig_len": 39,
    "jp": "あっ！　そんな、\\n下品なスタンプをっ……",
-   "en": "",
-   "status": "todo",
+   "en": "Ah! Not such a vulgar stamp...!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -615,8 +615,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 18,
    "jp": "うんうん、上出来♪",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah, yeah, nailed it♪",
+   "status": "done",
    "notes": ""
   },
   {
@@ -629,8 +629,8 @@
    "speaker": "サリエル",
    "orig_len": 62,
    "jp": "そんな下品な落書き、\\n早くやり直してください！\\n早くしないと……",
-   "en": "",
-   "status": "todo",
+   "en": "Please redo those vulgar doodles\\nright away! If you don't hurry...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -643,8 +643,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 14,
    "jp": "時間切れ、だな",
-   "en": "",
-   "status": "todo",
+   "en": "Time's up, huh?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -657,8 +657,8 @@
    "speaker": "サリエル",
    "orig_len": 22,
    "jp": "ううっ……私の顔が……",
-   "en": "",
-   "status": "todo",
+   "en": "Ugh... My poor face...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -671,8 +671,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 35,
    "jp": "うんうん。いい感じに\\n印刷されてるぞ",
-   "en": "",
-   "status": "todo",
+   "en": "Mm-hm. Printed out looking pretty nice.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -685,8 +685,8 @@
    "speaker": "サリエル",
    "orig_len": 39,
    "jp": "あああ、私の顔が、\\nひどいことに……でも",
-   "en": "",
-   "status": "todo",
+   "en": "Oh no, my face looks terrible... Though...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -699,8 +699,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 6,
    "jp": "でも？",
-   "en": "",
-   "status": "todo",
+   "en": "Though?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -713,8 +713,8 @@
    "speaker": "サリエル",
    "orig_len": 86,
    "jp": "海夢が自分の写真そっちのけで、\\n私の顔に落書きしてくれたと\\n思うと、なんだか嬉しいな……",
-   "en": "",
-   "status": "todo",
+   "en": "Knowing you ignored your own\\nphoto just to doodle on my face\\nsomehow makes me happy, Kaimu...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -727,8 +727,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 47,
    "jp": "そういえば、俺、自分の\\nほう何にもしてなかったな",
-   "en": "",
-   "status": "todo",
+   "en": "Come to think of it, I didn't do\\na single thing to my own side.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -741,8 +741,8 @@
    "speaker": "サリエル",
    "orig_len": 28,
    "jp": "ありがとう、海夢。楽しかった",
-   "en": "",
-   "status": "todo",
+   "en": "Thank you, Kaimu. That was fun.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -755,8 +755,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 90,
    "jp": "そこまで普通にお礼を言われると、\\nなんだか気が引けるな……\\nでも、本人が楽しんでるならいいか",
-   "en": "",
-   "status": "todo",
+   "en": "When she thanks me that\\ngenuinely, I kinda feel guilty... Still,\\nif she had fun, I guess it's fine.",
+   "status": "done",
    "notes": ""
   }
  ]

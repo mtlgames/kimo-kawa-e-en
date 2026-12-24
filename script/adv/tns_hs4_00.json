@@ -14,8 +14,8 @@
    "speaker": "サリエル",
    "orig_len": 55,
    "jp": "なんだか、今日は商店街が\\nいつになく賑わってるような……",
-   "en": "",
-   "status": "todo",
+   "en": "Somehow, the shopping district\\nseems livelier than usual today...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -28,8 +28,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 82,
    "jp": "ああ、そういえば言ってたな。\\n今日は母さんが、この商店街で\\nロケだとかなんだとかって",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, right, she did mention that.\\nMom's filming on location in this\\nshopping district today or something.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,8 +42,8 @@
    "speaker": "サリエル",
    "orig_len": 14,
    "jp": "海夢の母上が？",
-   "en": "",
-   "status": "todo",
+   "en": "Your mother is, Kaimu?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -56,8 +56,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 62,
    "jp": "あっ！\\n……ああ、おまえは興味ない\\nだろうから言っても大丈夫か。",
-   "en": "",
-   "status": "todo",
+   "en": "Oops! ...Well, you probably don't care\\nanyway, so I guess it's fine to tell you.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -70,8 +70,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 28,
    "jp": "俺の母さん、アイドルなんだよ",
-   "en": "",
-   "status": "todo",
+   "en": "My mom's an idol.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -84,8 +84,8 @@
    "speaker": "サリエル",
    "orig_len": 18,
    "jp": "アイドル……ですか",
-   "en": "",
-   "status": "todo",
+   "en": "An idol... you say?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -98,8 +98,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 62,
    "jp": "ああ。\\n結構有名でいろんなテレビ局の\\n番組に出てたりするんだけど",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah. She's pretty famous and shows up\\non all kinds of TV networks and shows.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -112,8 +112,8 @@
    "speaker": "サリエル",
    "orig_len": 8,
    "jp": "はあ……",
-   "en": "",
-   "status": "todo",
+   "en": "I see...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,8 +126,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 80,
    "jp": "アイドルはイメージが大事だから、\\n世間には俺みたいな子供が\\nいることは隠してるんだ",
-   "en": "",
-   "status": "todo",
+   "en": "Image is everything for an idol,\\nso she keeps it a secret from the\\npublic that she has a kid like me.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -140,8 +140,8 @@
    "speaker": "サリエル",
    "orig_len": 63,
    "jp": "了解しました。心得ておきます。\\nところで……その母上のお名前は？",
-   "en": "",
-   "status": "todo",
+   "en": "Understood. I shall keep that in mind. By\\nthe way... what is your mother's name?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 50,
    "jp": "ああ。\\n本名は川浦聖羅っていうんだけど、\\n芸名は……",
-   "en": "",
-   "status": "todo",
+   "en": "Oh. Her real name is Seira\\nKawaura, and her stage name is...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -168,8 +168,8 @@
    "speaker": "聖羅（せいら）",
    "orig_len": 32,
    "jp": "『は～い、こちらはにぃでーす♪』",
-   "en": "",
-   "status": "todo",
+   "en": "\"Hiii~, this is Honey~♪\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -182,8 +182,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 28,
    "jp": "あ。ロケも始まったみたいだな",
-   "en": "",
-   "status": "todo",
+   "en": "Oh. Looks like filming started.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -196,8 +196,8 @@
    "speaker": "サリエル",
    "orig_len": 12,
    "jp": "はにぃ…！？",
-   "en": "",
-   "status": "todo",
+   "en": "Honey...?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -210,8 +210,8 @@
    "speaker": "聖羅（せいら）",
    "orig_len": 62,
    "jp": "『はにぃ、今日はー、\\n風間町にある商店街に\\n遊びにきてまーす♪』",
-   "en": "",
-   "status": "todo",
+   "en": "\"Today, Honey's hanging out in the\\nshopping district of Kazama Town~♪\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -224,8 +224,8 @@
    "speaker": "サリエル",
    "orig_len": 39,
    "jp": "あっ……や、やっぱり！\\nみつけたーっ！！",
-   "en": "",
-   "status": "todo",
+   "en": "Ah... I-I knew it! Found you!!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -238,8 +238,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 8,
    "jp": "えっ！？",
-   "en": "",
-   "status": "todo",
+   "en": "Huh?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -252,8 +252,8 @@
    "speaker": "聖羅（せいら）",
    "orig_len": 20,
    "jp": "！！　きゃあああっ！",
-   "en": "",
-   "status": "todo",
+   "en": "!! Eeeeek!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -266,8 +266,8 @@
    "speaker": "サリエル",
    "orig_len": 26,
    "jp": "あっ、　待て！　逃げるな！",
-   "en": "",
-   "status": "todo",
+   "en": "H-Hey, wait! Don't run away!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -280,8 +280,8 @@
    "speaker": "聖羅（せいら）",
    "orig_len": 10,
    "jp": "いやーん！",
-   "en": "",
-   "status": "todo",
+   "en": "Nooo~!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -294,8 +294,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 24,
    "jp": "あっ、こら！　サリエル！",
-   "en": "",
-   "status": "todo",
+   "en": "H-Hey, stop! Sariel!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -308,8 +308,8 @@
    "speaker": "サリエル",
    "orig_len": 22,
    "jp": "ハニー、待てえいっ！！",
-   "en": "",
-   "status": "todo",
+   "en": "Honey, stop right there!!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -322,8 +322,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 74,
    "jp": "二人とも、行っちゃった……\\nったく、せっかくのロケが\\nめちゃくちゃじゃないか",
-   "en": "",
-   "status": "todo",
+   "en": "Both of them took off... Good\\ngrief, she totally ruined the shoot.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -336,8 +336,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 82,
    "jp": "それにしてもサリエルのやつ……\\nあいつが探してた人って、\\n俺の母さんだったのかよ……",
-   "en": "",
-   "status": "todo",
+   "en": "Still, Sariel... The person she's been\\nsearching for was my mom all along?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -350,8 +350,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 78,
    "jp": "そういえば、前にサリエルが\\n言ってた『ハニエル』って、\\n母さんの芸名じゃないか！",
-   "en": "",
-   "status": "todo",
+   "en": "Come to think of it, \"Haniel\"--the\\nname Sariel mentioned\\nbefore--that's Mom's stage name!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -364,8 +364,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 78,
    "jp": "普段は『はにぃ』って愛称のほうを\\nメインで使ってるから、\\nすっかり忘れてたよ……",
-   "en": "",
-   "status": "todo",
+   "en": "She usually just goes by her nickname\\n\"Honey,\" so I'd completely forgotten...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -378,8 +378,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 70,
    "jp": "でも、どうしてなんだ？\\n単なるファン、って\\n言うわけじゃなさそうだし……",
-   "en": "",
-   "status": "todo",
+   "en": "Why, though? It didn't look\\nlike she's just a regular fan...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -392,8 +392,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 37,
    "jp": "今度、サリエルに\\n問いたださなきゃな。",
-   "en": "",
-   "status": "todo",
+   "en": "I'll have to press Sariel\\nabout this next time.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -406,8 +406,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 57,
    "jp": "何か事情知ってるかも知れない\\nから、母さんにも聞いてみよう",
-   "en": "",
-   "status": "todo",
+   "en": "Maybe Mom knows what's going\\non, too, so I'll ask her as well.",
+   "status": "done",
    "notes": ""
   }
  ]

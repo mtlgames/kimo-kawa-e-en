@@ -14,8 +14,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 18,
    "jp": "お、姶良じゃないか",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, hey, Aira.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -28,8 +28,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 43,
    "jp": "これから、映画でも観ようと\\n思ってるんだけど",
-   "en": "",
-   "status": "todo",
+   "en": "I was just thinking of catching a movie.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,8 +42,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 35,
    "jp": "姶良もよかったら\\n一緒に行かないか？",
-   "en": "",
-   "status": "todo",
+   "en": "Wanna come along with me, Aira?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -56,8 +56,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 47,
    "jp": "海夢から誘ってくるなんて、\\n珍しいこともあるわね",
-   "en": "",
-   "status": "todo",
+   "en": "You actually inviting me out,\\nKaimu? Now that's rare.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -70,8 +70,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 57,
    "jp": "誘ってきたのはそっちなんだから、\\n当然海夢のおごりでしょ？",
-   "en": "",
-   "status": "todo",
+   "en": "You're the one who asked, so\\nobviously it's your treat, Kaimu, right?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -84,8 +84,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 35,
    "jp": "あ？　ああ。別にいいよ、\\nそのくらい",
-   "en": "",
-   "status": "todo",
+   "en": "Huh? Oh, sure. I don't mind.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -98,8 +98,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 49,
    "jp": "本当に？　それなら、\\n一緒に行ってあげてもいいわよ",
-   "en": "",
-   "status": "todo",
+   "en": "Really? Well, then I suppose\\nI could go along with you!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -112,8 +112,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 22,
    "jp": "よし、そうこなくっちゃ",
-   "en": "",
-   "status": "todo",
+   "en": "Awesome, that's what I like to hear.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,8 +126,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 43,
    "jp": "それじゃ早速、チケットを\\n買いに行ってくるよ",
-   "en": "",
-   "status": "todo",
+   "en": "Alright, I'll go grab our tickets right away.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,8 +139,8 @@
    "choice_count": 2,
    "orig_len": 52,
    "jp": "【映画の説明があるぞ……】\\n説明を読む\\n説明を読まない",
-   "en": "",
-   "status": "todo",
+   "en": "[There are movie descriptions...]\\nRead the descriptions\\nDon't read them",
+   "status": "done",
    "notes": ""
   },
   {
@@ -153,8 +153,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 49,
    "jp": "うーん、よく判らないな。\\nもう少し詳しく見てみるか",
-   "en": "",
-   "status": "todo",
+   "en": "Hmm, can't really tell from the\\ntitles. Guess I'll take a closer look.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -167,8 +167,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 20,
    "jp": "ええと、なになに……",
-   "en": "",
-   "status": "todo",
+   "en": "Let's see, what do we have here...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -181,8 +181,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 64,
    "jp": "『手品師の泡』……\\nとにかくおもしろい！\\n抱腹絶倒の爆笑コメディ！",
-   "en": "",
-   "status": "todo",
+   "en": "\"The Magic Bubble\"... Just plain hilarious!\\nA gut-busting, laugh-out-loud comedy!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -195,8 +195,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 64,
    "jp": "『恋海』……\\nウェブ小説の映画化！\\nとっても切ないラブ・ストーリー",
-   "en": "",
-   "status": "todo",
+   "en": "\"Sea of Love\"... Adapted from a web\\nnovel! A deeply bittersweet love story.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -209,8 +209,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 62,
    "jp": "『バイオデンジャー』……\\n迫り来る恐怖！\\n驚愕のウイルスホラー！",
-   "en": "",
-   "status": "todo",
+   "en": "\"Bio Danger\"... Creeping terror!\\nA shocking viral horror thriller!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -223,8 +223,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 84,
    "jp": "『キングヨールー』……\\n実在した王、キングヨールーの\\n栄枯盛衰のすべてを、ここに再現！",
-   "en": "",
-   "status": "todo",
+   "en": "\"King Yooru\"... Witness the complete rise and\\nfall of the real-life monarch, King Yooru!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -237,8 +237,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 96,
    "jp": "『ポチのおくりもの』……農場に\\nやってきたポチが、牛や馬たちのた\\nめに東奔西走！　心あたたまる物語",
-   "en": "",
-   "status": "todo",
+   "en": "\"Pochi's Gift\"... Pochi comes to a farm\\nand runs ragged helping the cows\\nand horses! A heartwarming tale.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -251,8 +251,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 94,
    "jp": "『ハッピーパワー』……一文無しの\\n親子が大金持ちに！　実話をもとに\\n映画化したサクセスストーリー",
-   "en": "",
-   "status": "todo",
+   "en": "\"Happy Power\"... A penniless parent\\nand child strike it rich! A success\\nstory based on true events.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -265,8 +265,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 60,
    "jp": "なるほどねぇ。\\nなんとなくわかったような、\\nわからんような……",
-   "en": "",
-   "status": "todo",
+   "en": "I see... Feel like I kinda\\nget it, and kinda don't...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -279,8 +279,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 28,
    "jp": "さて、どの映画がいいかな……",
-   "en": "",
-   "status": "todo",
+   "en": "Now, which movie should we pick...",
+   "status": "done",
    "notes": ""
   }
  ]

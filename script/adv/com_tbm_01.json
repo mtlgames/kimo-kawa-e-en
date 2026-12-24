@@ -14,8 +14,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 70,
    "jp": "なあまろん。\\nこれから七夕祭りに行こうと\\n思うんだけど、一緒に来ないか？",
-   "en": "",
-   "status": "todo",
+   "en": "Hey, Maron. I'm thinking of heading to the\\nTanabata Festival. Wanna come with?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -28,8 +28,8 @@
    "speaker": "まろん",
    "orig_len": 14,
    "jp": "七夕まちゅり？",
-   "en": "",
-   "status": "todo",
+   "en": "Tanabata Feshtival?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,8 +42,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 66,
    "jp": "そ。七夕飾りを眺めながら、\\n町を歩いたり、\\n模擬店で遊んだりするんだ",
-   "en": "",
-   "status": "todo",
+   "en": "Yup. We walk around town looking\\nat the Tanabata decorations\\nand play at the festival stalls.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -56,8 +56,8 @@
    "speaker": "まろん",
    "orig_len": 20,
    "jp": "あちょび……行くっ！",
-   "en": "",
-   "status": "todo",
+   "en": "Pwaying... I wanna go!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -70,8 +70,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 26,
    "jp": "よしよし、それじゃあ行くぞ",
-   "en": "",
-   "status": "todo",
+   "en": "Alright, alright, let's head out then.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -84,8 +84,8 @@
    "speaker": "まろん",
    "orig_len": 47,
    "jp": "わーいわーい！　\\nあれもいいにゃ、これもいいにゃ",
-   "en": "",
-   "status": "todo",
+   "en": "Yay, yay! That one looksh\\nneat, and thish one too!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -98,8 +98,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 68,
    "jp": "わあ、なんだかまろんのやつ、\\n目移りしてあちこち\\n跳びはねまわってる！",
-   "en": "",
-   "status": "todo",
+   "en": "Whoa, Maron's so distracted\\nshe's bouncing all over the place!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -112,8 +112,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 28,
    "jp": "迷子にならなきゃいいけど……",
-   "en": "",
-   "status": "todo",
+   "en": "Hope she doesn't get lost...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -125,8 +125,8 @@
    "choice_count": 2,
    "orig_len": 74,
    "jp": "【迷子にならなきゃいいけど……】\\n必死で追いかける\\nはしゃぎすぎないよう叱る",
-   "en": "",
-   "status": "todo",
+   "en": "[Hope she doesn't get lost...]\\nChase after her desperately\\nTell her not to get carried away",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,8 +139,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 43,
    "jp": "あんなに喜んで……\\nよっぽど楽しいんだろうな",
-   "en": "",
-   "status": "todo",
+   "en": "Look how thrilled she is... She\\nmust really be having a blast.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -153,8 +153,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 58,
    "jp": "ここでとめるのも\\n興ざめしちゃうだろうから……\\n仕方がない。",
-   "en": "",
-   "status": "todo",
+   "en": "Stopping her now would\\njust kill the mood... Oh well.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -167,8 +167,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 37,
    "jp": "俺が見失わないように\\n追いかけていくか",
-   "en": "",
-   "status": "todo",
+   "en": "Guess I'll just chase after her\\nso I don't lose sight of her.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -181,8 +181,8 @@
    "speaker": "まろん",
    "orig_len": 31,
    "jp": "わーい！　\\nこえ、おもちろそう！",
-   "en": "",
-   "status": "todo",
+   "en": "Yay! Thish one looksh fun!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -195,8 +195,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 26,
    "jp": "よ、よしっ、追いついた……",
-   "en": "",
-   "status": "todo",
+   "en": "O-Okay, caught up...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -209,8 +209,8 @@
    "speaker": "まろん",
    "orig_len": 30,
    "jp": "こっちのげーむも、たのちちょう",
-   "en": "",
-   "status": "todo",
+   "en": "Thish game over hewe looksh fun too!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -223,8 +223,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 24,
    "jp": "わわっ、今度はそっちか！",
-   "en": "",
-   "status": "todo",
+   "en": "Whoa, now you're off that way?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -237,8 +237,8 @@
    "speaker": "まろん",
    "orig_len": 16,
    "jp": "わーい、わーい♪",
-   "en": "",
-   "status": "todo",
+   "en": "Yay, yay♪",
+   "status": "done",
    "notes": ""
   },
   {
@@ -251,8 +251,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 70,
    "jp": "こら、まろん。\\n楽しいからって、一人で勝手に\\n動き回っちゃだめじゃないか",
-   "en": "",
-   "status": "todo",
+   "en": "Hey, Maron. Just because you're\\nhaving fun doesn't mean you\\ncan wander off on your own.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -265,8 +265,8 @@
    "speaker": "まろん",
    "orig_len": 4,
    "jp": "えー",
-   "en": "",
-   "status": "todo",
+   "en": "Awww...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -279,8 +279,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 37,
    "jp": "勝手な行動したら\\nはぐれちゃうだろ？　",
-   "en": "",
-   "status": "todo",
+   "en": "If you run off by yourself,\\nwe'll get separated, okay?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -293,8 +293,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 43,
    "jp": "だから、俺から離れないように、\\n一緒に行こう",
-   "en": "",
-   "status": "todo",
+   "en": "So stay right by me and let's walk together.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -307,8 +307,8 @@
    "speaker": "まろん",
    "orig_len": 16,
    "jp": "ちゅまんない……",
-   "en": "",
-   "status": "todo",
+   "en": "Bowiing...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -321,8 +321,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 18,
    "jp": "そんなことないよ。",
-   "en": "",
-   "status": "todo",
+   "en": "No it isn't.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -335,8 +335,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 58,
    "jp": "一緒に手をつないで、\\nゆっくり見て歩くのも悪くないぞ。\\nほら",
-   "en": "",
-   "status": "todo",
+   "en": "Holding hands and strolling around\\ntaking it all in isn't so bad either. Here.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -349,8 +349,8 @@
    "speaker": "まろん",
    "orig_len": 6,
    "jp": "あ……",
-   "en": "",
-   "status": "todo",
+   "en": "Oh...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -363,8 +363,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 70,
    "jp": "さ、続きを見て回ろうか。\\nお、例によってカキ氷屋さんが\\nあるじゃないか。",
-   "en": "",
-   "status": "todo",
+   "en": "Come on, let's check out the rest. Oh,\\nlook, there's the usual shaved ice stand.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -377,8 +377,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 10,
    "jp": "食べるか？",
-   "en": "",
-   "status": "todo",
+   "en": "Want some?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -391,8 +391,8 @@
    "speaker": "まろん",
    "orig_len": 6,
    "jp": "うんっ",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah!",
+   "status": "done",
    "notes": ""
   }
  ]

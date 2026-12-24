@@ -14,8 +14,8 @@
    "speaker": "ドリス",
    "orig_len": 26,
    "jp": "ヨシ！　ヤットデキマシタ！",
-   "en": "",
-   "status": "todo",
+   "en": "There! It is finally complete!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -28,8 +28,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 22,
    "jp": "今度は……って、わあ！",
-   "en": "",
-   "status": "todo",
+   "en": "Now what is it--Whoa!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,8 +42,8 @@
    "speaker": "ドリス",
    "orig_len": 59,
    "jp": "早ク動キ回レルヨウニ、下半身ニ\\nらじこんかーヲツケテミマシタ",
-   "en": "",
-   "status": "todo",
+   "en": "So that I may move about more swiftly,\\nI attached an RC car to my lower body.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -56,8 +56,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 57,
    "jp": "へえ。見た目はともかく、\\n今回の改造はなんだか面白そうだな",
-   "en": "",
-   "status": "todo",
+   "en": "Whoa. Looks aside, this modification\\nactually seems pretty fun.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -70,8 +70,8 @@
    "speaker": "ドリス",
    "orig_len": 78,
    "jp": "ソウナンデス。早速、ソノ威力ヲ\\n試シテミタイノデ、町内ヲ\\n一周シテキタイノデスガ",
-   "en": "",
-   "status": "todo",
+   "en": "Indeed. I would like to test its\\nperformance right away by taking a lap\\naround the neighborhood, however...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -84,8 +84,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 61,
    "jp": "おいおい、いきなり外なんて、\\n大丈夫か？　俺がついていこうか？",
-   "en": "",
-   "status": "todo",
+   "en": "Hey, going outside right off the bat?\\nAre you sure? Should I come with you?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -98,8 +98,8 @@
    "speaker": "ドリス",
    "orig_len": 30,
    "jp": "大丈夫デスヨ、ワタシヒトリデモ",
-   "en": "",
-   "status": "todo",
+   "en": "It is quite all right. I can manage on my own.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -112,8 +112,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 10,
    "jp": "そうかなあ",
-   "en": "",
-   "status": "todo",
+   "en": "If you say so...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,8 +126,8 @@
    "speaker": "ドリス",
    "orig_len": 49,
    "jp": "エエ。ソレジャアイッテキマス。\\nエエト、発進ハ……",
-   "en": "",
-   "status": "todo",
+   "en": "Yes. Well then, I shall be off.\\nLet me see, to start moving...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -140,8 +140,8 @@
    "speaker": "ドリス",
    "orig_len": 10,
    "jp": "キャアッ！",
-   "en": "",
-   "status": "todo",
+   "en": "Eek!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 18,
    "jp": "ドリス！　あぶ……",
-   "en": "",
-   "status": "todo",
+   "en": "Doris! Watch--",
+   "status": "done",
    "notes": ""
   },
   {
@@ -168,8 +168,8 @@
    "speaker": "ドリス",
    "orig_len": 22,
    "jp": "ハラヒレ、ホレハレ……",
-   "en": "",
-   "status": "todo",
+   "en": "Topsy... turvy...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -182,8 +182,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 39,
    "jp": "だ、大丈夫か！？\\n言わんこっちゃない……",
-   "en": "",
-   "status": "todo",
+   "en": "A-Are you okay?! I knew\\nthat was gonna happen...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -196,8 +196,8 @@
    "speaker": "ドリス",
    "orig_len": 78,
    "jp": "アイタタタ、ソウデスネ……\\nソレデハ海夢サンニ、操縦ヲ\\nオ願イシテモイイデスカ？",
-   "en": "",
-   "status": "todo",
+   "en": "Ouch, ouch... Indeed you were\\nright... In that case, Kaimu-san,\\nmay I ask you to steer for me?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -209,8 +209,8 @@
    "choice_count": 2,
    "orig_len": 56,
    "jp": "【さて、どうしようか……】\\n操縦を引き受ける\\n外出を止める",
-   "en": "",
-   "status": "todo",
+   "en": "[Now, what to do...]\\nTake over the controls\\nStop her from going out",
+   "status": "done",
    "notes": ""
   },
   {
@@ -223,8 +223,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 30,
    "jp": "そりゃあ、もちろん構わないけど",
-   "en": "",
-   "status": "todo",
+   "en": "Well, sure, I don't mind, but...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -237,8 +237,8 @@
    "speaker": "ドリス",
    "orig_len": 65,
    "jp": "アリガトウゴザイマス。ソレジャア\\nワタシノ背中ニノッテ、コレヲ……",
-   "en": "",
-   "status": "todo",
+   "en": "Thank you very much. Then please\\nclimb onto my back and take this...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -251,8 +251,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 53,
    "jp": "わかった。よいしょ……っと。\\nで、これがリモコンだな？",
-   "en": "",
-   "status": "todo",
+   "en": "Got it. Hup... there. So\\nthis is the remote, huh?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -265,8 +265,8 @@
    "speaker": "ドリス",
    "orig_len": 4,
    "jp": "ハイ",
-   "en": "",
-   "status": "todo",
+   "en": "Yes.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -279,8 +279,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 90,
    "jp": "ええと、コレが右、コッチが\\n左だろ？　それで、これがアクセル\\nで……あれ、ブレーキはこれか？",
-   "en": "",
-   "status": "todo",
+   "en": "Let's see, this is right, this is left...\\nThat's the gas... Huh, is this the brake?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -293,8 +293,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 6,
    "jp": "わっ！",
-   "en": "",
-   "status": "todo",
+   "en": "Whoa!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -307,8 +307,8 @@
    "speaker": "ドリス",
    "orig_len": 64,
    "jp": "ハイ。じゃんぷガナイト\\n不便ナノデ、ぶれーきノ\\nボタンニ換エマシタ",
-   "en": "",
-   "status": "todo",
+   "en": "Yes. Being unable to jump was inconvenient,\\nso I replaced the brake button with it.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -321,8 +321,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 62,
    "jp": "え！？　ブレーキないの！？\\nそ、そんな重要な\\nパーツを取るなよ！",
-   "en": "",
-   "status": "todo",
+   "en": "What?! There's no brake?! D-Don't\\nremove a part that important!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -335,8 +335,8 @@
    "speaker": "ドリス",
    "orig_len": 43,
    "jp": "ダッテ、他ニ不要ナぼたんガ\\nナカッタノデ……",
-   "en": "",
-   "status": "todo",
+   "en": "Well, there were no\\nother unneeded buttons...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -349,8 +349,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 10,
    "jp": "付け足せ！",
-   "en": "",
-   "status": "todo",
+   "en": "Then add one!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -363,8 +363,8 @@
    "speaker": "ドリス",
    "orig_len": 18,
    "jp": "ス、スイマセン……",
-   "en": "",
-   "status": "todo",
+   "en": "M-My apologies...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -377,8 +377,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 41,
    "jp": "で、早速直してほしいところ\\nなんだけど……",
-   "en": "",
-   "status": "todo",
+   "en": "So, I'd really like you to\\nfix that right now, but...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -391,8 +391,8 @@
    "speaker": "ドリス",
    "orig_len": 37,
    "jp": "修正スル前ニ、\\n一度走ッテミタイデス！",
-   "en": "",
-   "status": "todo",
+   "en": "Before making any revisions, I\\nwould like to take it for one spin!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -405,8 +405,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 22,
    "jp": "ええっ、危険じゃないか",
-   "en": "",
-   "status": "todo",
+   "en": "Whaat?! Isn't that dangerous?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -419,8 +419,8 @@
    "speaker": "ドリス",
    "orig_len": 57,
    "jp": "海夢サンガチャント操縦シテ\\nクレレバ、ダイジョウブデスモノ",
-   "en": "",
-   "status": "todo",
+   "en": "As long as you steer properly,\\nKaimu-san, everything will be just fine.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -433,8 +433,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 39,
    "jp": "……まったく。\\nどうなっても知らないぞ！",
-   "en": "",
-   "status": "todo",
+   "en": "...Good grief. Don't blame me\\nno matter what happens!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -447,8 +447,8 @@
    "speaker": "ドリス",
    "orig_len": 41,
    "jp": "ハイッ！　ソレデハ、\\nレッツゴー！　デス！",
-   "en": "",
-   "status": "todo",
+   "en": "Yes! Well then, let us go!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -461,8 +461,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 90,
    "jp": "今、うちの中でもこれだけうまく\\n操縦ができないのに、外でやった\\nら、もっとひどいことになるぞ",
-   "en": "",
-   "status": "todo",
+   "en": "You can barely steer inside\\nthe house as it is. If we take\\nthis outside, it'll be way worse.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -475,8 +475,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 41,
    "jp": "外に出るのはちょっと\\nやめておこう、ドリス",
-   "en": "",
-   "status": "todo",
+   "en": "Let's hold off on going\\noutside for now, Doris.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -489,8 +489,8 @@
    "speaker": "ドリス",
    "orig_len": 53,
    "jp": "デスカラ、海夢サンガワタシノ\\n代ワリニ操縦ヲスレバ……",
-   "en": "",
-   "status": "todo",
+   "en": "That is why, if you steer\\nin my stead, Kaimu-san...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -503,8 +503,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 86,
    "jp": "そんな、俺だってうまく操縦できる\\n保障はないし、パーツ自体が故障\\nしたらどうしようもない",
-   "en": "",
-   "status": "todo",
+   "en": "Even I can't guarantee I'll steer\\nwell, and if the parts themselves\\nmalfunction, there's nothing I can do.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -517,8 +517,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 66,
    "jp": "ドリスの責任者として、\\nドリスに怪我でもされたら\\n大変だからなあ……",
-   "en": "",
-   "status": "todo",
+   "en": "As your caretaker, Doris, it'd\\nbe terrible if you got hurt...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -531,8 +531,8 @@
    "speaker": "ドリス",
    "orig_len": 8,
    "jp": "ウウ……",
-   "en": "",
-   "status": "todo",
+   "en": "Uuu...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -545,8 +545,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 68,
    "jp": "だから今回は諦めよう。\\nもう少し精度がよくなってから、\\n外に出てみよう",
-   "en": "",
-   "status": "todo",
+   "en": "So let's skip it this time. Once the controls\\nare more precise, we can try going outside.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -559,8 +559,8 @@
    "speaker": "ドリス",
    "orig_len": 16,
    "jp": "ワカリマシタ……",
-   "en": "",
-   "status": "todo",
+   "en": "I understand...",
+   "status": "done",
    "notes": ""
   }
  ]

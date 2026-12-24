@@ -14,8 +14,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 22,
    "jp": "よし、林間学校にしよう",
-   "en": "",
-   "status": "todo",
+   "en": "All right, let's go with Mountain Camp.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -28,8 +28,8 @@
    "speaker": "珊瑚（さんご）",
    "orig_len": 39,
    "jp": "やった！　\\nよーし、山菜イッパイ獲るぞ！",
-   "en": "",
-   "status": "todo",
+   "en": "Woohoo! All right, time to forage\\na whole ton of wild veggies!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,8 +42,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 74,
    "jp": "それじゃあ、\\nあたしも林間学校にしよっと。\\nおいしい空気、たくさん吸えるしね",
-   "en": "",
-   "status": "todo",
+   "en": "Guess I'll pick Mountain Camp too, then. It'll\\nbe nice to breathe in plenty of fresh air.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -56,8 +56,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 74,
    "jp": "それじゃ、決まりね。\\n明日申し込みの紙、ちゃんと\\n学校に持っていきなさいよ？",
-   "en": "",
-   "status": "todo",
+   "en": "Then it's settled. Make sure\\nyou actually bring your sign-up\\nform to school tomorrow, okay?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -70,8 +70,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 12,
    "jp": "わかってるよ",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah, I know.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -84,8 +84,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 35,
    "jp": "あと、特別教室の準備も\\n進めないとね",
-   "en": "",
-   "status": "todo",
+   "en": "And we'd better start getting\\nready for the special program too.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -98,8 +98,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 47,
    "jp": "勉強用具と、着替えと、\\n洗面用具と……これでよし",
-   "en": "",
-   "status": "todo",
+   "en": "Study supplies, spare\\nclothes, toiletries... All set.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -112,8 +112,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 6,
    "jp": "どうぞ",
-   "en": "",
-   "status": "todo",
+   "en": "Come in.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,8 +126,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 19,
    "jp": "どう？\\n準備できた？",
-   "en": "",
-   "status": "todo",
+   "en": "Well? Are you all packed?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -140,8 +140,8 @@
    "speaker": "珊瑚（さんご）",
    "orig_len": 22,
    "jp": "珊瑚も準備、おわったよ",
-   "en": "",
-   "status": "todo",
+   "en": "Sango's all packed too!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 45,
    "jp": "ああ、姶良に珊瑚か。\\n今だいたい終わったところ",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, hey Aira, Sango. I'm\\npretty much done now.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -168,8 +168,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 24,
    "jp": "楽しみよね、林間学校って",
-   "en": "",
-   "status": "todo",
+   "en": "Mountain Camp's gonna be fun, right?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -182,8 +182,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 66,
    "jp": "ああ。とはいっても、\\nあんまり特別な行事って、\\nしないみたいだけどな",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah. Though it doesn't sound like they've\\ngot many special activities planned.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -196,8 +196,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 66,
    "jp": "そうなのよねえ。\\n滞在場所もテントじゃなくて\\nどこかの部屋みたいだし",
-   "en": "",
-   "status": "todo",
+   "en": "I know, right? We're not even staying\\nin tents--just regular rooms somewhere.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -210,8 +210,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 53,
    "jp": "学校側で用意してる行事って、\\n山菜取りくらいだもんなあ",
-   "en": "",
-   "status": "todo",
+   "en": "About the only event the school actually\\nplanned is foraging for wild veggies.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -224,8 +224,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 39,
    "jp": "こうしてみると\\nかなり自由な学校よね……",
-   "en": "",
-   "status": "todo",
+   "en": "Now that I think about it, our\\nschool really is pretty laid-back...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -238,8 +238,8 @@
    "speaker": "珊瑚（さんご）",
    "orig_len": 64,
    "jp": "珊瑚は、山菜取りさえあれば\\n十分だもんね。\\nたっくさん、とるぞー！",
-   "en": "",
-   "status": "todo",
+   "en": "As long as there's wild veggie\\nforaging, Sango's totally happy!\\nGonna pick a whole bunch!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -252,8 +252,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 20,
    "jp": "ははっ、珊瑚らしいな",
-   "en": "",
-   "status": "todo",
+   "en": "Haha, that's Sango for you.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -266,8 +266,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 47,
    "jp": "あっ、そろそろ集合時間よ！\\n海夢、早くいきましょ",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, it's almost meetup time!\\nCome on, Kaimu, let's get going!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -280,8 +280,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 8,
    "jp": "そうだな",
-   "en": "",
-   "status": "todo",
+   "en": "Right.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -294,8 +294,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 16,
    "jp": "よいしょっ……と",
-   "en": "",
-   "status": "todo",
+   "en": "Hup... got it.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -308,8 +308,8 @@
    "speaker": "珊瑚（さんご）",
    "orig_len": 39,
    "jp": "それじゃあ、林間学校に、\\nしゅっぱーつ！",
-   "en": "",
-   "status": "todo",
+   "en": "All right then--off to\\nMountain Camp we gooo!",
+   "status": "done",
    "notes": ""
   }
  ]

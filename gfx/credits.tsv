@@ -1,0 +1,131 @@
+stem	slot	jp	en
+stf/screen/stf_00	role1	企画／原作	Planning / Original Concept
+stf/screen/stf_00	name1	盛 政樹	Masaki Mori
+stf/screen/stf_01	role1	キャラクターデザイン／原画	Character Design / Key Art
+stf/screen/stf_01	name1	あみみ	Amimi
+stf/screen/stf_01	role2	原画補佐	Assistant Key Art
+stf/screen/stf_01	name2	□ＳＰＲＩＴＥ□	□SPRITE□
+stf/screen/stf_02	role1	シナリオ	Scenario
+stf/screen/stf_02	name1	高城 葵	Aoi Takashiro
+stf/screen/stf_03	role1	シナリオ補佐	Assistant Scenario
+stf/screen/stf_03	name1	下村 健	Ken Shimomura
+stf/screen/stf_03	role2	プロット構成	Plot Composition
+stf/screen/stf_03	name2	健部 伸明	Nobuaki Takerube
+stf/screen/stf_03	role3	背景協力	Background Cooperation
+stf/screen/stf_03	name3	株式会社アストロビジョン	Astro Vision Co., Ltd.
+stf/screen/stf_04	role1	エグゼクティブプロデューサー	Executive Producer
+stf/screen/stf_04	name1	庄司 竜也	Tatsuya Shoji
+stf/screen/stf_04	role2	プロダクトマネージャー	Product Manager
+stf/screen/stf_04	name2	清水 祐一	Yuichi Shimizu
+stf/screen/stf_05	role1	ディレクター	Director
+stf/screen/stf_05	name1	大谷 典通	Norimichi Otani
+stf/screen/stf_05	role2	イベント監修	Event Supervision
+stf/screen/stf_05	name2	樋口 鮎美	Ayumi Higuchi
+stf/screen/stf_05	role3	プランニング	Planning
+stf/screen/stf_05	name3_1	清水 祐三	Yuzo Shimizu
+stf/screen/stf_05	name3_2	横溝 健太	Kenta Yokomizo
+stf/screen/stf_06	role1	プランニング	Planning
+stf/screen/stf_06	name1_1	清水 祐三	Yuzo Shimizu
+stf/screen/stf_06	name1_2	横溝 健太	Kenta Yokomizo
+stf/screen/stf_07	role1	メインプログラマー	Main Programmer
+stf/screen/stf_07	name1	橋本 治	Osamu Hashimoto
+stf/screen/stf_07	role2	プログラマー	Programmers
+stf/screen/stf_07	name2_1	吉野 元章	Motoaki Yoshino
+stf/screen/stf_07	name2_2	清水 祐次郎	Yujiro Shimizu
+stf/screen/stf_07	name2_3	星谷 隆浩	Takahiro Hoshiya
+stf/screen/stf_08	role1	メインデザイナー	Main Designer
+stf/screen/stf_08	name1	イノウエ トモヤ	Tomoya Inoue
+stf/screen/stf_08	role2	イベントＣＧ	Event CG
+stf/screen/stf_08	name2	清水 祐四郎	Yushiro Shimizu
+stf/screen/stf_08	role3	背景デザイン	Background Design
+stf/screen/stf_08	name3	コッスィー★	Kossy★
+stf/screen/stf_09	role1	デザイナー	Designers
+stf/screen/stf_09	name1_1	柳田 弘樹	Hiroki Yanagida
+stf/screen/stf_09	name1_2	清水 祐子	Yuko Shimizu
+stf/screen/stf_09	name1_3	清水 祐一	Yuichi Shimizu
+stf/screen/stf_09	name1_4	山口 智己	Tomoki Yamaguchi
+stf/screen/stf_10	role1	スクリプトエンジンチーム	Script Engine Team
+stf/screen/stf_10	name1_1	出崎 将宏	Masahiro Dezaki
+stf/screen/stf_10	name1_2	山崎 太士郎	Taishiro Yamazaki
+stf/screen/stf_10	name1_3	金山 大志	Hiroshi Kanayama
+stf/screen/stf_10	role2	スクリプター	Scripters
+stf/screen/stf_10	name2_1	樋口 鮎美	Ayumi Higuchi
+stf/screen/stf_10	name2_2	大谷 典通	Norimichi Otani
+stf/screen/stf_11	role1	コロネ	Korone
+stf/screen/stf_11	name1	福原 香織	Kaori Fukuhara
+stf/screen/stf_12	role1	まろん	Maron
+stf/screen/stf_12	name1	落合 祐里香	Yurika Ochiai
+stf/screen/stf_13	role1	珊瑚	Sango
+stf/screen/stf_13	name1	新谷 良子	Ryoko Shintani
+stf/screen/stf_14	role1	サリエル	Sariel
+stf/screen/stf_14	name1	福井 裕佳梨	Yukari Fukui
+stf/screen/stf_15	role1	ドリス	Doris
+stf/screen/stf_15	name1	後藤 邑子	Yuko Goto
+stf/screen/stf_16	role1	姶良	Aira
+stf/screen/stf_16	name1	下田 麻美	Asami Shimoda
+stf/screen/stf_17	role1	ハニエル（聖羅）	Haniel (Seira)
+stf/screen/stf_17	name1	柏木 みその	Misono Kashiwagi
+stf/screen/stf_17	role2	サタナキア	Satanachia
+stf/screen/stf_17	name2	利根 健太郎	Kentaro Tone
+stf/screen/stf_17	role3	ゴーレム	Golem
+stf/screen/stf_17	name3	丹沢 晃之	Teruyuki Tanzawa
+stf/screen/stf_18	role1	ゴモリー	Gomory
+stf/screen/stf_18	name1	花井 なお	Nao Hanai
+stf/screen/stf_18	role2	生徒	Student
+stf/screen/stf_18	name2	樋口 健太	Kenta Higuchi
+stf/screen/stf_18	role3	人気アナウンサー	Popular Announcer
+stf/screen/stf_18	name3	山本 彩乃	Ayano Yamamoto
+stf/screen/stf_19	role1	音響監督	Sound Director
+stf/screen/stf_19	name1	盛 政樹	Masaki Mori
+stf/screen/stf_19	role2	音響制作	Sound Production
+stf/screen/stf_19	name2_1	室井 浩太郎	Kotaro Muroi
+stf/screen/stf_19	name2_2	三上 政高	Masataka Mikami
+stf/screen/stf_20	role1	収録スタジオ	Recording Studios
+stf/screen/stf_20	name1_1	Studio 5pb.	Studio 5pb.
+stf/screen/stf_20	name1_2	delfisound studio	delfisound studio
+stf/screen/stf_20	role2	ボイスデータワーク	Voice Data Work
+stf/screen/stf_20	name2_1	Owt.Music	Owt.Music
+stf/screen/stf_20	name2_2	村松 宏昭	Hiroaki Muramatsu
+stf/screen/stf_20	name2_3	村井 徹也	Tetsuya Murai
+stf/screen/stf_21	role1	音楽	Music
+stf/screen/stf_21	left1	佐藤 大平	Taihei Sato
+stf/screen/stf_21	left2	佐宗 綾子	Ayako Saso
+stf/screen/stf_21	left3	谷口 輝雄	Teruo Taniguchi
+stf/screen/stf_21	right1	小林 和博	Kazuhiro Kobayashi
+stf/screen/stf_21	right2	安井 洋介	Yosuke Yasui
+stf/screen/stf_21	right3	坂本 昌一郎	Shoichiro Sakamoto
+stf/screen/stf_22	role1	効果音	Sound Effects
+stf/screen/stf_22	name1	阿保 剛	Takeshi Abo
+stf/screen/stf_22	role2	プロモーションムービー	Promotional Video
+stf/screen/stf_22	name2	松原 達也	Tatsuya Matsubara
+stf/screen/stf_23	role1	デバッグ	Debug
+stf/screen/stf_23	company	株式会社デジタルハーツ	Digital Hearts Co., Ltd.
+stf/screen/stf_23	left1	米森 靖晃	Yasuaki Yonemori
+stf/screen/stf_23	left2	宇津井 愁介	Shusuke Utsui
+stf/screen/stf_23	left3	今村 拓哉	Takuya Imamura
+stf/screen/stf_23	left4	小山田 かおる	Kaoru Oyamada
+stf/screen/stf_23	right1	今 まゆ	Mayu Kon
+stf/screen/stf_23	right2	菅野 竜太	Ryuta Kanno
+stf/screen/stf_23	right3	田中 歩	Ayumu Tanaka
+stf/screen/stf_24	role1	セールス＆プロモーション	Sales & Promotion
+stf/screen/stf_24	company	Genterprise	Genterprise
+stf/screen/stf_24	left1	岡田 テレサ	Teresa Okada
+stf/screen/stf_24	left2	須藤 美保子	Mihoko Sudo
+stf/screen/stf_24	left3	高橋 徹	Toru Takahashi
+stf/screen/stf_24	right1	森田 恭司	Kyoji Morita
+stf/screen/stf_24	right2	梅本 昭仁	Akihito Umemoto
+stf/screen/stf_24	bottom	小坂 安紀子	Akiko Kosaka
+stf/screen/stf_25	role1	プロデューサー	Producer
+stf/screen/stf_25	name1	盛 政樹	Masaki Mori
+stf/screen/stf_26	role1	エグゼクティブプロデューサー	Executive Producer
+stf/screen/stf_26	name1	志倉 千代丸	Chiyomaru Shikura
+stf/screen/stf_27	role1	スペシャルサンクス	Special Thanks
+stf/screen/stf_27	item1	エイベックス・プランニング＆デベロップメント	Avex Planning & Development
+stf/screen/stf_27	item2	ビーボ	Vi-Vo
+stf/screen/stf_27	item3	元気プロジェクト	Genki Project
+stf/screen/stf_27	item4	ぷろだくしょんバオバブ	Production Baobab
+stf/screen/stf_27	item5	アーツビジョン	Arts Vision
+stf/screen/stf_27	item6	ヴァーサタイルエンターテイメント	Versatile Entertainment
+stf/screen/stf_27	item7	アイムエンタープライズ	I'm Enterprise
+stf/screen/stf_27	item8	セルワールドエンターテイメント	Cel World Entertainment
+stf/screen/stf_27	item9	まくびー	Macbee

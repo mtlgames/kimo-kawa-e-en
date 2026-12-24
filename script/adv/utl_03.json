@@ -11,8 +11,8 @@
    "choice_count": 3,
    "orig_len": 99,
    "jp": "【ドリスのしつけ度・感情度】\\nしつけ１００：感情１００\\nしつけ７０　：感情６９\\nしつけ６９　：感情７０",
-   "en": "",
-   "status": "todo",
+   "en": "[Doris Discipline / Affection]\\nDiscipline 100 : Affection 100\\nDiscipline 70  : Affection 69\\nDiscipline 69  : Affection 70",
+   "status": "done",
    "notes": "debug utility script (unreachable)"
   },
   {
@@ -25,8 +25,8 @@
    "speaker": "",
    "orig_len": 41,
    "jp": "しつけ１００\\n感情値１００にセットしました",
-   "en": "",
-   "status": "todo",
+   "en": "Set Discipline to 100 and Affection to 100.",
+   "status": "done",
    "notes": "debug utility script (unreachable)"
   },
   {
@@ -39,8 +39,8 @@
    "speaker": "",
    "orig_len": 37,
    "jp": "しつけ７０\\n感情値６９にセットしました",
-   "en": "",
-   "status": "todo",
+   "en": "Set Discipline to 70 and Affection to 69.",
+   "status": "done",
    "notes": "debug utility script (unreachable)"
   },
   {
@@ -53,8 +53,8 @@
    "speaker": "",
    "orig_len": 37,
    "jp": "しつけ６９\\n感情値７０にセットしました",
-   "en": "",
-   "status": "todo",
+   "en": "Set Discipline to 69 and Affection to 70.",
+   "status": "done",
    "notes": "debug utility script (unreachable)"
   }
  ]

@@ -14,8 +14,8 @@
    "speaker": "コロネ",
    "orig_len": 35,
    "jp": "海夢さん、海夢さん、\\n起きてください",
-   "en": "",
-   "status": "todo",
+   "en": "Kaimu-san, Kaimu-san, please wake up.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -28,8 +28,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 12,
    "jp": "うう～ん……",
-   "en": "",
-   "status": "todo",
+   "en": "Mmmgh...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,8 +42,8 @@
    "speaker": "コロネ",
    "orig_len": 39,
    "jp": "海夢さん、朝ですの。\\n海夢さんってば……",
-   "en": "",
-   "status": "todo",
+   "en": "Kaimu-san, it's morning\\nalready. Honestly, Kaimu-san...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -56,8 +56,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 20,
    "jp": "う～ん、あと５分……",
-   "en": "",
-   "status": "todo",
+   "en": "Mmh... five more minutes...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -70,8 +70,8 @@
    "speaker": "コロネ",
    "orig_len": 33,
    "jp": "仕方がありませんですの……\\nそれっ",
-   "en": "",
-   "status": "todo",
+   "en": "My, you leave me no choice... Here I go!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -84,8 +84,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 10,
    "jp": "うわっ！！",
-   "en": "",
-   "status": "todo",
+   "en": "Gwah!!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -98,8 +98,8 @@
    "speaker": "コロネ",
    "orig_len": 37,
    "jp": "おはようございます、ですの。\\n海夢さん",
-   "en": "",
-   "status": "todo",
+   "en": "A very good morning to you, Kaimu-san!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -112,8 +112,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 56,
    "jp": "わぷっ！　\\nあ、ああ、コロネか……\\n一瞬、誰かと思った……",
-   "en": "",
-   "status": "todo",
+   "en": "Gah! O-Oh, it's just you, Korone...\\nFor a sec I didn't know who it was...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,8 +126,8 @@
    "speaker": "コロネ",
    "orig_len": 68,
    "jp": "もう朝でございます。\\nせっかくなので、朝食を\\n作らせていただきましたの",
-   "en": "",
-   "status": "todo",
+   "en": "Morning is already upon us.\\nSince I had the chance, I took\\nthe liberty of making breakfast.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -140,8 +140,8 @@
    "speaker": "コロネ",
    "orig_len": 30,
    "jp": "一緒に食べていただけませんか？",
-   "en": "",
-   "status": "todo",
+   "en": "Would you care to eat together with me?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 20,
    "jp": "う……お、おも……っ",
-   "en": "",
-   "status": "todo",
+   "en": "Urgh... s-so heavy...!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -168,8 +168,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 56,
    "jp": "わ、わかったから、\\nとりあえず布団から\\n降りてくれないか？",
-   "en": "",
-   "status": "todo",
+   "en": "O-Okay, got it, so could you\\nplease get off my futon first?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -182,8 +182,8 @@
    "speaker": "コロネ",
    "orig_len": 37,
    "jp": "あら、わたしったら。\\n申し訳ありません",
-   "en": "",
-   "status": "todo",
+   "en": "Oh my, how silly of me. I'm ever so sorry!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -196,8 +196,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 31,
    "jp": "ふう……\\nやっと、開放された……",
-   "en": "",
-   "status": "todo",
+   "en": "Phew... Free at last...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -210,8 +210,8 @@
    "speaker": "コロネ",
    "orig_len": 70,
    "jp": "さっ、もう準備はできてますの。\\n冷めないうちに、\\n早くおいでなさいませっ",
-   "en": "",
-   "status": "todo",
+   "en": "Now then, everything is already set.\\nPlease hurry down before it gets cold!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -224,8 +224,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 28,
    "jp": "なんだか、すごくご機嫌だなあ",
-   "en": "",
-   "status": "todo",
+   "en": "You sure seem to be in a great mood.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -238,8 +238,8 @@
    "speaker": "コロネ",
    "orig_len": 68,
    "jp": "とても気持ちのいい朝です！　\\nこれだけ天気がいいと、\\n気合が入りますの",
-   "en": "",
-   "status": "todo",
+   "en": "It is such a lovely morning! Weather\\nthis fine really puts me in high spirits!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -252,8 +252,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 66,
    "jp": "ていうか、これから毎日\\nこんなふうに起こされたら、\\nたまらないな……",
-   "en": "",
-   "status": "todo",
+   "en": "Still, if I get woken up like this every\\nday from now on, I'm not gonna survive...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -265,8 +265,8 @@
    "choice_count": 2,
    "orig_len": 70,
    "jp": "【さて、どうしようか…】\\nノックをするように頼む\\n別に気にする事ないか…",
-   "en": "",
-   "status": "todo",
+   "en": "[Now, what to do...]\\nAsk her to knock first\\nGuess it's no big deal...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -279,8 +279,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 10,
    "jp": "なあコロネ",
-   "en": "",
-   "status": "todo",
+   "en": "Hey, Korone.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -293,8 +293,8 @@
    "speaker": "コロネ",
    "orig_len": 14,
    "jp": "なんでしょう？",
-   "en": "",
-   "status": "todo",
+   "en": "Yes, what is it?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -307,8 +307,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 58,
    "jp": "部屋に入るときは、\\nノックをしてから\\n入ってきてくれないか？",
-   "en": "",
-   "status": "todo",
+   "en": "Could you knock before\\ncoming into my room?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -321,8 +321,8 @@
    "speaker": "コロネ",
    "orig_len": 22,
    "jp": "え？　どうしてですの？",
-   "en": "",
-   "status": "todo",
+   "en": "Oh? And why is that?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -335,8 +335,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 64,
    "jp": "ほ、ほら、入ってきてもらうと\\n困るタイミングが\\nあるっていうか……",
-   "en": "",
-   "status": "todo",
+   "en": "W-Well, y'know, there are times when it'd\\nbe kinda awkward for you to just walk in...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -349,8 +349,8 @@
    "speaker": "コロネ",
    "orig_len": 4,
    "jp": "はあ",
-   "en": "",
-   "status": "todo",
+   "en": "I see...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -363,8 +363,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 58,
    "jp": "だから、ノックして、\\n返事が返ってきてから\\n開けて欲しいんだ",
-   "en": "",
-   "status": "todo",
+   "en": "So I want you to knock, wait for\\nan answer, and then open the door.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -377,8 +377,8 @@
    "speaker": "コロネ",
    "orig_len": 14,
    "jp": "そうですか……",
-   "en": "",
-   "status": "todo",
+   "en": "Is that so...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -391,8 +391,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 68,
    "jp": "うおっ……な、なんだ？\\nその白いの、\\nヘア・アクセサリーじゃないのか？",
-   "en": "",
-   "status": "todo",
+   "en": "Whoa... Wh-What's that? Those white\\nthings aren't hair accessories?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -405,8 +405,8 @@
    "speaker": "コロネ",
    "orig_len": 64,
    "jp": "わかりましたですの。\\nそれでは、仕切り直しをさせて\\nいただきますね",
-   "en": "",
-   "status": "todo",
+   "en": "Very well, I understand. In that case,\\nallow me to start over properly.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -419,8 +419,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 4,
    "jp": "え？",
-   "en": "",
-   "status": "todo",
+   "en": "Huh?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -433,8 +433,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 61,
    "jp": "あ、ああ。やり直しをするのか。\\n別に次からでもいいんだけど……",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, right, you're redoing it now. Starting\\nnext time would've been fine, though...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -447,8 +447,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 16,
    "jp": "あ、はい。どうぞ",
-   "en": "",
-   "status": "todo",
+   "en": "Uh, yes? Come in.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -461,8 +461,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 49,
    "jp": "あれ？　ドアは開いたけど、\\nコロネが出てこないぞ？",
-   "en": "",
-   "status": "todo",
+   "en": "Huh? The door opened, so where's Korone?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -475,8 +475,8 @@
    "speaker": "コロネ",
    "orig_len": 27,
    "jp": "失礼いたしますわ、\\nご主人様",
-   "en": "",
-   "status": "todo",
+   "en": "Please pardon the intrusion, Master.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -489,8 +489,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 8,
    "jp": "はい！？",
-   "en": "",
-   "status": "todo",
+   "en": "Say what?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -503,8 +503,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 80,
    "jp": "な……なんでそうなるんだ？\\n『ノックしてから部屋に入れ』って\\n言っただけなのに……",
-   "en": "",
-   "status": "todo",
+   "en": "H-How did we end up here?! All I said\\nwas \"knock before you come in\"...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -517,8 +517,8 @@
    "speaker": "コロネ",
    "orig_len": 8,
    "jp": "……え？",
-   "en": "",
-   "status": "todo",
+   "en": "...Pardon?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -531,8 +531,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 86,
    "jp": "俺はキミのご主人様になった覚えは\\nないから、いきなり『ご主人様』\\nなんて呼ばれても困るし",
-   "en": "",
-   "status": "todo",
+   "en": "I don't remember becoming your\\nmaster, so calling me \"Master\"\\nout of nowhere is awkward.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -545,8 +545,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 64,
    "jp": "ここはどこかの旅館じゃ\\nないんだから、わざわざ\\n正座してこなくても",
-   "en": "",
-   "status": "todo",
+   "en": "And this isn't some fancy inn, so you\\ndon't have to kneel on the floor like that.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -559,8 +559,8 @@
    "speaker": "コロネ",
    "orig_len": 33,
    "jp": "お気に……\\n召されませんでしたか？",
-   "en": "",
-   "status": "todo",
+   "en": "Did it... not please you?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -573,8 +573,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 22,
    "jp": "わっ、そんな顔するなよ",
-   "en": "",
-   "status": "todo",
+   "en": "Whoa, don't make that face!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -587,8 +587,8 @@
    "speaker": "コロネ",
    "orig_len": 52,
    "jp": "やっぱり、\\nわたしがこの家にいるのは、\\nご迷惑では……",
-   "en": "",
-   "status": "todo",
+   "en": "I knew it... My staying in this house\\nreally is a burden to you, isn't it...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -601,8 +601,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 26,
    "jp": "そういうことじゃなくて……",
-   "en": "",
-   "status": "todo",
+   "en": "That's not what I meant...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -615,8 +615,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 62,
    "jp": "少なくともキミは、\\n表面上『交換留学生』として\\n家にいるわけだし",
-   "en": "",
-   "status": "todo",
+   "en": "At the very least, officially you're staying\\nhere as an \"exchange student,\" right?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -629,8 +629,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 78,
    "jp": "となると、俺とキミの関係は\\nイーブンか、客であるキミのほうが\\n上になるはずだろ？",
-   "en": "",
-   "status": "todo",
+   "en": "Which means we're equals--or\\nif anything, as a guest, you're\\nactually above me, aren't you?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -643,8 +643,8 @@
    "speaker": "コロネ",
    "orig_len": 16,
    "jp": "……そうですの？",
-   "en": "",
-   "status": "todo",
+   "en": "...Is that true?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -657,8 +657,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 33,
    "jp": "少なくとも、\\n俺はそのつもりでいる",
-   "en": "",
-   "status": "todo",
+   "en": "At least, that's how I see it.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -671,8 +671,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 66,
    "jp": "だから、家の中のルールに\\n関しては、家主の俺が\\n口出すことはあるけど",
-   "en": "",
-   "status": "todo",
+   "en": "So sure, as the homeowner I might speak\\nup about house rules now and then, but...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -685,8 +685,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 74,
    "jp": "そんな風に変にへりくだる必要も\\nないし、逆に気を使われても\\n困るっていうこと",
-   "en": "",
-   "status": "todo",
+   "en": "You don't need to act all humble\\nlike that, and honestly it makes me\\nawkward when you walk on eggshells.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -699,8 +699,8 @@
    "speaker": "コロネ",
    "orig_len": 64,
    "jp": "そうでしたか……では、\\nわたしが邪魔というわけでは\\nないんですね？",
-   "en": "",
-   "status": "todo",
+   "en": "I see... So I'm not getting\\nin your way after all?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -713,8 +713,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 8,
    "jp": "もちろん",
-   "en": "",
-   "status": "todo",
+   "en": "Of course not.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -727,8 +727,8 @@
    "speaker": "コロネ",
    "orig_len": 31,
    "jp": "良かったですの！\\n嬉しいですの！",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, what a relief! I'm ever so happy!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -741,8 +741,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 37,
    "jp": "うわっ！\\nいきなり飛びついてくるなよ！",
-   "en": "",
-   "status": "todo",
+   "en": "Whoa! Don't just tackle me out of nowhere!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -755,8 +755,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 78,
    "jp": "そ、それに……そうやって\\n抱きつかれると、気持ちいい\\nというか、暑いというか……",
-   "en": "",
-   "status": "todo",
+   "en": "A-And besides, when you cling to me like\\nthat, it feels kinda nice--I mean, hot...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -769,8 +769,8 @@
    "speaker": "コロネ",
    "orig_len": 31,
    "jp": "だって、だって\\n嬉しいんですの！",
-   "en": "",
-   "status": "todo",
+   "en": "B-Because I'm just so very happy!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -783,8 +783,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 20,
    "jp": "か、顔が近いって……",
-   "en": "",
-   "status": "todo",
+   "en": "Y-Your face is way too close...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -797,8 +797,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 57,
    "jp": "っていうか、その白いの、\\nアクセサリーじゃなかったのか！？",
-   "en": "",
-   "status": "todo",
+   "en": "Wait a second--those white\\nthings really AREN'T accessories?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -811,8 +811,8 @@
    "speaker": "コロネ",
    "orig_len": 16,
    "jp": "え、なんですの？",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, what do you mean?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -825,8 +825,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 55,
    "jp": "その、さっきからしゅーんと\\nなったり、ぴーんとなったり、",
-   "en": "",
-   "status": "todo",
+   "en": "Those things that've been drooping\\ndown, perking straight up,",
+   "status": "done",
    "notes": ""
   },
   {
@@ -839,8 +839,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 45,
    "jp": "ぶんぶんゆれてたりする、\\n頭とお尻の、それ……",
-   "en": "",
-   "status": "todo",
+   "en": "and wagging back and forth\\non your head and your butt...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -853,8 +853,8 @@
    "speaker": "コロネ",
    "orig_len": 18,
    "jp": "ああ、これですか？",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, you mean these?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -867,8 +867,8 @@
    "speaker": "コロネ",
    "orig_len": 45,
    "jp": "耳としっぽですが……\\n何かおかしいでしょうか？",
-   "en": "",
-   "status": "todo",
+   "en": "They are my ears and tail... Is there\\nsomething strange about them?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -881,8 +881,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 72,
    "jp": "はい？　いや、おかしいっていうか\\n普通の人間には\\n見られないって言うか……",
-   "en": "",
-   "status": "todo",
+   "en": "Huh? Well, not strange, exactly, just not\\nsomething you see on a normal human...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -895,8 +895,8 @@
    "speaker": "コロネ",
    "orig_len": 55,
    "jp": "わたしたちは魔族ですから。\\n大した違いではございませんわ",
-   "en": "",
-   "status": "todo",
+   "en": "We are demons, after all.\\nIt's hardly a big difference.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -909,8 +909,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 14,
    "jp": "まあ、そうだな",
-   "en": "",
-   "status": "todo",
+   "en": "Well, fair enough.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -923,8 +923,8 @@
    "speaker": "コロネ",
    "orig_len": 66,
    "jp": "では、朝食にいたしましょう。\\nせっかく作ったのに\\n冷めてしまいますの",
-   "en": "",
-   "status": "todo",
+   "en": "Now then, shall we have breakfast?\\nIt would be a shame to let it get cold.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -937,8 +937,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 47,
    "jp": "あ、うん。着替えてから\\n降りるから、先に行ってて",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, yeah. I'll change and\\ncome down, so go on ahead.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -951,8 +951,8 @@
    "speaker": "コロネ",
    "orig_len": 28,
    "jp": "わかりましたわ。では後で……",
-   "en": "",
-   "status": "todo",
+   "en": "Very well. I'll see you shortly...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -965,8 +965,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 68,
    "jp": "ふう。なんだか朝から\\n一気に疲れたような……\\n慣れるまでが大変そうだな",
-   "en": "",
-   "status": "todo",
+   "en": "Phew. Somehow I'm already wiped\\nout first thing in the morning... Gonna\\ntake a while to get used to this.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -979,8 +979,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 96,
    "jp": "『交換留学生と同居』っていうより\\n『大型の犬を飼い始めた』みたいな\\n感じがするのは、なぜだろう……",
-   "en": "",
-   "status": "todo",
+   "en": "Why does this feel less like \"living\\nwith an exchange student\" and\\nmore like \"getting a big dog\"...?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -993,8 +993,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 84,
    "jp": "ま、退屈しなさそうだから、\\nいっか。さて……さっさと着替えて\\n朝ごはんでも食うとするか",
-   "en": "",
-   "status": "todo",
+   "en": "Well, at least it won't be boring, so\\nwhatever. Now then... guess I'll hurry\\nup, get changed, and grab breakfast.",
+   "status": "done",
    "notes": ""
   }
  ]

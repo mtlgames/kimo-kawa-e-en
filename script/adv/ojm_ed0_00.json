@@ -14,8 +14,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 10,
    "jp": "……母さん",
-   "en": "",
-   "status": "todo",
+   "en": "...Mom.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -28,8 +28,8 @@
    "speaker": "聖羅（せいら）",
    "orig_len": 28,
    "jp": "あーん、海夢に姶良ちゃーん♪",
-   "en": "",
-   "status": "todo",
+   "en": "Aww, Kaimu and Aira-chaaan♪",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,8 +42,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 16,
    "jp": "おじゃましてます",
-   "en": "",
-   "status": "todo",
+   "en": "Sorry for dropping in.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -56,8 +56,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 26,
    "jp": "ちょっと、話があるんだけど",
-   "en": "",
-   "status": "todo",
+   "en": "We need to talk to you about something.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -70,8 +70,8 @@
    "speaker": "聖羅（せいら）",
    "orig_len": 80,
    "jp": "どーしたのー？　\\nいきなり二人でマジメな顔して……\\nもしかして、結婚したいとかー？",
-   "en": "",
-   "status": "todo",
+   "en": "What's uup~? Both of you looking\\nso serious all of a sudden... Don't\\ntell me you wanna get married~?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -84,8 +84,8 @@
    "speaker": "聖羅（せいら）",
    "orig_len": 46,
    "jp": "っていうか、\\nまさかデキチャッタとか？\\nいやーん",
-   "en": "",
-   "status": "todo",
+   "en": "Wait, don't tell me you're\\nexpecting?! Oh myyy~",
+   "status": "done",
    "notes": ""
   },
   {
@@ -98,8 +98,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 92,
    "jp": "なっ……ちょ、ちょっと聖羅さん！\\nい、いくらなんでも、あたしたち\\nまだ中学生だし、それにっ……",
-   "en": "",
-   "status": "todo",
+   "en": "Wh-- Wait a second, Seira-san!\\nTh-That's way too far, we're still\\nin middle school, and besides...!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -112,8 +112,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 66,
    "jp": "茶化すのはやめてくれないか、\\n母さん。俺……\\nまじめに話がしたいんだ",
-   "en": "",
-   "status": "todo",
+   "en": "Could you knock off the jokes, Mom?\\nI... really need to talk seriously.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,8 +126,8 @@
    "speaker": "聖羅（せいら）",
    "orig_len": 47,
    "jp": "あははー、ごめんねぇ。\\nそれで、話ってなになに？",
-   "en": "",
-   "status": "todo",
+   "en": "Ahaha, sorry, sorry~ So,\\nwhat's this big talk about?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -140,8 +140,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 30,
    "jp": "この間……姶良が、見つけたんだ",
-   "en": "",
-   "status": "todo",
+   "en": "The other day... Aira saw something.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "聖羅（せいら）",
    "orig_len": 8,
    "jp": "なにを？",
-   "en": "",
-   "status": "todo",
+   "en": "Saw what?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -168,8 +168,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 35,
    "jp": "俺の背中に、\\n翼が生えていたのを……",
-   "en": "",
-   "status": "todo",
+   "en": "Wings... sprouting from my back.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -182,8 +182,8 @@
    "speaker": "聖羅（せいら）",
    "orig_len": 47,
    "jp": "はー？　海夢ったら、\\n何言い出しちゃってるのー？",
-   "en": "",
-   "status": "todo",
+   "en": "Huuuh~? Honestly, Kaimu, what crazy\\nthing are you talking about now~?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -196,8 +196,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 16,
    "jp": "いや、本気なんだ",
-   "en": "",
-   "status": "todo",
+   "en": "No, I'm serious.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -210,8 +210,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 34,
    "jp": "この間、\\nあたしが飛び出しちゃって\\n",
-   "en": "",
-   "status": "todo",
+   "en": "The other day, I ran out into the street,",
+   "status": "done",
    "notes": ""
   },
   {
@@ -224,8 +224,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 55,
    "jp": "車に轢かれそうになったのを、\\n海夢が助けてくれたんですが",
-   "en": "",
-   "status": "todo",
+   "en": "and Kaimu saved me right\\nbefore I could get hit by a car...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -238,8 +238,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 48,
    "jp": "そのときに、\\n海夢の背中から、\\n羽が生えてたんです",
-   "en": "",
-   "status": "todo",
+   "en": "And right then, wings sprouted\\nstraight out of Kaimu's back.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -252,8 +252,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 94,
    "jp": "俺も……姶良からその話を聞いた\\nとき、嘘だろって思った。冗談も\\nいい加減にしてくれって。でも……",
-   "en": "",
-   "status": "todo",
+   "en": "When Aira told me, I thought\\nshe had to be lying, too. Told her\\nto cut out the bad jokes. But...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -266,8 +266,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 88,
    "jp": "姶良の目は冗談を言ってる目じゃ\\nなかったし、実際姶良は怖くなって\\nその場から逃げ出したんだ",
-   "en": "",
-   "status": "todo",
+   "en": "There wasn't a trace of a joke\\nin Aira's eyes, and she actually\\ngot so scared she ran right off.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -280,8 +280,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 88,
    "jp": "父さんに関する話を俺に一切して\\nこなかったのも、俺の翼と、\\n関係があるからなんじゃないか？",
-   "en": "",
-   "status": "todo",
+   "en": "You've never told me a single\\nthing about Dad... Does that have\\nsomething to do with my wings?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -294,8 +294,8 @@
    "speaker": "聖羅（せいら）",
    "orig_len": 37,
    "jp": "そ、そんなこと、\\nいきなり言われてもぉ",
-   "en": "",
-   "status": "todo",
+   "en": "E-Even if you spring something\\nlike that on me out of nowhere...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -308,8 +308,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 76,
    "jp": "母さん！　本当のことを\\n教えてくれよ。俺の父さんは、\\n一体どんな人だったんだ？",
-   "en": "",
-   "status": "todo",
+   "en": "Mom! Tell me the truth! Just what\\nkind of person was my dad?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -322,8 +322,8 @@
    "speaker": "聖羅（せいら）",
    "orig_len": 22,
    "jp": "そ、それが……翼……？",
-   "en": "",
-   "status": "todo",
+   "en": "Th-That's... wings...?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -336,8 +336,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 24,
    "jp": "聖羅さん。教えてください",
-   "en": "",
-   "status": "todo",
+   "en": "Seira-san, please tell us.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -350,8 +350,8 @@
    "speaker": "聖羅（せいら）",
    "orig_len": 31,
    "jp": "海夢……\\n姶良ちゃん……ああっ！",
-   "en": "",
-   "status": "todo",
+   "en": "Kaimu... Aira-chan... Aah!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -364,8 +364,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 37,
    "jp": "どうした！？　\\nいきなり頭抱え込んで！",
-   "en": "",
-   "status": "todo",
+   "en": "What's wrong?! Why're you clutching\\nyour head all of a sudden?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -378,8 +378,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 27,
    "jp": "聖羅さん、\\n大丈夫ですか！？",
-   "en": "",
-   "status": "todo",
+   "en": "Seira-san, are you all right?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -392,8 +392,8 @@
    "speaker": "聖羅（せいら）",
    "orig_len": 37,
    "jp": "う……頭が……\\nうっ、お、思い出し……",
-   "en": "",
-   "status": "todo",
+   "en": "Ugh... My head... Urgh, I-I'm remembering...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -406,8 +406,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 37,
    "jp": "思い出した？　\\n何を思い出したんだ！？",
-   "en": "",
-   "status": "todo",
+   "en": "Remembering? Remembering what?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -420,8 +420,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 26,
    "jp": "もしかして、記憶を……！？",
-   "en": "",
-   "status": "todo",
+   "en": "Wait... your memories...?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -434,8 +434,8 @@
    "speaker": "聖羅（せいら）",
    "orig_len": 35,
    "jp": "はぁ、はぁ……\\nごめんね、もう大丈夫",
-   "en": "",
-   "status": "todo",
+   "en": "Hah... hah... Sorry, I'm okay now.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -448,8 +448,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 18,
    "jp": "急にどうしたんだ？",
-   "en": "",
-   "status": "todo",
+   "en": "What just happened?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -462,8 +462,8 @@
    "speaker": "聖羅（せいら）",
    "orig_len": 39,
    "jp": "わたしも……\\n思い出したの、何もかも……",
-   "en": "",
-   "status": "todo",
+   "en": "I remembered... everything...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -476,8 +476,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 8,
    "jp": "母さん！",
-   "en": "",
-   "status": "todo",
+   "en": "Mom!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -490,8 +490,8 @@
    "speaker": "聖羅（せいら）",
    "orig_len": 74,
    "jp": "……それじゃあ、ふたりとも、\\n覚悟はできてるの？　\\n聞いて、絶対後悔しない？",
-   "en": "",
-   "status": "todo",
+   "en": "...Well then, are you two ready for this?\\nYou're sure you won't regret hearing it?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -504,8 +504,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 4,
    "jp": "ああ",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -518,8 +518,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 16,
    "jp": "はい。大丈夫です",
-   "en": "",
-   "status": "todo",
+   "en": "Yes. I'm ready.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -532,8 +532,8 @@
    "speaker": "聖羅（せいら）",
    "orig_len": 24,
    "jp": "それなら……仕方ないわね",
-   "en": "",
-   "status": "todo",
+   "en": "Then... I suppose I have no choice.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -546,8 +546,8 @@
    "speaker": "聖羅（せいら）",
    "orig_len": 88,
    "jp": "わたしのだんなさん……つまり、\\n海夢の父さんにあたる人は、\\n一言で言っちゃえば魔王なのよね",
-   "en": "",
-   "status": "todo",
+   "en": "My husband... in other words,\\nKaimu's father... to put it\\nsimply, he's the Demon King.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -560,8 +560,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 6,
    "jp": "ま……",
-   "en": "",
-   "status": "todo",
+   "en": "The De--...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -574,8 +574,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 8,
    "jp": "魔王！？",
-   "en": "",
-   "status": "todo",
+   "en": "The Demon King?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -588,8 +588,8 @@
    "speaker": "聖羅（せいら）",
    "orig_len": 82,
    "jp": "ええ。若い頃、まだ学生時代の\\nときに、魔界の王子様と出逢って、\\nふたりは恋に堕ちたの",
-   "en": "",
-   "status": "todo",
+   "en": "Yes. Back when I was young, still\\na student, I met the prince of the\\nDemon Realm, and we fell in love.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -602,8 +602,8 @@
    "speaker": "聖羅（せいら）",
    "orig_len": 84,
    "jp": "でもそれは結局報われぬ恋……\\nわたしは魔界の住人から命を\\n狙われることになってしまった",
-   "en": "",
-   "status": "todo",
+   "en": "But it was a star-crossed love...\\nResidents of the Demon Realm\\nended up coming after my life.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -616,8 +616,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 43,
    "jp": "それで、母さん一人で\\n人間界に逃げてきたのか",
-   "en": "",
-   "status": "todo",
+   "en": "So you escaped to the Human\\nWorld all by yourself?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -630,8 +630,8 @@
    "speaker": "聖羅（せいら）",
    "orig_len": 88,
    "jp": "ええ。でも……そのときすでに、\\nわたしの中には赤ちゃんがいたの。\\nそれが……海夢、あなたよ",
-   "en": "",
-   "status": "todo",
+   "en": "Yes. But... by then, I already had a baby\\ninside me. That baby... was you, Kaimu.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -644,8 +644,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 37,
    "jp": "俺が……魔界の……\\n魔王の……息子！？",
-   "en": "",
-   "status": "todo",
+   "en": "I'm... the Demon Realm's...\\nthe Demon King's... son?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -658,8 +658,8 @@
    "speaker": "聖羅（せいら）",
    "orig_len": 78,
    "jp": "それで、魔王はわたしたちを\\nかくまうため、天界での記憶を\\n封じてから送り出したの",
-   "en": "",
-   "status": "todo",
+   "en": "So to keep us hidden, the Demon\\nKing sealed my memories of\\nHeaven before sending me here.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -672,8 +672,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 57,
    "jp": "それじゃあ、今まで父さんの話が\\n話題に上らなかったのは……",
-   "en": "",
-   "status": "todo",
+   "en": "Then the reason Dad never\\ncame up until now was...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -686,8 +686,8 @@
    "speaker": "聖羅（せいら）",
    "orig_len": 53,
    "jp": "極力関知しないように、\\n記憶を操作されていた、みたいね",
-   "en": "",
-   "status": "todo",
+   "en": "It looks like my memories were altered\\nso I wouldn't dwell on it if I could help it.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -700,8 +700,8 @@
    "speaker": "聖羅（せいら）",
    "orig_len": 90,
    "jp": "まあ……一度翼を見たくらいで\\n解けちゃうような術みたいだから、\\nつめは甘かったんだと思うけど",
-   "en": "",
-   "status": "todo",
+   "en": "Though if a single glimpse of wings\\nis enough to break the spell, his\\nwork must've been a bit sloppy.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -714,8 +714,8 @@
    "speaker": "聖羅（せいら）",
    "orig_len": 90,
    "jp": "もしかしたら……いつか思い出して\\nほしくて、ワザと甘めにかけて\\nおいてくれたのかもね。ふふっ",
-   "en": "",
-   "status": "todo",
+   "en": "Or maybe... he hoped I'd remember\\nsomeday, so he left it a little\\nloose on purpose. Heehee.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -728,8 +728,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 43,
    "jp": "なにこのシリアスな話で\\nのろけてるんだよ……",
-   "en": "",
-   "status": "todo",
+   "en": "Why are you getting all lovey-dovey\\nin the middle of this serious talk...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -742,8 +742,8 @@
    "speaker": "聖羅（せいら）",
    "orig_len": 76,
    "jp": "いいじゃない。\\nわたしだって久しぶりにだーりんの\\nこと思い出して嬉しいんだから",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, let me have this~ I'm just\\nhappy to finally remember\\nmy Darling after all this time!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -756,8 +756,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 94,
    "jp": "そういうところは記憶が戻っても\\n相変らずなんだな……ところで、\\n姶良。そういうことなんだって……",
-   "en": "",
-   "status": "todo",
+   "en": "Even with your memories back,\\nyou haven't changed a bit...\\nAnyway, Aira, so that's the deal...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -770,8 +770,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 47,
    "jp": "うそ……ほんとに……\\n人間じゃ、なかったんだ……",
-   "en": "",
-   "status": "todo",
+   "en": "No way... You really... aren't human...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -784,8 +784,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 39,
    "jp": "そんな……あたし、\\nまさか、本当に……っ",
-   "en": "",
-   "status": "todo",
+   "en": "No... I never thought it could really be...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -798,8 +798,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 6,
    "jp": "姶良！",
-   "en": "",
-   "status": "todo",
+   "en": "Aira!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -812,8 +812,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 10,
    "jp": "こないで！",
-   "en": "",
-   "status": "todo",
+   "en": "Stay back!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -826,8 +826,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 2,
    "jp": "！",
-   "en": "",
-   "status": "todo",
+   "en": "!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -840,8 +840,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 92,
    "jp": "あたし……どうしていいのか……\\n魔界の住人だって判った以上、\\n人間界にはいられないんでしょっ！",
-   "en": "",
-   "status": "todo",
+   "en": "I... I don't know what to do... Now that we\\nknow you're from the Demon Realm, you\\ncan't stay in the Human World, right?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -854,8 +854,8 @@
    "speaker": "コロネ",
    "orig_len": 66,
    "jp": "ええ。本来、魔族が許可なく\\n下界にやってくるのは\\n原則禁止ですからね",
-   "en": "",
-   "status": "todo",
+   "en": "Indeed. In principle, demons are\\nstrictly forbidden from crossing\\nonto the surface without permission.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -868,8 +868,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 22,
    "jp": "っ！！　そ、それは……",
-   "en": "",
-   "status": "todo",
+   "en": "Ngh!! Th-That's...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -882,8 +882,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 30,
    "jp": "だったら、あたし……あたしっ！",
-   "en": "",
-   "status": "todo",
+   "en": "Then I... I...!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -896,8 +896,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 6,
    "jp": "姶良！",
-   "en": "",
-   "status": "todo",
+   "en": "Aira!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -910,8 +910,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 6,
    "jp": "あ……",
-   "en": "",
-   "status": "todo",
+   "en": "Ah...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -924,8 +924,8 @@
    "speaker": "聖羅（せいら）",
    "orig_len": 72,
    "jp": "ちょっと海夢、何ぼうっと\\nしてるの！？　早く姶良ちゃんを\\n追いかけなさいよ",
-   "en": "",
-   "status": "todo",
+   "en": "Hey, Kaimu, what are you standing around\\nfor?! Hurry up and go after Aira-chan!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -938,8 +938,8 @@
    "speaker": "聖羅（せいら）",
    "orig_len": 51,
    "jp": "下手したら、二度と会えなくなる\\nかも知れないのよ！？",
-   "en": "",
-   "status": "todo",
+   "en": "If things go wrong, you might\\nnever see her again, you know?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -952,8 +952,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 18,
    "jp": "そうだな……姶良！",
-   "en": "",
-   "status": "todo",
+   "en": "You're right... Aira!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -966,8 +966,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 6,
    "jp": "姶良！",
-   "en": "",
-   "status": "todo",
+   "en": "Aira!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -980,8 +980,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 14,
    "jp": "あ……あ……っ",
-   "en": "",
-   "status": "todo",
+   "en": "Ah... ah...!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -994,8 +994,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 35,
    "jp": "大丈夫だ！\\n俺は、怖くなんかないから",
-   "en": "",
-   "status": "todo",
+   "en": "It's okay! I'm not scary\\nor anything, I promise!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1008,8 +1008,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 18,
    "jp": "あ……あれ……っ！",
-   "en": "",
-   "status": "todo",
+   "en": "Th-That...!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1022,8 +1022,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 58,
    "jp": "あれ……俺じゃない？　\\n何を見て、そんなに\\nおびえてるんだ？",
-   "en": "",
-   "status": "todo",
+   "en": "Huh... not me? What are you looking\\nat that's got you so terrified?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1036,8 +1036,8 @@
    "speaker": "？",
    "orig_len": 47,
    "jp": "おや、大きな魔力が\\nうごめいていると思ったら……",
-   "en": "",
-   "status": "todo",
+   "en": "My, I sensed a vast magical power\\nstirring, and look what we have here...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1050,8 +1050,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 12,
    "jp": "！！　誰だ！",
-   "en": "",
-   "status": "todo",
+   "en": "!! Who's there?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1064,8 +1064,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 8,
    "jp": "うわあっ",
-   "en": "",
-   "status": "todo",
+   "en": "Whoa!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1078,8 +1078,8 @@
    "speaker": "？",
    "orig_len": 41,
    "jp": "ごきげんよう、川浦海夢、\\nいや……わが息子",
-   "en": "",
-   "status": "todo",
+   "en": "Good day to you, Kaimu\\nKawaura... or rather, my son.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1092,8 +1092,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 25,
    "jp": "息子！？　\\nおまえ誰だ！？",
-   "en": "",
-   "status": "todo",
+   "en": "Your son?! Who the heck are you?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1106,8 +1106,8 @@
    "speaker": "ゴモリー",
    "orig_len": 63,
    "jp": "私はゴモリー。現魔界の女王だ。\\nおまえとは、義理の親子関係にある",
-   "en": "",
-   "status": "todo",
+   "en": "I am Gomory, current Queen\\nof the Demon Realm. You and\\nI are stepmother and stepson.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1120,8 +1120,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 18,
    "jp": "義理の……親子！？",
-   "en": "",
-   "status": "todo",
+   "en": "Stepmother... and stepson?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1134,8 +1134,8 @@
    "speaker": "ゴモリー",
    "orig_len": 39,
    "jp": "時期魔王としてわたしの\\n養子に来ないか？",
-   "en": "",
-   "status": "todo",
+   "en": "Won't you become my adopted\\nson as the next Demon King?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1148,8 +1148,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 10,
    "jp": "養子に！？",
-   "en": "",
-   "status": "todo",
+   "en": "Adopted?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1162,8 +1162,8 @@
    "speaker": "ゴモリー",
    "orig_len": 66,
    "jp": "そうだ、おまえは魔王の子だが、\\n出生が出生なだけに\\n魔界の戸籍がない",
-   "en": "",
-   "status": "todo",
+   "en": "Indeed. You are the Demon King's child,\\nyet given the circumstances of your\\nbirth, you have no Demon Realm registry.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1176,8 +1176,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 14,
    "jp": "魔界の……王か",
-   "en": "",
-   "status": "todo",
+   "en": "King... of the Demon Realm, huh...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1190,8 +1190,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 16,
    "jp": "あ……ああっ……",
-   "en": "",
-   "status": "todo",
+   "en": "Ah... aah...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1204,8 +1204,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 66,
    "jp": "姶良にも嫌われたみたいだし、\\n素直に魔界に戻ったほうが\\n良さそうだな",
-   "en": "",
-   "status": "todo",
+   "en": "Looks like Aira hates me now\\nanyway, so I guess I'm better off\\njust going back to the Demon Realm.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1218,8 +1218,8 @@
    "speaker": "ゴモリー",
    "orig_len": 62,
    "jp": "ああ、それがいい。\\nおまえは魔界の王として、\\n世界に君臨するのだ",
-   "en": "",
-   "status": "todo",
+   "en": "Yes, that is for the best. As King\\nof the Demon Realm, you shall\\nreign supreme over the world.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1232,8 +1232,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 35,
    "jp": "でも、このまま行って\\n大丈夫なのか？",
-   "en": "",
-   "status": "todo",
+   "en": "Wait, is it really okay for\\nme to just leave like this?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1246,8 +1246,8 @@
    "speaker": "ゴモリー",
    "orig_len": 86,
    "jp": "大丈夫だ。人間界でのおまえに\\n関する記憶は、すべて消して\\nいくから、気にすることはないさ",
-   "en": "",
-   "status": "todo",
+   "en": "Quite all right. I shall erase every\\nmemory of you from the Human\\nWorld, so you need not worry.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1260,8 +1260,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 26,
    "jp": "そうか……なら、大丈夫だな",
-   "en": "",
-   "status": "todo",
+   "en": "I see... Then I guess it's fine.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1274,8 +1274,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 30,
    "jp": "ああっ……あく、ま……海夢……",
-   "en": "",
-   "status": "todo",
+   "en": "Aah... de...mon... Kaimu...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1288,8 +1288,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 88,
    "jp": "大丈夫だからな、おまえのその\\n恐怖心も、じきに消えるから。\\nそれじゃあ行こう、ゴモリー……",
-   "en": "",
-   "status": "todo",
+   "en": "Don't worry, that fear of yours\\nwill vanish soon enough too.\\nCome on, Gomory, let's go...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1302,8 +1302,8 @@
    "speaker": "ゴモリー",
    "orig_len": 30,
    "jp": "ああ行こうとも、世界の果てに…",
-   "en": "",
-   "status": "todo",
+   "en": "Yes, let us go--to the\\nvery ends of the world...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1316,8 +1316,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 14,
    "jp": "かい……む……",
-   "en": "",
-   "status": "todo",
+   "en": "Kai...mu...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1330,8 +1330,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 80,
    "jp": "こうして俺は……人間界を離れ、\\n魔族の王として魔界に\\n招かれたのだった。しかし……",
-   "en": "",
-   "status": "todo",
+   "en": "And so, I left the Human World behind\\nand was welcomed into the Demon\\nRealm as king of the demons. However...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1344,8 +1344,8 @@
    "speaker": "ゴモリー",
    "orig_len": 88,
    "jp": "オーッホッホッホ。ついに、\\n正統後継者を手に入れたわ！　\\nこれでわたしの玉座は、安泰だわ！",
-   "en": "",
-   "status": "todo",
+   "en": "Oh-ho-ho-ho! At last, the legitimate heir is\\nmine! Now my throne is completely secure!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1358,8 +1358,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 45,
    "jp": "ぐ……最初から、\\nそれが目的で……だましたな！",
-   "en": "",
-   "status": "todo",
+   "en": "Ngh... That was your goal from\\nthe very start... You tricked me!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1372,8 +1372,8 @@
    "speaker": "ゴモリー",
    "orig_len": 72,
    "jp": "誰もだましてなんかいないわよ。\\nおまえが次期魔王になるのは\\n確実なんだから",
-   "en": "",
-   "status": "todo",
+   "en": "Nobody tricked you at all! It's\\nan absolute certainty that you\\nwill become the next Demon King.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1386,8 +1386,8 @@
    "speaker": "ゴモリー",
    "orig_len": 84,
    "jp": "ただ、おまえはそこから一生\\n出られないから、私が摂政として、\\n魔界を支配してやるだけさ",
-   "en": "",
-   "status": "todo",
+   "en": "It's merely that you'll never leave that\\ncell for the rest of your life, so I'll rule\\nthe Demon Realm as regent instead.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1400,8 +1400,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 8,
    "jp": "ぐ……っ",
-   "en": "",
-   "status": "todo",
+   "en": "Ngh...!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1414,8 +1414,8 @@
    "speaker": "まろん",
    "orig_len": 8,
    "jp": "海夢……",
-   "en": "",
-   "status": "todo",
+   "en": "Kaimu...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1428,8 +1428,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 32,
    "jp": "まろん！　どうしてここに……！？",
-   "en": "",
-   "status": "todo",
+   "en": "Maron! Why are you here...?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1442,8 +1442,8 @@
    "speaker": "まろん",
    "orig_len": 22,
    "jp": "だってここ、あちしんち",
-   "en": "",
-   "status": "todo",
+   "en": "'Cause it'sh my house.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1456,8 +1456,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 90,
    "jp": "ああ、そういえばおまえはゴモリー\\nの娘だったな！　助けてくれよ！\\n俺をここから出してくれ！！",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, right, you're Gomory's daughter! Help\\nme out here! Let me out of this place!!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1470,8 +1470,8 @@
    "speaker": "まろん",
    "orig_len": 84,
    "jp": "らーめ。あちし、母たまの\\nいうこと聞く、いい子だもん。\\n……代わりに海夢の世話したげる",
-   "en": "",
-   "status": "todo",
+   "en": "Nu-uh. I'm a good girl who\\nlishtens to Mommy. ...I'll take\\ncare of you instead, Kaimu.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1484,8 +1484,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 8,
    "jp": "世話！？",
-   "en": "",
-   "status": "todo",
+   "en": "Take care of me?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1498,8 +1498,8 @@
    "speaker": "まろん",
    "orig_len": 26,
    "jp": "ハイコレ、今日のごぱん……",
-   "en": "",
-   "status": "todo",
+   "en": "Here ya go, today'sh meal...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1512,8 +1512,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 37,
    "jp": "何だコレ……って、\\n腐肉じゃないか！！",
-   "en": "",
-   "status": "todo",
+   "en": "What is this... Wait, this is rotten meat!!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1526,8 +1526,8 @@
    "speaker": "まろん",
    "orig_len": 37,
    "jp": "うーん、いいニオーイ\\n……おいちいお？",
-   "en": "",
-   "status": "todo",
+   "en": "Mmm, shmellsh so good...\\nIt'sh yummyy, ya know?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1540,8 +1540,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 30,
    "jp": "うあぁぁぁぁぁぁああああっ！！",
-   "en": "",
-   "status": "todo",
+   "en": "Uwaaaaaaaaaah!!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1554,8 +1554,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 14,
    "jp": "俺が……魔王？",
-   "en": "",
-   "status": "todo",
+   "en": "Me... the Demon King?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1568,8 +1568,8 @@
    "speaker": "ゴモリー",
    "orig_len": 57,
    "jp": "ああそうだ。魔界に来れば、\\nおまえは世界の頂点に立てるんだ",
-   "en": "",
-   "status": "todo",
+   "en": "Yes, indeed. Come to the Demon\\nRealm, and you shall stand\\nat the pinnacle of the world.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1582,8 +1582,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 18,
    "jp": "世界の……頂点……",
-   "en": "",
-   "status": "todo",
+   "en": "The pinnacle... of the world...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1596,8 +1596,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 14,
    "jp": "ん？　姶良……",
-   "en": "",
-   "status": "todo",
+   "en": "Huh? Aira...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1610,8 +1610,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 82,
    "jp": "行かないで……あたし、海夢のこと\\n受け入れるから……\\n悪魔のハーフでも、いいから……",
-   "en": "",
-   "status": "todo",
+   "en": "Don't go... I'll accept you, Kaimu... Even\\nif you're half-demon, I don't care...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1624,8 +1624,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 39,
    "jp": "あたしの傍から……\\n離れて、いかないで！",
-   "en": "",
-   "status": "todo",
+   "en": "Don't... leave my side!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1638,8 +1638,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 8,
    "jp": "姶良……",
-   "en": "",
-   "status": "todo",
+   "en": "Aira...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1652,8 +1652,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 14,
    "jp": "よし、決めた！",
-   "en": "",
-   "status": "todo",
+   "en": "All right, I've made up my mind!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1666,8 +1666,8 @@
    "speaker": "ゴモリー",
    "orig_len": 32,
    "jp": "そうだ。そのまま私のところへ……",
-   "en": "",
-   "status": "todo",
+   "en": "Yes, that's it. Come right over to me...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1680,8 +1680,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 76,
    "jp": "ゴモリー！　俺は王座なんか\\n興味がない。人間界で、こいつと\\n一緒に生きていく！",
-   "en": "",
-   "status": "todo",
+   "en": "Gomory! I couldn't care less\\nabout some throne! I'm staying\\nin the Human World to live with her!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1694,8 +1694,8 @@
    "speaker": "ゴモリー",
    "orig_len": 8,
    "jp": "なに！？",
-   "en": "",
-   "status": "todo",
+   "en": "What?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1708,8 +1708,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 10,
    "jp": "……海夢！",
-   "en": "",
-   "status": "todo",
+   "en": "...Kaimu!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1722,8 +1722,8 @@
    "speaker": "ゴモリー",
    "orig_len": 57,
    "jp": "ぐっ……お前さえ養子になれば、\\n王座は私のものだったのに！",
-   "en": "",
-   "status": "todo",
+   "en": "Tch... All you had to do was\\nbecome my adopted son, and\\nthe throne would have been mine!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1736,8 +1736,8 @@
    "speaker": "ゴモリー",
    "orig_len": 51,
    "jp": "おまえたち……それなら二人、\\n一緒に消し飛ぶがいい！",
-   "en": "",
-   "status": "todo",
+   "en": "Fine then... Both of you can\\nbe blown to bits together!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1750,8 +1750,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 16,
    "jp": "きゃああああっ！",
-   "en": "",
-   "status": "todo",
+   "en": "Kyaaaaah!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1764,8 +1764,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 6,
    "jp": "姶良！",
-   "en": "",
-   "status": "todo",
+   "en": "Aira!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1778,8 +1778,8 @@
    "speaker": "聖羅（せいら）",
    "orig_len": 20,
    "jp": "海夢！　姶良ちゃん！",
-   "en": "",
-   "status": "todo",
+   "en": "Kaimu! Aira-chan!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1792,8 +1792,8 @@
    "speaker": "ゴモリー",
    "orig_len": 6,
    "jp": "何！？",
-   "en": "",
-   "status": "todo",
+   "en": "What?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1806,8 +1806,8 @@
    "speaker": "聖羅（せいら）",
    "orig_len": 22,
    "jp": "くっ……間に合ったわね",
-   "en": "",
-   "status": "todo",
+   "en": "Ugh... Made it just in time!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1820,8 +1820,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 8,
    "jp": "母さん！",
-   "en": "",
-   "status": "todo",
+   "en": "Mom!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1834,8 +1834,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 10,
    "jp": "聖羅さん！",
-   "en": "",
-   "status": "todo",
+   "en": "Seira-san!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1848,8 +1848,8 @@
    "speaker": "ゴモリー",
    "orig_len": 45,
    "jp": "おのれ、ハニエル……\\nおまえも覚醒したのか……",
-   "en": "",
-   "status": "todo",
+   "en": "Curse you, Haniel... So you've awakened too...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1862,8 +1862,8 @@
    "speaker": "聖羅（せいら）",
    "orig_len": 12,
    "jp": "おかげさまで",
-   "en": "",
-   "status": "todo",
+   "en": "All thanks to you!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1876,8 +1876,8 @@
    "speaker": "聖羅（せいら）",
    "orig_len": 84,
    "jp": "理由はよくわからないけど……\\nわたしの可愛い息子とそのお友達に\\n手を出さないでくれる？",
-   "en": "",
-   "status": "todo",
+   "en": "I'm not quite sure what's going on here...\\nbut would you kindly keep your hands\\noff my adorable son and his friend?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1890,8 +1890,8 @@
    "speaker": "ゴモリー",
    "orig_len": 22,
    "jp": "ぐぬぅぅ、おのれ……！",
-   "en": "",
-   "status": "todo",
+   "en": "Grrgh... Curse you...!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1904,8 +1904,8 @@
    "speaker": "聖羅（せいら）",
    "orig_len": 35,
    "jp": "ほら、海夢もなに\\n突っ立ってるのよ！",
-   "en": "",
-   "status": "todo",
+   "en": "Come on, Kaimu, what are\\nyou standing around for?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1918,8 +1918,8 @@
    "speaker": "聖羅（せいら）",
    "orig_len": 62,
    "jp": "早く覚醒しちゃって、\\nとっととこのおばちゃんを\\nやっつけなさい！",
-   "en": "",
-   "status": "todo",
+   "en": "Hurry up and awaken already,\\nand beat this old lady up!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1932,8 +1932,8 @@
    "speaker": "ゴモリー",
    "orig_len": 20,
    "jp": "お……おばっ……！！",
-   "en": "",
-   "status": "todo",
+   "en": "O-Old la--!!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1946,8 +1946,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 36,
    "jp": "そうだけど、でも、どうやって……！？",
-   "en": "",
-   "status": "todo",
+   "en": "Easy for you to say, but\\nhow do I even do that...?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1960,8 +1960,8 @@
    "speaker": "聖羅（せいら）",
    "orig_len": 68,
    "jp": "もう！　しょうがないわねえ。\\n力貸してあげるから。\\nほら、姶良ちゃんも",
-   "en": "",
-   "status": "todo",
+   "en": "Honestly! You're hopeless~ I'll lend you\\nmy power. Come on, Aira-chan, you too!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1974,8 +1974,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 16,
    "jp": "え？　あたしも？",
-   "en": "",
-   "status": "todo",
+   "en": "Huh? Me too?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1988,8 +1988,8 @@
    "speaker": "聖羅（せいら）",
    "orig_len": 48,
    "jp": "ええ。\\n『覚醒しろ！』って強く念じれば\\n伝わるから",
-   "en": "",
-   "status": "todo",
+   "en": "Yep! Just wish \"Awaken!\" with all\\nyour heart, and it'll reach him!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2002,8 +2002,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 8,
    "jp": "う、うん",
-   "en": "",
-   "status": "todo",
+   "en": "O-Okay!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2016,8 +2016,8 @@
    "speaker": "聖羅（せいら）",
    "orig_len": 62,
    "jp": "さあ、いくのよ海夢！\\n体の中にある、あなたの力を\\n解放するのよ！",
-   "en": "",
-   "status": "todo",
+   "en": "Now go for it, Kaimu! Unleash\\nthe power sleeping inside you!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2030,8 +2030,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 28,
    "jp": "よーし、どぁぁぁぁぁああっ！",
-   "en": "",
-   "status": "todo",
+   "en": "All right... Hyaaaaaaah!!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2044,8 +2044,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 28,
    "jp": "おおっ、力がみなぎってくる！",
-   "en": "",
-   "status": "todo",
+   "en": "Whoa, I can feel power surging through me!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2058,8 +2058,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 16,
    "jp": "ああっ、翼が！！",
-   "en": "",
-   "status": "todo",
+   "en": "Aah, your wings!!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2072,8 +2072,8 @@
    "speaker": "聖羅（せいら）",
    "orig_len": 18,
    "jp": "やったわね、海夢！",
-   "en": "",
-   "status": "todo",
+   "en": "You did it, Kaimu!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2086,8 +2086,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 74,
    "jp": "よぉっし、念じてもらえれば\\n力は増幅できるんだな！\\nそれじゃあ行くぞ、姶良！",
-   "en": "",
-   "status": "todo",
+   "en": "All right, so your thoughts amplify\\nmy power! Here we go, Aira!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2100,8 +2100,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 64,
    "jp": "うん！　二人の力を合わせて\\nゴモリーをこの世界から\\n追い出すわよ！",
-   "en": "",
-   "status": "todo",
+   "en": "Right! Together, we'll combine our strength\\nand kick Gomory out of this world!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2114,8 +2114,8 @@
    "speaker": "聖羅（せいら）",
    "orig_len": 49,
    "jp": "よおっし、いっけー！\\n二人の愛の力を見せ付けるのよ",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah, go get her! Show her\\nthe power of your love!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2128,8 +2128,8 @@
    "speaker": "ゴモリー",
    "orig_len": 74,
    "jp": "なっ……そんな、ふたりごときが\\n束になったところで、\\n私が倒せると思って！？",
-   "en": "",
-   "status": "todo",
+   "en": "Wh-- You think two mere brats banding\\ntogether could ever hope to defeat me?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2142,8 +2142,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 37,
    "jp": "ゴモリー、覚悟！！\\nであああああっ！！",
-   "en": "",
-   "status": "todo",
+   "en": "Prepare yourself, Gomory!! Hyaaaaah!!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2156,8 +2156,8 @@
    "speaker": "ゴモリー",
    "orig_len": 10,
    "jp": "ぐぬぅ！？",
-   "en": "",
-   "status": "todo",
+   "en": "Grrgh?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2170,8 +2170,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 32,
    "jp": "ふたりの気持ちはふたつでひとつ！",
-   "en": "",
-   "status": "todo",
+   "en": "Our two hearts beat as one!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2184,8 +2184,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 18,
    "jp": "天使に変わってっ！",
-   "en": "",
-   "status": "todo",
+   "en": "In the name of the Angels!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2198,8 +2198,8 @@
    "speaker": "ふたり",
    "orig_len": 26,
    "jp": "ラブラブ★トルネードっ！！",
-   "en": "",
-   "status": "todo",
+   "en": "Love-Love ★ Tornado!!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2212,8 +2212,8 @@
    "speaker": "ゴモリー",
    "orig_len": 59,
    "jp": "な、なんという凄まじい力……\\nこんな小僧たちに、私が……！！",
-   "en": "",
-   "status": "todo",
+   "en": "Wh-What tremendous power... To think\\nI'd be bested by mere kids like these...!!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2226,8 +2226,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 33,
    "jp": "悪魔の世界に\\n飛んでいきなさいっ！",
-   "en": "",
-   "status": "todo",
+   "en": "Go flying right back to the demon world!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2240,8 +2240,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 18,
    "jp": "魔界に……帰れっ！",
-   "en": "",
-   "status": "todo",
+   "en": "Go back... to the Demon Realm!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2254,8 +2254,8 @@
    "speaker": "ゴモリー",
    "orig_len": 33,
    "jp": "うわ……\\nうわあああああああっ！！",
-   "en": "",
-   "status": "todo",
+   "en": "Uwa-- Uwaaaaaaaah!!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2268,8 +2268,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 8,
    "jp": "ふう……",
-   "en": "",
-   "status": "todo",
+   "en": "Phew...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2282,8 +2282,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 26,
    "jp": "飛んで……いった、みたいね",
-   "en": "",
-   "status": "todo",
+   "en": "Looks like... she went flying off.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2296,8 +2296,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 8,
    "jp": "姶良……",
-   "en": "",
-   "status": "todo",
+   "en": "Aira...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2310,8 +2310,8 @@
    "speaker": "聖羅（せいら）",
    "orig_len": 31,
    "jp": "やったわね、\\n海夢、姶良ちゃん！",
-   "en": "",
-   "status": "todo",
+   "en": "You did it, Kaimu, Aira-chan!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2324,8 +2324,8 @@
    "speaker": "聖羅（せいら）",
    "orig_len": 47,
    "jp": "あとゲートを閉じるのは、\\nコロネちゃんのお仕事ね",
-   "en": "",
-   "status": "todo",
+   "en": "Now closing the gate is Korone-chan's job.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2338,8 +2338,8 @@
    "speaker": "コロネ",
    "orig_len": 31,
    "jp": "はい。\\n今までお世話になりました",
-   "en": "",
-   "status": "todo",
+   "en": "Indeed. Thank you so very\\nmuch for all your kindness.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2352,8 +2352,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 18,
    "jp": "コロネ！　いたのか",
-   "en": "",
-   "status": "todo",
+   "en": "Korone! You were here?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2366,8 +2366,8 @@
    "speaker": "コロネ",
    "orig_len": 70,
    "jp": "はい。ものすごく魔力が\\n発生したので、急いで魔界から\\n戻ってきたんですの",
-   "en": "",
-   "status": "todo",
+   "en": "Yes. I sensed an enormous surge\\nof magical energy, so I hurried\\nback from the Demon Realm.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2380,8 +2380,8 @@
    "speaker": "コロネ",
    "orig_len": 96,
    "jp": "そうしたら、お二人が抱き合って\\nゴモリー様をヘルゲートの向こう側\\nに追いだしていたので驚きましたわ",
-   "en": "",
-   "status": "todo",
+   "en": "Imagine my surprise when I saw you two\\nembracing and blasting Gomory-sama\\nright back through the Hell Gate!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2394,8 +2394,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 6,
    "jp": "あ……",
-   "en": "",
-   "status": "todo",
+   "en": "Ah...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2408,8 +2408,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 6,
    "jp": "あっ！",
-   "en": "",
-   "status": "todo",
+   "en": "Ah!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2422,8 +2422,8 @@
    "speaker": "聖羅（せいら）",
    "orig_len": 50,
    "jp": "あらあら。\\n真っ赤になっちゃって。\\n二人ともうぶねー",
-   "en": "",
-   "status": "todo",
+   "en": "Oh my, oh my~ Turning beet red\\nalready! You two are so innocent~",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2436,8 +2436,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 8,
    "jp": "なっ……",
-   "en": "",
-   "status": "todo",
+   "en": "Wh--...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2450,8 +2450,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 43,
    "jp": "ちょっと聖羅さん！\\nからかわないでください！",
-   "en": "",
-   "status": "todo",
+   "en": "Hey, Seira-san! Please stop teasing us!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2464,8 +2464,8 @@
    "speaker": "コロネ",
    "orig_len": 35,
    "jp": "うふふふふっ、\\n幸せっていいですのね",
-   "en": "",
-   "status": "todo",
+   "en": "Heeheehee, happiness is\\na wonderful thing indeed.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2478,8 +2478,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 74,
    "jp": "ほら、海夢！　今日から\\n２学期でしょ！　学校行くわよ！\\nほら、早く準備して！",
-   "en": "",
-   "status": "todo",
+   "en": "Come on, Kaimu! Second term\\nstarts today, remember?! We've\\ngot school! Hurry up and get ready!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2492,8 +2492,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 12,
    "jp": "ふぁーい……",
-   "en": "",
-   "status": "todo",
+   "en": "Yeeeah, yeah...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2506,8 +2506,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 47,
    "jp": "ほら、トースト焼いたから、\\nちゃっちゃと食べる！",
-   "en": "",
-   "status": "todo",
+   "en": "Look, I made toast, so eat up quick!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2520,8 +2520,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 33,
    "jp": "それじゃ、\\nいただきます……もぐっ",
-   "en": "",
-   "status": "todo",
+   "en": "Well then, thanks for the food... Chomp.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2534,8 +2534,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 53,
    "jp": "しっかし、今年の夏休みは、\\n本当にいろいろあったわねー",
-   "en": "",
-   "status": "todo",
+   "en": "Still, a whole lot really happened\\nthis summer vacation, huh?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2548,8 +2548,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 76,
    "jp": "本当だよ。変な転校生が来たか\\nと思えば、魔界っ子が出てきて\\n世話頼まれたり……",
-   "en": "",
-   "status": "todo",
+   "en": "No kidding. First a weird transfer student\\nshows up, then Demon Realm girls appear\\nand I get asked to look after them...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2562,8 +2562,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 66,
    "jp": "最後には、自分まで魔界っ子\\nだったことがわかっちゃったり\\nしたもんね",
-   "en": "",
-   "status": "todo",
+   "en": "And in the end, you even found out\\nyou were a Demon Realm kid yourself!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2576,8 +2576,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 41,
    "jp": "ホントだよ……\\nあれは本当にびっくりしたよ",
-   "en": "",
-   "status": "todo",
+   "en": "Tell me about it... That\\nreally threw me for a loop.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2590,8 +2590,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 22,
    "jp": "ね、本当によかったの？",
-   "en": "",
-   "status": "todo",
+   "en": "Hey... are you really okay with this?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2604,8 +2604,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 6,
    "jp": "何が？",
-   "en": "",
-   "status": "todo",
+   "en": "With what?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2618,8 +2618,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 16,
    "jp": "魔界に行かなくて",
-   "en": "",
-   "status": "todo",
+   "en": "Not going to the Demon Realm.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2632,8 +2632,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 50,
    "jp": "別にいいよ。\\nもう人間界に\\n居ついちゃってるんだし。",
-   "en": "",
-   "status": "todo",
+   "en": "I don't mind at all. I've already\\nsettled into the Human World anyway.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2646,8 +2646,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 47,
    "jp": "いまさら魔界に行っても\\n馴染めないよ。それに……",
-   "en": "",
-   "status": "todo",
+   "en": "Even if I went to the Demon Realm\\nnow, I'd never fit in. Besides...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2660,8 +2660,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 8,
    "jp": "それに？",
-   "en": "",
-   "status": "todo",
+   "en": "Besides?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2674,8 +2674,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 24,
    "jp": "人間界には姶良もいるしな",
-   "en": "",
-   "status": "todo",
+   "en": "You're here in the Human World too, Aira.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2688,8 +2688,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 18,
    "jp": "なっ……ななななっ",
-   "en": "",
-   "status": "todo",
+   "en": "Wh-- Wh-Wh-Wh-What?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2702,8 +2702,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 41,
    "jp": "そうやって照れてるところも\\n可愛いよ、姶良",
-   "en": "",
-   "status": "todo",
+   "en": "You're cute when you get all\\nflustered like that too, Aira.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2716,8 +2716,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 58,
    "jp": "も、もうっ！\\nあたしをからかうのも、\\n大概にしなさいよねっ！",
-   "en": "",
-   "status": "todo",
+   "en": "H-Honestly! Knock it off\\nwith the teasing already!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2730,8 +2730,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 37,
    "jp": "別に、からかってなんか\\nないんだけど？",
-   "en": "",
-   "status": "todo",
+   "en": "I'm not teasing you at all, though?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2744,8 +2744,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 4,
    "jp": "え？",
-   "en": "",
-   "status": "todo",
+   "en": "Huh?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2758,8 +2758,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 10,
    "jp": "……っ！！",
-   "en": "",
-   "status": "todo",
+   "en": "...!!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2772,8 +2772,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 70,
    "jp": "好きだよ、姶良。気が強いところも\\n時々見せる女の子らしいところも、\\n全部",
-   "en": "",
-   "status": "todo",
+   "en": "I love you, Aira. Your fiery side, the girly\\nside you show sometimes--all of it.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2786,8 +2786,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 41,
    "jp": "も、もうっ！\\nいきなり何考えてるのよぅ……",
-   "en": "",
-   "status": "todo",
+   "en": "H-Honestly! What's gotten\\ninto you all of a sudden...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2800,8 +2800,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 22,
    "jp": "でも、顔は喜んでるぞ？",
-   "en": "",
-   "status": "todo",
+   "en": "Your face sure looks\\nhappy about it, though?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2814,8 +2814,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 16,
    "jp": "そっ、それは……",
-   "en": "",
-   "status": "todo",
+   "en": "Th-That's...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2828,8 +2828,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 4,
    "jp": "ん？",
-   "en": "",
-   "status": "todo",
+   "en": "Hm?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2842,8 +2842,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 45,
    "jp": "か、海夢だけ、なんだからねっ！\\n唇、許すの……",
-   "en": "",
-   "status": "todo",
+   "en": "Y-You're the only one I'll ever\\nlet kiss me, okay, Kaimu?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2856,8 +2856,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 22,
    "jp": "ああ。誰にも許すなよ？",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah. Don't let anyone else, got it?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2870,8 +2870,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 32,
    "jp": "そ、そんなの、あ、当たり前で……",
-   "en": "",
-   "status": "todo",
+   "en": "Th-That goes without s-saying...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2884,8 +2884,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 8,
    "jp": "返事は？",
-   "en": "",
-   "status": "todo",
+   "en": "What's your answer?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2898,8 +2898,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 12,
    "jp": "は、はい……",
-   "en": "",
-   "status": "todo",
+   "en": "Y-Yes...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2912,8 +2912,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 4,
    "jp": "よし",
-   "en": "",
-   "status": "todo",
+   "en": "Good.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2926,8 +2926,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 39,
    "jp": "あっ！　\\nやだ、もうこんな時間じゃない！",
-   "en": "",
-   "status": "todo",
+   "en": "Ah! Oh no, look what time it is already!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2940,8 +2940,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 26,
    "jp": "おっと、のんびりしすぎたな",
-   "en": "",
-   "status": "todo",
+   "en": "Whoa, we took things way too slow.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2954,8 +2954,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 39,
    "jp": "もう、海夢がいきなり\\n変なことするから！",
-   "en": "",
-   "status": "todo",
+   "en": "Honestly, it's your fault for pulling\\nsomething weird out of nowhere, Kaimu!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2968,8 +2968,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 37,
    "jp": "姶良だってその気に\\nなってたじゃないか",
-   "en": "",
-   "status": "todo",
+   "en": "Hey, you were totally into it too, Aira.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2982,8 +2982,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 92,
    "jp": "うっ……と、とにかく、急いで学校\\nにいくわよ！　新学期早々遅刻\\nじゃ、みんなに笑われちゃうわ！",
-   "en": "",
-   "status": "todo",
+   "en": "Urk... A-Anyway, hurry up, we're\\ngoing to school! Everyone'll laugh\\nat us if we're late on the first day!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2996,8 +2996,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 20,
    "jp": "そうだな！　急ごう！",
-   "en": "",
-   "status": "todo",
+   "en": "You're right! Let's hurry!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3010,8 +3010,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 24,
    "jp": "それじゃ、行ってきます！",
-   "en": "",
-   "status": "todo",
+   "en": "Well then, we're off!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3024,8 +3024,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 16,
    "jp": "いってきまーす！",
-   "en": "",
-   "status": "todo",
+   "en": "See ya~!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3038,8 +3038,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 10,
    "jp": "はーっ……",
-   "en": "",
-   "status": "todo",
+   "en": "Sigh...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3052,8 +3052,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 22,
    "jp": "なんだよ、ため息ついて",
-   "en": "",
-   "status": "todo",
+   "en": "What's with the big sigh?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3066,8 +3066,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 62,
    "jp": "いや、もう少し、\\nちゃんと宿題やっておけば\\nよかったなあって……",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, I was just thinking I should've done\\nmy homework a little more properly...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3080,8 +3080,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 43,
    "jp": "仕方ないだろ。\\n今年はいろいろあったんだから",
-   "en": "",
-   "status": "todo",
+   "en": "Can't be helped. A lot\\nhappened this year, after all.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3094,8 +3094,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 94,
    "jp": "まあねえ。いろんな発見もあったし\\nね……魔界っ子たちも、みんな無事\\n魔界に戻っていったんだよね？",
-   "en": "",
-   "status": "todo",
+   "en": "I guess so. We sure learned a lot of things,\\ntoo... The Demon Realm girls all made it\\nback to the Demon Realm safely, right?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3108,8 +3108,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 47,
    "jp": "ああ。コロネも大変そうにしてたよ。\\nところで姶良",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah. Korone looked like she had her\\nhands full, too. By the way, Aira...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3122,8 +3122,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 6,
    "jp": "なに？",
-   "en": "",
-   "status": "todo",
+   "en": "What?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3136,8 +3136,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 35,
    "jp": "腹減ったから、\\nなんかごはん作ってよ",
-   "en": "",
-   "status": "todo",
+   "en": "I'm starving, so make me something to eat.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3150,8 +3150,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 31,
    "jp": "えっ！？\\nい、いきなり何を……っ",
-   "en": "",
-   "status": "todo",
+   "en": "Huh?! Wh-What's with\\nthat out of nowhere...?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3164,8 +3164,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 20,
    "jp": "簡単なやつでいいから",
-   "en": "",
-   "status": "todo",
+   "en": "Something simple is fine.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3178,8 +3178,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 56,
    "jp": "あっ……あたしも、\\nおなかが空いてきたわっ。\\nえ、海夢も？",
-   "en": "",
-   "status": "todo",
+   "en": "Oh... I'm getting hungry\\nmyself! Wait, Kaimu too?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3192,8 +3192,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 51,
    "jp": "海夢『も』って……俺、\\n最初からそう言ってるんだけど",
-   "en": "",
-   "status": "todo",
+   "en": "\"Kaimu too\"...? That's literally what\\nI've been saying from the start.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3206,8 +3206,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 86,
    "jp": "まったく、しょうがないわね～。\\nあたしの分のついでに、海夢の\\n分も作ってあげるとするかっ",
-   "en": "",
-   "status": "todo",
+   "en": "Honestly, you're hopeless~ Since I'm\\nmaking food for myself anyway, I guess\\nI can whip up some for you too, Kaimu!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3220,8 +3220,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 24,
    "jp": "ああ、はいはい。よろしく",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah, yeah. Thanks in advance.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3234,8 +3234,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 28,
    "jp": "ついでなんだからね、ついで！",
-   "en": "",
-   "status": "todo",
+   "en": "It's only while I'm at it, got\\nthat?! Only while I'm at it!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3248,8 +3248,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 28,
    "jp": "わかったわかった。……くすっ",
-   "en": "",
-   "status": "todo",
+   "en": "Got it, got it. ...Heh.",
+   "status": "done",
    "notes": ""
   }
  ]

@@ -14,8 +14,8 @@
    "speaker": "ドリス",
    "orig_len": 14,
    "jp": "ア、アレ……？",
-   "en": "",
-   "status": "todo",
+   "en": "H-Huh...?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -28,8 +28,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 18,
    "jp": "どうした、ドリス？",
-   "en": "",
-   "status": "todo",
+   "en": "What's wrong, Doris?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,8 +42,8 @@
    "speaker": "ドリス",
    "orig_len": 70,
    "jp": "ナンダカ、体ガトッテモ重イデス。\\n思ウヨウニ動カナイトイウカ……\\nアアッ",
-   "en": "",
-   "status": "todo",
+   "en": "Somehow, my body feels terribly\\nheavy. It will not move as I intend... Oh!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -56,8 +56,8 @@
    "speaker": "ドリス",
    "orig_len": 8,
    "jp": "イタッ！",
-   "en": "",
-   "status": "todo",
+   "en": "Ow!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -70,8 +70,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 18,
    "jp": "あっ！　大丈夫か？",
-   "en": "",
-   "status": "todo",
+   "en": "Whoa! Are you okay?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -84,8 +84,8 @@
    "speaker": "ドリス",
    "orig_len": 72,
    "jp": "イタタ……ド、ドウモ、体ヲ\\nクッツケテイルごむガ、\\n緩ンデシマッタヨウデス",
-   "en": "",
-   "status": "todo",
+   "en": "Ouch... I-It seems the elastic holding\\nmy body together has come loose.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -98,8 +98,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 72,
    "jp": "そりゃ困ったな。\\nよし、ちょっと待ってろ。\\n替えのゴムを買ってきてやるから",
-   "en": "",
-   "status": "todo",
+   "en": "That's a problem. Okay, wait right here. I'll\\ngo buy some replacement elastic for you.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -112,8 +112,8 @@
    "speaker": "ドリス",
    "orig_len": 76,
    "jp": "アリガトウゴザイマス。タダ、\\nごむヲ取リ替エルノニ、\\n専用ノ道具ガ必要ナンデス",
-   "en": "",
-   "status": "todo",
+   "en": "Thank you very much. However, replacing\\nthe elastic requires a special tool.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,8 +126,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 68,
    "jp": "うーん、しょうがない。\\nこれから頑張って歩いて\\n家まで戻るしかないのか",
-   "en": "",
-   "status": "todo",
+   "en": "Hmm, guess we've got no choice. Looks like\\nyou'll have to try walking all the way home.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -140,8 +140,8 @@
    "speaker": "ドリス",
    "orig_len": 8,
    "jp": "エエ……",
-   "en": "",
-   "status": "todo",
+   "en": "Yes...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -153,8 +153,8 @@
    "choice_count": 2,
    "orig_len": 66,
    "jp": "【さて、どうしようか…】\\nサポートしながら歩かせる\\n背負って持ち帰る",
-   "en": "",
-   "status": "todo",
+   "en": "[Now, what to do...]\\nSupport her as she walks\\nGive her a piggyback ride home",
+   "status": "done",
    "notes": ""
   },
   {
@@ -167,8 +167,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 63,
    "jp": "よし、俺が後ろからサポートして\\nやるから。頑張って家まで帰ろうな",
-   "en": "",
-   "status": "todo",
+   "en": "All right, I'll support you from behind.\\nLet's do our best to make it home.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -181,8 +181,8 @@
    "speaker": "ドリス",
    "orig_len": 22,
    "jp": "ア、ハイ。ガンバリマス",
-   "en": "",
-   "status": "todo",
+   "en": "Ah, yes. I shall do my best.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -195,8 +195,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 22,
    "jp": "おっと、右によってるぞ",
-   "en": "",
-   "status": "todo",
+   "en": "Whoa, you're leaning right.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -209,8 +209,8 @@
    "speaker": "ドリス",
    "orig_len": 26,
    "jp": "アアッ。ヒダリニ、左ニ……",
-   "en": "",
-   "status": "todo",
+   "en": "Oh! To the left, to the left...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -223,8 +223,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 22,
    "jp": "おっと。こんどは　左だ",
-   "en": "",
-   "status": "todo",
+   "en": "Whoa, now you're leaning left!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -237,8 +237,8 @@
    "speaker": "ドリス",
    "orig_len": 10,
    "jp": "オットトト",
-   "en": "",
-   "status": "todo",
+   "en": "Whoa, whoa, whoa!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -251,8 +251,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 53,
    "jp": "うちまでもう少しだからな。\\nコノ調子で頑張って帰るぞ！",
-   "en": "",
-   "status": "todo",
+   "en": "We're almost home. Keep\\nit up, we've got this!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -265,8 +265,8 @@
    "speaker": "ドリス",
    "orig_len": 8,
    "jp": "ハ、ハイ",
-   "en": "",
-   "status": "todo",
+   "en": "Y-Yes.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -279,8 +279,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 57,
    "jp": "なんだか、見てると危なっかしい\\nなあ。仕方がない……それっ",
-   "en": "",
-   "status": "todo",
+   "en": "Man, watching this is making me\\nnervous. Can't be helped... up you go!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -293,8 +293,8 @@
    "speaker": "ドリス",
    "orig_len": 6,
    "jp": "キャッ",
-   "en": "",
-   "status": "todo",
+   "en": "Eek!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -307,8 +307,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 88,
    "jp": "そのまま歩かせるのも危険だから、\\n俺がうちまで運んでやるよ。\\nそのあとで、ちゃんと直せよな",
-   "en": "",
-   "status": "todo",
+   "en": "Making you walk like this is too dangerous,\\nso I'll carry you home. Make sure you\\nfix it properly once we get there.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -321,8 +321,8 @@
    "speaker": "ドリス",
    "orig_len": 10,
    "jp": "ハ、ハイッ",
-   "en": "",
-   "status": "todo",
+   "en": "Y-Yes!",
+   "status": "done",
    "notes": ""
   }
  ]

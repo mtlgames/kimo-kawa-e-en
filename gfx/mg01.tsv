@@ -1,0 +1,29 @@
+stem	label	jp	en
+mg01/screen/01teb_info00	dpad_hint	←十字ボタンでせつめいページ送り→	← D-Pad: Flip How to Play pages →
+mg01/screen/01teb_info00	howto	せつめい	How to Play
+mg01/screen/01teb_info00	start	はじめる	Start
+mg01/screen/01teb_info00	press_a	Aボタンではじめるよ。	Press A to start!
+mg01/screen/01teb_info01	title	九死にテバサキ	Tebasaki in Peril
+mg01/screen/01teb_info01	body	鳥を逃さねばならない\n鳥を食べさせてはいけない\n幸運を祈る、じゃ！	You must save the bird.\nDo not let it be eaten.\nGood luck, now!
+mg01/screen/01teb_info02	title	制限時間守りきれ	Survive the Time Limit
+mg01/screen/01teb_info02	top_cap	飢えた野獣から	From the starving beast,
+mg01/screen/01teb_info02	bot_cap	追跡を振り切れ！	shake off her pursuit!
+mg01/screen/01teb_info02	time_god	時の神	God of Time
+mg01/screen/01teb_info02	time_bar	制限時間	Time Limit
+mg01/screen/01teb_info03	title	おとりを活用せよ	Use Decoys Wisely
+mg01/screen/01teb_info03	meat_cap	肉の方が好き	Prefers meat
+mg01/screen/01teb_info03	bot_cap	うまく肉に誘導するのが\n逃走のコツ！	Luring her to the meat\nis the key to escape!
+mg01/screen/01teb_info04	title	結果こそ全て。	Results Are Everything.
+mg01/screen/01teb_info04	body	制限時間終了時にテバサキが\nぐーるに捕まってしまえば\nゲームオーバー。\n喰われる。	If Tebasaki is caught\nby the ghoul when time\nruns out, it's Game Over.\nHe gets eaten.
+mg01/screen/01teb_info04	sfx_l	ピィィ!!!	CHEEP!!!
+mg01/screen/01teb_info04	sfx_r	ピィィィィ!!	CHEEEEEP!!
+mg01/screen/01teb_bg_up	title	九死にテバサキ	Tebasaki in Peril
+mg01/screen/01teb_bg_up	protect	まもれ!	Protect him!
+mg01/screen/01teb_bg_up	wait	まてー!!	Wait up!!
+mg01/screen/01teb_bg_up	meat	肉の方が\n好き	Prefers\nmeat!
+mg01/cell/01teb_tx	c00	ゲームスタート!	Game Start!
+mg01/cell/01teb_tx	c01_top	しつけ	Discipline
+mg01/cell/01teb_tx	c01_bot	成功!	Success!
+mg01/cell/01teb_tx	c02_top	しつけ	Discipline
+mg01/cell/01teb_tx	c02_bot	失敗!	Failed!
+mg01/cell/01teb_uifnuko	chomp	バク	Chomp

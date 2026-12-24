@@ -14,8 +14,8 @@
    "speaker": "ドリス",
    "orig_len": 14,
    "jp": "ホ……ホヘ……",
-   "en": "",
-   "status": "todo",
+   "en": "Oh... Oh my...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -28,8 +28,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 8,
    "jp": "……ん？",
-   "en": "",
-   "status": "todo",
+   "en": "...Hm?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,8 +42,8 @@
    "speaker": "ドリス",
    "orig_len": 45,
    "jp": "コ、コレガ、げーむせんたートイウ\\n所デスカ……",
-   "en": "",
-   "status": "todo",
+   "en": "S-So this is what they call an arcade...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -56,8 +56,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 68,
    "jp": "おいおい、入り口に立ち\\nほうけてちゃダメだろ。\\nほら、はやく中に入って",
-   "en": "",
-   "status": "todo",
+   "en": "Hey, you can't just stand around gawking\\nin the entrance. Come on, head inside.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -70,8 +70,8 @@
    "speaker": "ドリス",
    "orig_len": 22,
    "jp": "ア、ハイ……スイマセン",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, yes... Excuse me.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -84,8 +84,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 30,
    "jp": "ドリスは、どんなゲームが好き？",
-   "en": "",
-   "status": "todo",
+   "en": "What kind of games do you like, Doris?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -98,8 +98,8 @@
    "speaker": "ドリス",
    "orig_len": 64,
    "jp": "アレハ一体ナンデスカ？\\n透明ノハコノ中ニ、\\nおもちゃガイッパイ……",
-   "en": "",
-   "status": "todo",
+   "en": "Whatever is that? There are so many\\ntoys inside that transparent box...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -112,8 +112,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 45,
    "jp": "ん？　ああ、景品キャッチ系の\\nクレーンゲームか",
-   "en": "",
-   "status": "todo",
+   "en": "Hm? Oh, that's a crane\\ngame for catching prizes.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,8 +126,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 53,
    "jp": "やっぱりぬいぐるみが主流だけど、\\n最近はお菓子だったり",
-   "en": "",
-   "status": "todo",
+   "en": "Plushies are still the main thing,\\nthough lately they've got snacks,",
+   "status": "done",
    "notes": ""
   },
   {
@@ -140,8 +140,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 47,
    "jp": "アクセサリーだったり\\nいろんな景品があるんだよな",
-   "en": "",
-   "status": "todo",
+   "en": "accessories, and all kinds of other prizes.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "ドリス",
    "orig_len": 82,
    "jp": "コノ人形サンタチ、カワイソウ……\\nコンナ狭イトコロニ、ギュウギュウ\\nニツメラレテ……",
-   "en": "",
-   "status": "todo",
+   "en": "These poor little dolls... Packed so\\ntightly into such a cramped space...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -168,8 +168,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 10,
    "jp": "……ドリス",
-   "en": "",
-   "status": "todo",
+   "en": "...Doris.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -181,8 +181,8 @@
    "choice_count": 2,
    "orig_len": 68,
    "jp": "【さて、どうしようか…】\\nこのゲームをプレイする\\n違うゲームに誘導する",
-   "en": "",
-   "status": "todo",
+   "en": "[Now, what to do...]\\nPlay this game\\nGuide her to another game",
+   "status": "done",
    "notes": ""
   },
   {
@@ -195,8 +195,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 94,
    "jp": "そうだな……仲間が閉じ込められて\\nるっていう感じがして、ドリスから\\n見たら、悲しいかもしれないな",
-   "en": "",
-   "status": "todo",
+   "en": "I guess to you, Doris, it probably feels\\nsad, like seeing your friends locked up.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -209,8 +209,8 @@
    "speaker": "ドリス",
    "orig_len": 28,
    "jp": "ハイ……タスケテアゲナクチャ",
-   "en": "",
-   "status": "todo",
+   "en": "Yes... We must rescue them.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -223,8 +223,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 63,
    "jp": "それは俺も同感だけど、ここは人間\\nの作ったルールに従わなくちゃな",
-   "en": "",
-   "status": "todo",
+   "en": "I feel the same way, but we have to\\nplay by the rules humans made here.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -237,8 +237,8 @@
    "speaker": "ドリス",
    "orig_len": 8,
    "jp": "るーる？",
-   "en": "",
-   "status": "todo",
+   "en": "Rules?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -251,8 +251,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 90,
    "jp": "上にクレーンがぶら下がってる\\nだろ？　お金を投入して、ここの\\nボタンであれを動かして掴むんだ",
-   "en": "",
-   "status": "todo",
+   "en": "See the crane hanging up top?\\nYou put in money, move it with\\nthese buttons, and grab them.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -265,8 +265,8 @@
    "speaker": "ドリス",
    "orig_len": 22,
    "jp": "ナカナカ難シソウデスネ",
-   "en": "",
-   "status": "todo",
+   "en": "That looks rather difficult.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -279,8 +279,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 86,
    "jp": "まあ。クレーンのバネの強さの調整\\n具合とか、景品の配置とか、\\nいろいろ運の要素は強いけど",
-   "en": "",
-   "status": "todo",
+   "en": "Well, between the claw strength\\nand how the prizes are arranged,\\nthere's a lot of luck involved.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -293,8 +293,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 74,
    "jp": "機械の見極めに慣れてくれば高確率\\nで取れるようになってくるよ。\\nどれどれ……",
-   "en": "",
-   "status": "todo",
+   "en": "Once you get used to reading the machine,\\nyour odds go way up. Let's see here...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -307,8 +307,8 @@
    "speaker": "ドリス",
    "orig_len": 28,
    "jp": "海夢サン、頑張ッテクダサイ！",
-   "en": "",
-   "status": "todo",
+   "en": "Please do your best, Kaimu-san!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -321,8 +321,8 @@
    "speaker": "ドリス",
    "orig_len": 16,
    "jp": "ヨカッタデスネー",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, how wonderful!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -335,8 +335,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 30,
    "jp": "ああ、なんとか全部回収できたな",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah, somehow I managed\\nto rescue every single one.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -349,8 +349,8 @@
    "speaker": "ドリス",
    "orig_len": 39,
    "jp": "ハイ！　本当ニ、\\nアリガトウゴザイマス！",
-   "en": "",
-   "status": "todo",
+   "en": "Yes! Thank you ever so much!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -363,8 +363,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 55,
    "jp": "このゲーセン、割とオモチャ系の\\n景品が多くて助かった……",
-   "en": "",
-   "status": "todo",
+   "en": "Good thing this arcade\\nhad mostly toy prizes...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -377,8 +377,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 80,
    "jp": "それでも、一台分まるまる景品\\n取ったわけだから、かなりお金も\\nかかっちゃったし……",
-   "en": "",
-   "status": "todo",
+   "en": "Still, clearing out an entire machine\\nsure cost me a ton of money...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -391,8 +391,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 84,
    "jp": "それに、すぐ景品なんて追加されて\\nくるから、それこそ気休めにしか\\nならないんだけど……",
-   "en": "",
-   "status": "todo",
+   "en": "And they'll just restock the\\nprizes right away, so it's really\\nonly a drop in the bucket...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -405,8 +405,8 @@
    "speaker": "ドリス",
    "orig_len": 53,
    "jp": "ミナサン、モウ大丈夫デスヨ。\\nコレカラハ自由デスカラネ",
-   "en": "",
-   "status": "todo",
+   "en": "Everyone, you are safe now.\\nFrom now on, you are free.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -419,8 +419,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 63,
    "jp": "まあ、ドリスも仲間を助けられて\\nあんなに喜んでることだし、いっか",
-   "en": "",
-   "status": "todo",
+   "en": "Well, Doris is so happy she saved\\nher friends, so I guess it's fine.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -433,8 +433,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 61,
    "jp": "まあ、それがあのぬいぐるみたちの\\n仕事でもあるから、仕方ないよ",
-   "en": "",
-   "status": "todo",
+   "en": "Well, that's basically those\\nplushies' job, so it can't be helped.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -447,8 +447,8 @@
    "speaker": "ドリス",
    "orig_len": 14,
    "jp": "仕事デスカ……",
-   "en": "",
-   "status": "todo",
+   "en": "Their job...?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -461,8 +461,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 55,
    "jp": "ま、他にもゲームはたくさん\\nあるし、何かやってみないか？",
-   "en": "",
-   "status": "todo",
+   "en": "Anyway, there are tons of other\\ngames here. Wanna try something?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -475,8 +475,8 @@
    "speaker": "ドリス",
    "orig_len": 28,
    "jp": "デモ、ヤッパリカワイソウデス",
-   "en": "",
-   "status": "todo",
+   "en": "Even so, I still feel sorry for them.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -489,8 +489,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 53,
    "jp": "あ、ほら、プリクラとかあるぞ！\\nあれ、やってみないか？",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, look, they've got a photo\\nbooth! Wanna try that?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -503,8 +503,8 @@
    "speaker": "ドリス",
    "orig_len": 47,
    "jp": "ミンナ……ココカラ、\\n逃ゲラレルヨウニシテアゲル",
-   "en": "",
-   "status": "todo",
+   "en": "Everyone... I shall help\\nyou escape from here.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -517,8 +517,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 4,
    "jp": "え？",
-   "en": "",
-   "status": "todo",
+   "en": "Huh?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -531,8 +531,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 45,
    "jp": "いま……もしかして、\\nぬいぐるみに何かしたか？",
-   "en": "",
-   "status": "todo",
+   "en": "Wait... Did you just do\\nsomething to the plushies?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -545,8 +545,8 @@
    "speaker": "ドリス",
    "orig_len": 64,
    "jp": "ハイ。\\nワタシタチガ何モシナクテモ、\\n自分タチデ出ラレルヨウニ……",
-   "en": "",
-   "status": "todo",
+   "en": "Yes. So that they may get out on\\ntheir own, even without our help...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -559,8 +559,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 16,
    "jp": "な、何だって！？",
-   "en": "",
-   "status": "todo",
+   "en": "Wh-What did you say?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -573,8 +573,8 @@
    "speaker": "いぬ",
    "orig_len": 43,
    "jp": "よしみんな、はやく\\nこんなところからでるぞ！",
-   "en": "",
-   "status": "todo",
+   "en": "All right everyone, let's\\nget out of this place, fast!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -587,8 +587,8 @@
    "speaker": "ねずみ",
    "orig_len": 68,
    "jp": "よしっ、ここにでぐちの\\nあながある！　みんな、\\nここからとびこむんだ！",
-   "en": "",
-   "status": "todo",
+   "en": "Aha! There's an exit hole right\\nhere! Everyone, dive through it!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -601,8 +601,8 @@
    "speaker": "りす",
    "orig_len": 22,
    "jp": "よし、まずはぼくが……",
-   "en": "",
-   "status": "todo",
+   "en": "Okay, I'll go first...!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -615,8 +615,8 @@
    "speaker": "あひる",
    "orig_len": 22,
    "jp": "そ、それじゃあオレもっ",
-   "en": "",
-   "status": "todo",
+   "en": "Th-Then I'm next!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -629,8 +629,8 @@
    "speaker": "ねずみ",
    "orig_len": 32,
    "jp": "さあ、みんな！　どんどんつづけ！",
-   "en": "",
-   "status": "todo",
+   "en": "Come on, everyone! Follow right behind!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -643,8 +643,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 39,
    "jp": "わわわっ、\\nなんてコトをしてくれたんだ！",
-   "en": "",
-   "status": "todo",
+   "en": "Wha-Wha-Wha-- What have you done?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -657,8 +657,8 @@
    "speaker": "ドリス",
    "orig_len": 28,
    "jp": "ダッテ、ミンナカワイソウ……",
-   "en": "",
-   "status": "todo",
+   "en": "Because I felt so sorry for them all...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -671,8 +671,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 78,
    "jp": "この世界じゃぬいぐるみは\\n動かないんだよ！　客がパニック\\n起こしてるじゃないか！",
-   "en": "",
-   "status": "todo",
+   "en": "Plushies don't move on their own in this\\nworld! The customers are panicking!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -685,8 +685,8 @@
    "speaker": "ドリス",
    "orig_len": 6,
    "jp": "ウウッ",
-   "en": "",
-   "status": "todo",
+   "en": "Uuu!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -699,8 +699,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 65,
    "jp": "こ、こりゃまずいぞ……店員さんが\\n来て何か聞かれる前に、逃げるぞ！",
-   "en": "",
-   "status": "todo",
+   "en": "Th-This is bad... Let's get out of here\\nbefore the staff comes asking questions!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -713,8 +713,8 @@
    "speaker": "ドリス",
    "orig_len": 10,
    "jp": "ハ、ハイッ",
-   "en": "",
-   "status": "todo",
+   "en": "Y-Yes!",
+   "status": "done",
    "notes": ""
   }
  ]

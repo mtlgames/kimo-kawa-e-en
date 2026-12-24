@@ -14,8 +14,8 @@
    "speaker": "まろん",
    "orig_len": 14,
    "jp": "こね、こね……",
-   "en": "",
-   "status": "todo",
+   "en": "Squish, squish...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -28,8 +28,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 35,
    "jp": "……ん？　\\nなんだかいい匂いがするぞ",
-   "en": "",
-   "status": "todo",
+   "en": "...Huh? Smells pretty good in here.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,8 +42,8 @@
    "speaker": "サリエル",
    "orig_len": 49,
    "jp": "よいしょ、よいしょ……\\nうーん、うまく握れない……",
-   "en": "",
-   "status": "todo",
+   "en": "Heave-ho, heave-ho... Hmm, I\\ncan't seem to shape it properly...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -56,8 +56,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 37,
    "jp": "なんだ？　\\n一緒にお弁当を作ってるのか",
-   "en": "",
-   "status": "todo",
+   "en": "What's going on? Are you two\\nmaking bentos together?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -70,8 +70,8 @@
    "speaker": "まろん",
    "orig_len": 22,
    "jp": "うん、こえ、できちゃ！",
-   "en": "",
-   "status": "todo",
+   "en": "Yep, thish one's done!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -84,8 +84,8 @@
    "speaker": "サリエル",
    "orig_len": 54,
    "jp": "よし、やっとそれらしい\\n形になりました。\\nコレで完成です",
-   "en": "",
-   "status": "todo",
+   "en": "There! It finally has a proper\\nshape. That makes it complete.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -98,8 +98,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 60,
    "jp": "丁度いいタイミングで、\\n二人とも完成したんだな。\\nどれどれ……",
-   "en": "",
-   "status": "todo",
+   "en": "Good timing, you both just finished\\nup, huh? Let's have a look...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -112,8 +112,8 @@
    "speaker": "まろん",
    "orig_len": 16,
    "jp": "どう？　おいち？",
-   "en": "",
-   "status": "todo",
+   "en": "Well? Ish it yummy?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,8 +126,8 @@
    "speaker": "サリエル",
    "orig_len": 56,
    "jp": "下手なりに、\\n頑張って作ってみました。\\nどうでしょう……？",
-   "en": "",
-   "status": "todo",
+   "en": "I'm not very skilled, but I did my very\\nbest to make this. What do you think...?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -140,8 +140,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 10,
    "jp": "ええと……",
-   "en": "",
-   "status": "todo",
+   "en": "Uh, well...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -153,8 +153,8 @@
    "choice_count": 3,
    "orig_len": 57,
    "jp": "【ええと……】\\nまろんをほめる\\nサリエルをほめる\\nお茶を濁す",
-   "en": "",
-   "status": "todo",
+   "en": "[Uh, well...]\\nPraise Maron\\nPraise Sariel\\nDodge the question",
+   "status": "done",
    "notes": ""
   },
   {
@@ -167,8 +167,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 49,
    "jp": "お、うまくご飯をまとめられたな。\\nえらいぞ、まろん",
-   "en": "",
-   "status": "todo",
+   "en": "Whoa, you shaped the rice\\nreally nicely. Good job, Maron.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -181,8 +181,8 @@
    "speaker": "まろん",
    "orig_len": 34,
    "jp": "やった！　あちし、一人でできちゃ！",
-   "en": "",
-   "status": "todo",
+   "en": "Yay! I made it all by myshelf!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -195,8 +195,8 @@
    "speaker": "サリエル",
    "orig_len": 43,
    "jp": "やはり、まだまだ修行が\\n足りませんでした……",
-   "en": "",
-   "status": "todo",
+   "en": "As I feared, my training\\nis still sorely lacking...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -209,8 +209,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 30,
    "jp": "サリエル、頑張って握ったのか。",
-   "en": "",
-   "status": "todo",
+   "en": "You worked really hard\\nshaping these, huh, Sariel?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -223,8 +223,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 68,
    "jp": "ちゃんとそれなりの形に\\nなってるじゃないか。\\n初めてにしては上出来だよ",
-   "en": "",
-   "status": "todo",
+   "en": "They actually turned out in pretty decent\\nshape. Not bad at all for a first try!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -237,8 +237,8 @@
    "speaker": "サリエル",
    "orig_len": 43,
    "jp": "努力を評価してくれて、\\nありがとうございます",
-   "en": "",
-   "status": "todo",
+   "en": "Thank you very much for\\nrecognizing my efforts.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -251,8 +251,8 @@
    "speaker": "まろん",
    "orig_len": 18,
    "jp": "うぅ……らめか……",
-   "en": "",
-   "status": "todo",
+   "en": "Aww... it'sh no good...?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -265,8 +265,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 68,
    "jp": "うん、どっちのお弁当も、\\nそれぞれの個性が出てて、\\nすごくいいと思うよ",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah, both of your bentos have their own\\npersonality. I think they're both great!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -279,8 +279,8 @@
    "speaker": "まろん",
    "orig_len": 12,
    "jp": "個性、だいじ",
-   "en": "",
-   "status": "todo",
+   "en": "Personality ish important.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -293,8 +293,8 @@
    "speaker": "サリエル",
    "orig_len": 57,
    "jp": "このおにぎりに個性……？　\\n私には、よくわかりませんが……",
-   "en": "",
-   "status": "todo",
+   "en": "Personality... in a rice ball? I\\nconfess I don't quite understand...",
+   "status": "done",
    "notes": ""
   }
  ]

@@ -14,8 +14,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 28,
    "jp": "ふあぁ～っ、そろそろ寝るかな",
-   "en": "",
-   "status": "todo",
+   "en": "Yaaawn... Guess it's about time for bed.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -28,8 +28,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 18,
    "jp": "そうね……ふああっ",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah... Yaaawn.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,8 +42,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 32,
    "jp": "って、おまえココで寝るつもりか？",
-   "en": "",
-   "status": "todo",
+   "en": "Wait, are you planning to sleep HERE?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -56,8 +56,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 10,
    "jp": "わ、悪い？",
-   "en": "",
-   "status": "todo",
+   "en": "G-Got a problem with that?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -70,8 +70,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 47,
    "jp": "隣のうちなんだから、\\n自分の部屋で寝ればいいだろ",
-   "en": "",
-   "status": "todo",
+   "en": "You literally live next door.\\nGo sleep in your own room.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -84,8 +84,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 14,
    "jp": "だ、だって……",
-   "en": "",
-   "status": "todo",
+   "en": "W-Well, because...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -98,8 +98,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 51,
    "jp": "昨日いやな夢、みたから……\\n一人で寝るの、怖くて……",
-   "en": "",
-   "status": "todo",
+   "en": "I had a bad dream last night...\\nand I'm scared to sleep alone...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -112,8 +112,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 4,
    "jp": "え？",
-   "en": "",
-   "status": "todo",
+   "en": "Huh?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,8 +126,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 28,
    "jp": "べっ……別にいいじゃないの！",
-   "en": "",
-   "status": "todo",
+   "en": "Wh-- What's the big deal?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -140,8 +140,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 68,
    "jp": "か、海夢のうちだって一人\\nなんだから、寝る人が\\n一人くらい増えてもっ！",
-   "en": "",
-   "status": "todo",
+   "en": "Y-You live all alone here anyway, Kaimu, so\\nwhat's one extra person sleeping over?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 66,
    "jp": "そ、そりゃあ、うちに泊まるのは\\n構わないけどさ、\\nそこ俺のベッド……",
-   "en": "",
-   "status": "todo",
+   "en": "W-Well, I don't mind you staying\\nthe night, but that's my bed...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -168,8 +168,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 82,
    "jp": "そ、そうよ！　海夢が一人で\\n寂しいといけないから、\\nあ、あたしが一緒に寝てあげるの！",
-   "en": "",
-   "status": "todo",
+   "en": "Th-That's right! I wouldn't want you\\ngetting lonely all by yourself, Kaimu,\\nso I-I'm sleeping with you as a favor!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -182,8 +182,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 35,
    "jp": "まったく……\\n無茶苦茶なんだから……",
-   "en": "",
-   "status": "todo",
+   "en": "Man... Talk about absurd...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -195,8 +195,8 @@
    "choice_count": 2,
    "orig_len": 58,
    "jp": "【さて、どうしようか…】\\n甘えるなと言う\\n寝かしつけてあげる",
-   "en": "",
-   "status": "todo",
+   "en": "[Now, what to do...]\\nTell her to quit acting spoiled\\nStay until she falls asleep",
+   "status": "done",
    "notes": ""
   },
   {
@@ -209,8 +209,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 70,
    "jp": "いつまでも甘えてるなよ。\\nもう中学生なんだし、\\n俺だって寂しくなんか……",
-   "en": "",
-   "status": "todo",
+   "en": "Quit acting like a little kid already.\\nWe're in middle school now, and\\nI'm not lonely or anything--",
+   "status": "done",
    "notes": ""
   },
   {
@@ -223,8 +223,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 54,
    "jp": "聞かない聞かない！\\n海夢の説教なんて\\n聞かないんだから！",
-   "en": "",
-   "status": "todo",
+   "en": "La-la-la, not listening! I'm not listening\\nto any of your lectures, Kaimu!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -237,8 +237,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 64,
    "jp": "とにかく、今日はここに\\n泊まってくの。これは\\n決定事項なんだから！",
-   "en": "",
-   "status": "todo",
+   "en": "Anyway, I'm staying\\nhere tonight! That's final!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -251,8 +251,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 35,
    "jp": "あっ……だからそれ、\\n俺のベッド……",
-   "en": "",
-   "status": "todo",
+   "en": "Hey... Like I said, that's my bed...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -265,8 +265,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 12,
    "jp": "ふん……ばか",
-   "en": "",
-   "status": "todo",
+   "en": "Hmph... Dummy.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -279,8 +279,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 88,
    "jp": "まったく、しょうがないんだから、\\n姶良は……仕方ない。今夜は\\n俺がゲストルームで寝よう……",
-   "en": "",
-   "status": "todo",
+   "en": "Man, Aira's impossible... Guess I have no\\nchoice. I'll sleep in the guest room tonight...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -293,8 +293,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 52,
    "jp": "わかったよ。\\nじゃあ姶良が寝るまで、\\n一緒に寝てやるよ",
-   "en": "",
-   "status": "todo",
+   "en": "All right, all right. I'll lie down with\\nyou until you fall asleep, Aira.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -307,8 +307,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 45,
    "jp": "は、はじめから素直に、\\nそういえばいいのよ……",
-   "en": "",
-   "status": "todo",
+   "en": "Y-You should've just been honest\\nand said that from the start...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -321,8 +321,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 8,
    "jp": "はいはい",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah, yeah.",
+   "status": "done",
    "notes": ""
   }
  ]

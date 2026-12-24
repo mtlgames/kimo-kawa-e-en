@@ -22,6 +22,7 @@ import arm9_patch
 import arm9_text
 import check_rom
 import font_en
+import gfx
 import ndsrom
 import nftr
 import scriptbin
@@ -104,6 +105,7 @@ def build_rom(
     identity: bool = False,
     lang: str = "en",
     marker: bool = False,
+    with_gfx: bool = False,
     qa_overrides: dict[str, str] | None = None,
     script_dir: Path = SCRIPT_DIR,
     tbl_dir: Path = TBL_DIR,
@@ -204,6 +206,9 @@ def build_rom(
     if unknown_qa:
         raise ValueError(f"unknown --qa override id(s): {', '.join(unknown_qa)}")
 
+    if with_gfx:
+        gfx.apply_to_rom(rom)
+
     return ndsrom.save(rom, orig)
 
 
@@ -228,11 +233,14 @@ def build(
     identity: bool = False,
     lang: str = "en",
     marker: bool = False,
+    with_gfx: bool = False,
     qa_overrides: dict[str, str] | None = None,
 ) -> Path:
     check_rom.check()
     orig = DUMP.read_bytes()
-    rebuilt = build_rom(orig, identity=identity, lang=lang, marker=marker, qa_overrides=qa_overrides)
+    rebuilt = build_rom(
+        orig, identity=identity, lang=lang, marker=marker, with_gfx=with_gfx, qa_overrides=qa_overrides
+    )
     target = out or default_out_path(lang=lang, marker=marker)
     target.parent.mkdir(parents=True, exist_ok=True)
     target.write_bytes(rebuilt)
@@ -244,6 +252,7 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--identity", action="store_true", help="Unpack and repack with no edits and verify byte-identical output.")
     ap.add_argument("--lang", default="en", help="Target language code (default: en).")
     ap.add_argument("--marker", action="store_true", help="Build a Phase 5 marker ROM with [id] placeholders.")
+    ap.add_argument("--gfx", action="store_true", help="Re-import redrawn graphics from gfx/out/ into NitroFS.")
     ap.add_argument("--qa", action="append", metavar="ID=TEXT", help="Override a specific string ID (repeatable).")
     ap.add_argument("-o", "--out", type=Path, default=None, help="Output ROM path.")
     args = ap.parse_args(argv)
@@ -264,7 +273,7 @@ def main(argv: list[str] | None = None) -> int:
         return 0
 
     qa_map = parse_qa_args(args.qa)
-    path = build(out=args.out, identity=False, lang=args.lang, marker=args.marker, qa_overrides=qa_map)
+    path = build(out=args.out, identity=False, lang=args.lang, marker=args.marker, with_gfx=args.gfx, qa_overrides=qa_map)
     print(path)
     return 0
 

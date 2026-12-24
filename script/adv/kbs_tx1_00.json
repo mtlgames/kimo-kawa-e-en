@@ -14,8 +14,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 33,
    "jp": "……なんだ？\\n上から変な音がするぞ",
-   "en": "",
-   "status": "todo",
+   "en": "...What's that? There's a weird\\nnoise coming from upstairs.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -28,8 +28,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 72,
    "jp": "場所からして、コロネの\\n部屋からっぽいな。\\n急に暴れだしたみたいだけど……",
-   "en": "",
-   "status": "todo",
+   "en": "Judging from where it's coming from,\\nsounds like Korone's room. Did she\\nsuddenly start thrashing around...?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,8 +42,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 20,
    "jp": "……何かあったのかな",
-   "en": "",
-   "status": "todo",
+   "en": "...Wonder if something happened.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -56,8 +56,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 26,
    "jp": "ちょっと、様子を見てみるか",
-   "en": "",
-   "status": "todo",
+   "en": "Guess I'd better go check it out.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -70,8 +70,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 20,
    "jp": "コロネ？　どうした？",
-   "en": "",
-   "status": "todo",
+   "en": "Korone? What's going on?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -84,8 +84,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 18,
    "jp": "コロネ？　開けるぞ",
-   "en": "",
-   "status": "todo",
+   "en": "Korone? I'm opening the door.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -98,8 +98,8 @@
    "speaker": "コロネ",
    "orig_len": 14,
    "jp": "うーっ、うーっ",
-   "en": "",
-   "status": "todo",
+   "en": "Grrr, grrr!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -112,8 +112,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 14,
    "jp": "な、なんだ！？",
-   "en": "",
-   "status": "todo",
+   "en": "Wh-What the--?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,8 +126,8 @@
    "speaker": "コロネ",
    "orig_len": 20,
    "jp": "わうわうっ、ですの！",
-   "en": "",
-   "status": "todo",
+   "en": "Arf, arf, I say!!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -140,8 +140,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 47,
    "jp": "自分の尻尾を追い掛け\\n回しているみたいだけど……",
-   "en": "",
-   "status": "todo",
+   "en": "Looks like she's chasing her\\nown tail around in circles...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -153,8 +153,8 @@
    "choice_count": 2,
    "orig_len": 38,
    "jp": "【さて、どうしようか…】\\n叱る\\nなだめる",
-   "en": "",
-   "status": "todo",
+   "en": "[Now, what to do...]\\nScold her\\nCalm her down",
+   "status": "done",
    "notes": ""
   }
  ]

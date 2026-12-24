@@ -14,8 +14,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 43,
    "jp": "海夢ー、のど乾いたから、\\nお茶もらっていい？",
-   "en": "",
-   "status": "todo",
+   "en": "Kaimu, I'm thirsty--mind if I grab some tea?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -28,8 +28,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 70,
    "jp": "ああ、適当に冷蔵庫から開けて\\n出していいぞ……あ、俺の分も\\nちょうだいよ",
-   "en": "",
-   "status": "todo",
+   "en": "Sure, go ahead and get it from the\\nfridge... Oh, pour me a glass too.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,8 +42,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 14,
    "jp": "んー、わかった",
-   "en": "",
-   "status": "todo",
+   "en": "Mm, sure.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -56,8 +56,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 6,
    "jp": "あっ！",
-   "en": "",
-   "status": "todo",
+   "en": "Ah!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -70,8 +70,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 31,
    "jp": "あちゃーっ……\\n海夢、雑巾どこ？",
-   "en": "",
-   "status": "todo",
+   "en": "Whoops... Kaimu, where's a rag?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -84,8 +84,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 10,
    "jp": "どうした？",
-   "en": "",
-   "status": "todo",
+   "en": "What happened?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -98,8 +98,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 74,
    "jp": "お茶のビン落としちゃったの。\\n床にお茶がこぼれちゃったから、\\n拭かなきゃ……",
-   "en": "",
-   "status": "todo",
+   "en": "I dropped the tea bottle. Tea spilled all\\nover the floor, so I gotta wipe it up...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -112,8 +112,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 53,
    "jp": "あーあ、床がビチャビチャだ。\\nほら、雑巾。あとバケツも",
-   "en": "",
-   "status": "todo",
+   "en": "Aw man, the floor's soaked.\\nHere's a rag, and a bucket too.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,8 +126,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 43,
    "jp": "しょうがないじゃない。\\n手がすべったんだから",
-   "en": "",
-   "status": "todo",
+   "en": "I couldn't help it! My hand slipped!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -140,8 +140,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 45,
    "jp": "よいしょ、と……これを\\nバケツの上で絞って、と",
-   "en": "",
-   "status": "todo",
+   "en": "There we go... Now wring this\\nout over the bucket, and...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 44,
    "jp": "おいおい、\\nもっとしっかり絞らなきゃ\\nダメだろ",
-   "en": "",
-   "status": "todo",
+   "en": "Hey, come on, you've gotta wring\\nit out way tighter than that.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -168,8 +168,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 47,
    "jp": "そんなこといわれても、\\nそんなに力、入らないもん",
-   "en": "",
-   "status": "todo",
+   "en": "Easy for you to say, I can't get\\nenough grip strength into it!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -182,8 +182,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 80,
    "jp": "第一絞るとき、その持ち方じゃ、\\n力がうまくはいらないじゃないか。\\nほら、貸してみろ",
-   "en": "",
-   "status": "todo",
+   "en": "First of all, holding it like that\\nwon't give you any leverage\\nwhen wringing. Here, let me see it.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -196,8 +196,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 6,
    "jp": "あ……",
-   "en": "",
-   "status": "todo",
+   "en": "Ah...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -210,8 +210,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 28,
    "jp": "雑巾を逆手に持って、こう……",
-   "en": "",
-   "status": "todo",
+   "en": "Hold the rag with an\\nunderhand grip, like this...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -224,8 +224,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 20,
    "jp": "へーっ、やるじゃない",
-   "en": "",
-   "status": "todo",
+   "en": "Whoa, not bad!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -238,8 +238,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 80,
    "jp": "やるじゃない、じゃないだろ。\\n姶良もこうやって、ちゃんと\\n絞れよ。ほら、やってみろ",
-   "en": "",
-   "status": "todo",
+   "en": "Don't just say \"not bad.\" You wring it out\\nproperly like this too, Aira. Come on, try it.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -252,8 +252,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 28,
    "jp": "えー、海夢が絞ればいいでしょ",
-   "en": "",
-   "status": "todo",
+   "en": "Aww, can't you just wring\\nit out for me, Kaimu?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -265,8 +265,8 @@
    "choice_count": 2,
    "orig_len": 50,
    "jp": "【さて、どうしようか…】\\n姶良に絞らせる\\n自分が絞る",
-   "en": "",
-   "status": "todo",
+   "en": "[Now, what to do...]\\nMake Aira wring it out\\nWring it out myself",
+   "status": "done",
    "notes": ""
   },
   {
@@ -279,8 +279,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 37,
    "jp": "だーめ。\\n自分で絞れるようになりなさい",
-   "en": "",
-   "status": "todo",
+   "en": "No way. Learn to wring it out yourself.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -293,8 +293,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 35,
    "jp": "ほらっ、雑巾はこう\\n逆手に持って……",
-   "en": "",
-   "status": "todo",
+   "en": "Here, grab the rag underhand like this...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -307,8 +307,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 45,
    "jp": "あ、ちょ、ちょっと！\\n後ろから回りこまなくても",
-   "en": "",
-   "status": "todo",
+   "en": "Ah, w-wait a second! You don't have\\nto reach around from behind me!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -321,8 +321,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 64,
    "jp": "そんなこと言って、\\nこうでもしないと絞らないだろ。\\nほらっ、一緒に",
-   "en": "",
-   "status": "todo",
+   "en": "Say what you want, you won't wring\\nit otherwise. Come on, together.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -335,8 +335,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 8,
    "jp": "あっ……",
-   "en": "",
-   "status": "todo",
+   "en": "Ah...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -349,8 +349,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 16,
    "jp": "な、絞れるだろ？",
-   "en": "",
-   "status": "todo",
+   "en": "See? You can wring it out, right?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -363,8 +363,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 53,
    "jp": "し、絞れるのはわかったから、\\nさっさと手、離してよっ！",
-   "en": "",
-   "status": "todo",
+   "en": "I-I get that I can wring it, so hurry\\nup and let go of my hands already!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -377,8 +377,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 33,
    "jp": "ああーはいはい。\\nわかったわかった",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah, yeah. Got it, got it.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -391,8 +391,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 57,
    "jp": "ったく、しょうがないな……\\nほれ、貸してみ。絞ってやるから",
-   "en": "",
-   "status": "todo",
+   "en": "Man, you're hopeless... Here,\\nhand it over. I'll wring it for you.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -405,8 +405,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 33,
    "jp": "さっすが、海夢ね。\\n頼りになるぅ～",
-   "en": "",
-   "status": "todo",
+   "en": "That's my Kaimu! So reliable~",
+   "status": "done",
    "notes": ""
   },
   {
@@ -419,8 +419,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 51,
    "jp": "調子良いな、姶良は……\\n次からはキチンと自分で絞れよ",
-   "en": "",
-   "status": "todo",
+   "en": "Always so smooth when it suits you, Aira...\\nNext time, wring it out yourself properly.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -433,8 +433,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 24,
    "jp": "はいはい。わかってるわよ",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah, yeah, I know.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -447,8 +447,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 14,
    "jp": "ほんとかよ……",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah, right...",
+   "status": "done",
    "notes": ""
   }
  ]

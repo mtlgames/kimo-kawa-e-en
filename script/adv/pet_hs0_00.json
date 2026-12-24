@@ -14,8 +14,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 57,
    "jp": "……ん？　な、なんだあの、\\nもごもごうごめいてるやつは……",
-   "en": "",
-   "status": "todo",
+   "en": "...Hm? Wh-What's that thing\\nsquirming around over there...?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -28,8 +28,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 68,
    "jp": "……なんだ、人形か。\\nそれにしてもリアルで\\n気味が悪いな……って、ん？",
-   "en": "",
-   "status": "todo",
+   "en": "...Oh, just a doll. Still, it's\\ncreepily lifelike... Wait, huh?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,8 +42,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 20,
    "jp": "ひいっ！　動いた！！",
-   "en": "",
-   "status": "todo",
+   "en": "Eek! It moved!!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -56,8 +56,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 28,
    "jp": "な……なにが、出てくるんだ？",
-   "en": "",
-   "status": "todo",
+   "en": "Wh-... What's coming out of there?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -70,8 +70,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 26,
    "jp": "うわあああっ！　く、首が！",
-   "en": "",
-   "status": "todo",
+   "en": "Waaagh!! I-Its head!!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -84,8 +84,8 @@
    "speaker": "？",
    "orig_len": 55,
    "jp": "ア……チョウド、ヨカッタワ。\\n近ヅイテクレタ人ガイテ……",
-   "en": "",
-   "status": "todo",
+   "en": "Ah... How fortunate. Someone\\nhas come over here...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -98,8 +98,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 30,
    "jp": "うわっ！　に、人形が喋った！？",
-   "en": "",
-   "status": "todo",
+   "en": "Whoa! Th-The doll just talked?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -112,8 +112,8 @@
    "speaker": "？",
    "orig_len": 90,
    "jp": "スイマセン……ばれえノ練習ヲシテ\\nイタラ、糸ガカラマッチャッテ、\\n動ケナクナッテシマッテ……",
-   "en": "",
-   "status": "todo",
+   "en": "Excuse me... While practicing\\nballet, my strings became tangled,\\nand I can no longer move...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,8 +126,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 14,
    "jp": "バレエの練習？",
-   "en": "",
-   "status": "todo",
+   "en": "Practicing ballet?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -140,8 +140,8 @@
    "speaker": "？",
    "orig_len": 32,
    "jp": "コノ糸ヲ、ホドイテ貰エマセンカ？",
-   "en": "",
-   "status": "todo",
+   "en": "Could you please untangle\\nthese strings for me?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 74,
    "jp": "どうやら、悪さをしそうな\\n人形では、なさそうだな……\\nよし、ちょっと待ってろ",
-   "en": "",
-   "status": "todo",
+   "en": "Doesn't seem like a doll that's up to\\nanything bad... All right, hang on a sec.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -168,8 +168,8 @@
    "speaker": "？",
    "orig_len": 6,
    "jp": "ア……",
-   "en": "",
-   "status": "todo",
+   "en": "Ah...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -182,8 +182,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 37,
    "jp": "う～ん、ここがこうなって、\\nそこが……",
-   "en": "",
-   "status": "todo",
+   "en": "Hmm, this goes over here, and that goes...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -196,8 +196,8 @@
    "speaker": "？",
    "orig_len": 22,
    "jp": "ソワソワ、ソワソワ……",
-   "en": "",
-   "status": "todo",
+   "en": "Fidget, fidget...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -210,8 +210,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 20,
    "jp": "あ、こら！　動くな！",
-   "en": "",
-   "status": "todo",
+   "en": "Hey, cut it out! Hold still!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -224,8 +224,8 @@
    "speaker": "？",
    "orig_len": 61,
    "jp": "ア、スイマセン。モウスグ動ケル\\nヨウニナルカト思ウト、ツイ……",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, my apologies. Just thinking that I will\\nsoon be able to move again made me...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -238,8 +238,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 43,
    "jp": "あ～もう！　余計に\\n絡まっちゃったじゃないか",
-   "en": "",
-   "status": "todo",
+   "en": "Aw, come on! You just\\ntangled 'em up even worse!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -252,8 +252,8 @@
    "speaker": "？",
    "orig_len": 18,
    "jp": "ス、スイマセン……",
-   "en": "",
-   "status": "todo",
+   "en": "I-I am sorry...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -266,8 +266,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 84,
    "jp": "もう、面倒だからはさみで\\n切っちゃっていいか？　要は、\\n動けるようになればいいんだろ？",
-   "en": "",
-   "status": "todo",
+   "en": "This is too much trouble--mind if I\\njust cut them with scissors? All that\\nmatters is getting you free, right?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -280,8 +280,8 @@
    "speaker": "？",
    "orig_len": 33,
    "jp": "ア、ハイ。\\n切ッチャッテ構イマセン",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, yes. I do not mind if you cut them.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -294,8 +294,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 72,
    "jp": "ったく、そうならそうと、\\n早く言ってくれよな。\\nええと、はさみ、はさみ……",
-   "en": "",
-   "status": "todo",
+   "en": "Man, if that's the case, you should've said\\nso sooner! Let's see, scissors, scissors...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -308,8 +308,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 22,
    "jp": "あった。じゃあ切るぞ？",
-   "en": "",
-   "status": "todo",
+   "en": "Found 'em. All right, I'm\\ngonna cut 'em, okay?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -322,8 +322,8 @@
    "speaker": "？",
    "orig_len": 4,
    "jp": "ハイ",
-   "en": "",
-   "status": "todo",
+   "en": "Yes.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -336,8 +336,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 14,
    "jp": "よし、切れたぞ",
-   "en": "",
-   "status": "todo",
+   "en": "There, all cut!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -350,8 +350,8 @@
    "speaker": "？",
    "orig_len": 31,
    "jp": "ワアイ、\\nアリガトウゴザイマス♪",
-   "en": "",
-   "status": "todo",
+   "en": "Hooray! Thank you very much♪",
+   "status": "done",
    "notes": ""
   },
   {
@@ -364,8 +364,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 41,
    "jp": "よかったな。\\n……ええと、おまえ、名前は？",
-   "en": "",
-   "status": "todo",
+   "en": "Glad that worked out.\\n...Um, what's your name?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -378,8 +378,8 @@
    "speaker": "ドリス",
    "orig_len": 26,
    "jp": "ワタシ、ドリスッテイイマス",
-   "en": "",
-   "status": "todo",
+   "en": "My name is Doris.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -392,8 +392,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 28,
    "jp": "ドリスか。次から気をつけろよ",
-   "en": "",
-   "status": "todo",
+   "en": "Doris, huh? Be more\\ncareful next time, okay?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -406,8 +406,8 @@
    "speaker": "ドリス",
    "orig_len": 4,
    "jp": "ハイ",
-   "en": "",
-   "status": "todo",
+   "en": "Yes.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -420,8 +420,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 53,
    "jp": "……って、糸を切っちゃったから、\\nもう絡むことはないか",
-   "en": "",
-   "status": "todo",
+   "en": "...Wait, I cut the strings off, so I guess\\nyou won't get tangled anymore anyway.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -434,8 +434,8 @@
    "speaker": "ドリス",
    "orig_len": 43,
    "jp": "フフフ。ソウ言エバソウデスネ……\\nア、ソウダ",
-   "en": "",
-   "status": "todo",
+   "en": "Hehehe. Now that you mention\\nit, that is true... Oh, I know!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -448,8 +448,8 @@
    "speaker": "ドリス",
    "orig_len": 59,
    "jp": "ヨカッタラ、オ礼ニワタシノ\\nばれえヲ、ミテイタダケマセンカ？",
-   "en": "",
-   "status": "todo",
+   "en": "If you would like, as thanks,\\nmay I show you my ballet?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -462,8 +462,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 66,
    "jp": "おお、踊ってくれるのか。\\nそれじゃあ、ちょっと\\n見させてもらおうかな",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, you're gonna dance for me?\\nSure, I'd love to watch for a bit.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -476,8 +476,8 @@
    "speaker": "ドリス",
    "orig_len": 35,
    "jp": "ハイ。デハ……\\nあん、どぅ、とろわ♪",
-   "en": "",
-   "status": "todo",
+   "en": "Yes. Here I go... Un, deux, trois♪",
+   "status": "done",
    "notes": ""
   },
   {
@@ -490,8 +490,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 86,
    "jp": "喋る人形か……機械仕掛けじゃ\\nなさそうだから、多分ドリスも、\\n魔界っ子の一人なんだろうな",
-   "en": "",
-   "status": "todo",
+   "en": "A talking doll, huh... Doesn't seem\\nmechanical, so Doris is probably\\nanother Demon Realm girl.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -504,8 +504,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 16,
    "jp": "それにしても……",
-   "en": "",
-   "status": "todo",
+   "en": "Even so...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -518,8 +518,8 @@
    "speaker": "ドリス",
    "orig_len": 35,
    "jp": "あん、どぅ、とろわ、\\nあん、どぅ……",
-   "en": "",
-   "status": "todo",
+   "en": "Un, deux, trois, un, deux...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -532,8 +532,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 63,
    "jp": "妙にちょこまかして、バレエという\\nより幼稚園児のお遊戯みたいだな",
-   "en": "",
-   "status": "todo",
+   "en": "She's scurrying around so awkwardly\\nit looks less like ballet and\\nmore like a kindergarten recital.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -546,8 +546,8 @@
    "speaker": "ドリス",
    "orig_len": 20,
    "jp": "あん、どぅ……アッ！",
-   "en": "",
-   "status": "todo",
+   "en": "Un, deux... Oh!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -560,8 +560,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 18,
    "jp": "あーあ。大丈夫か？",
-   "en": "",
-   "status": "todo",
+   "en": "Whoops. You okay?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -574,8 +574,8 @@
    "speaker": "ドリス",
    "orig_len": 74,
    "jp": "ハ、ハイ……デスガ、涙ガ\\nデテシマイマシタ。ダッテ、\\nオンナノコデスモノ……",
-   "en": "",
-   "status": "todo",
+   "en": "Y-Yes... However, tears have welled\\nup in my eyes. After all, I am a girl...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -588,8 +588,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 90,
    "jp": "……は？　あ、ああ。確かに見た目\\nからしても女の子だとは思うけど、\\nそのセリフ、どっかで……",
-   "en": "",
-   "status": "todo",
+   "en": "...Huh? Oh, right. You sure look\\nlike a girl, I guess, though haven't\\nI heard that line somewhere...?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -602,8 +602,8 @@
    "speaker": "ドリス",
    "orig_len": 26,
    "jp": "ハァ……マダマダ、未熟デス",
-   "en": "",
-   "status": "todo",
+   "en": "Ahh... I still have so much left to learn.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -616,8 +616,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 61,
    "jp": "まあそう落ち込むなよ。もっと\\n練習すれば、そのうちうまくなるよ",
-   "en": "",
-   "status": "todo",
+   "en": "Hey, don't let it get you down.\\nKeep practicing, and you'll\\nget good at it in no time.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -630,8 +630,8 @@
    "speaker": "ドリス",
    "orig_len": 45,
    "jp": "ハイ、ガンバリマス。\\nデハ、ワタシハコレデ……",
-   "en": "",
-   "status": "todo",
+   "en": "Yes, I shall do my best.\\nNow then, I must be going...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -644,8 +644,8 @@
    "speaker": "ドリス",
    "orig_len": 18,
    "jp": "デハ、ゴキゲンヨウ",
-   "en": "",
-   "status": "todo",
+   "en": "Good day to you.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -658,8 +658,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 24,
    "jp": "おいおいおい、転ぶなよ？",
-   "en": "",
-   "status": "todo",
+   "en": "Whoa, hey, watch out you don't trip!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -672,8 +672,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 59,
    "jp": "なんだかまた、個性の強い魔界っ子\\nが来たっていう感じだな……",
-   "en": "",
-   "status": "todo",
+   "en": "Sure feels like another super quirky\\nDemon Realm girl just showed up...",
+   "status": "done",
    "notes": ""
   }
  ]

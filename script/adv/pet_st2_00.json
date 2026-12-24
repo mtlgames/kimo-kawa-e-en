@@ -14,8 +14,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 47,
    "jp": "なんだ？　外から帰ってくるなり、\\n騒がしいな……",
-   "en": "",
-   "status": "todo",
+   "en": "What's going on? I barely walk in the\\ndoor and there's already a commotion...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -28,8 +28,8 @@
    "speaker": "ドリス",
    "orig_len": 49,
    "jp": "カ、海夢サン！　ワタシノ換エ腕、\\n知リマセンカ！？",
-   "en": "",
-   "status": "todo",
+   "en": "K-Kaimu-san! Have you seen my spare arm?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,8 +42,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 8,
    "jp": "換え腕？",
-   "en": "",
-   "status": "todo",
+   "en": "Your spare arm?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -56,8 +56,8 @@
    "speaker": "ドリス",
    "orig_len": 57,
    "jp": "ハイ。遊ビニ行ク前ニ、げすと\\nるーむニ置イテオイタンデスガ",
-   "en": "",
-   "status": "todo",
+   "en": "Yes. I left it in the guest room\\nbefore going out to play, however...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -70,8 +70,8 @@
    "speaker": "ドリス",
    "orig_len": 41,
    "jp": "先ホド帰ッテキタラ、\\n部屋ガ散ラカッテテ、",
-   "en": "",
-   "status": "todo",
+   "en": "When I returned just now,\\nthe room was in disarray,",
+   "status": "done",
    "notes": ""
   },
   {
@@ -84,8 +84,8 @@
    "speaker": "ドリス",
    "orig_len": 57,
    "jp": "ワタシノ交換用ぱーつガ、\\n見当タラナクナッテシマッタンデス",
-   "en": "",
-   "status": "todo",
+   "en": "and my replacement parts\\nwere nowhere to be found.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -98,8 +98,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 80,
    "jp": "ああ、さっき別の奴が遊びに\\n来てたからな。あいつ、\\n散らかしたまま帰ったんだな……",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, someone else stopped by earlier.\\nGuess they left without cleaning up...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -112,8 +112,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 92,
    "jp": "まあ、うちのものを黙って盗ること\\nはないだろうから、きっと部屋の\\nどこかに紛れてるんじゃないか",
-   "en": "",
-   "status": "todo",
+   "en": "Well, nobody's gonna steal stuff\\nfrom my house, so it probably just\\ngot buried somewhere in the room.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,8 +126,8 @@
    "speaker": "ドリス",
    "orig_len": 33,
    "jp": "ソウダトイインデスガ……\\n心配デス",
-   "en": "",
-   "status": "todo",
+   "en": "I do hope that is the case...\\nI am terribly worried.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,8 +139,8 @@
    "choice_count": 2,
    "orig_len": 54,
    "jp": "【さて、どうしようか……】\\nパーツ探しを手伝う\\nなだめる",
-   "en": "",
-   "status": "todo",
+   "en": "[Now, what to do...]\\nHelp look for the parts\\nTry to reassure her",
+   "status": "done",
    "notes": ""
   },
   {
@@ -153,8 +153,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 32,
    "jp": "しょうがないな。俺が探してやるか",
-   "en": "",
-   "status": "todo",
+   "en": "Can't be helped. I'll help you look for it.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -167,8 +167,8 @@
    "speaker": "ドリス",
    "orig_len": 18,
    "jp": "ホントウデスカ！？",
-   "en": "",
-   "status": "todo",
+   "en": "Truly?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -181,8 +181,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 78,
    "jp": "ああ。他の魔界っ子の世話も\\nしてる以上、あいつらの悪事は\\n俺の責任でもあるからな",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah. Since I'm looking after the\\nother Demon Realm girls too, their\\nmischief is my responsibility as well.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -195,8 +195,8 @@
    "speaker": "ドリス",
    "orig_len": 68,
    "jp": "アリガトウゴザイマス。\\nアア、ワタシノ大事ナ\\nぱーつチャン、待ッテテネ",
-   "en": "",
-   "status": "todo",
+   "en": "Thank you very much. Oh, my precious\\nlittle parts, please wait for me.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -209,8 +209,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 43,
    "jp": "まあ。なくなっちゃった\\nもんはしょうがないよ",
-   "en": "",
-   "status": "todo",
+   "en": "Well, if it's gone, there's\\nnothing we can do about it.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -223,8 +223,8 @@
    "speaker": "ドリス",
    "orig_len": 12,
    "jp": "デ、デモ……",
-   "en": "",
-   "status": "todo",
+   "en": "B-But...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -237,8 +237,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 92,
    "jp": "もともとゲストルームは、他の魔界\\nっ子たちと共有の部屋だからな。\\n誰かがいじることは前提なんだ",
-   "en": "",
-   "status": "todo",
+   "en": "The guest room is shared with the other\\nDemon Realm girls, after all. You have to\\nexpect someone might touch your stuff.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -251,8 +251,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 51,
    "jp": "そこでなくなったモノに関しては\\n俺も責任はもてないよ",
-   "en": "",
-   "status": "todo",
+   "en": "I can't really take responsibility for\\nanything that goes missing in there.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -265,8 +265,8 @@
    "speaker": "ドリス",
    "orig_len": 18,
    "jp": "ソ、ソウデスカ……",
-   "en": "",
-   "status": "todo",
+   "en": "I-I see...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -279,8 +279,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 78,
    "jp": "まあ、部屋に置いておいたのなら、\\n誰かが持っていかない限りは\\nそのうち出てくるさ",
-   "en": "",
-   "status": "todo",
+   "en": "Well, if you left it in the room,\\nit'll turn up sooner or later as\\nlong as nobody walked off with it.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -293,8 +293,8 @@
    "speaker": "ドリス",
    "orig_len": 16,
    "jp": "ソ、ソウデスヨネ",
-   "en": "",
-   "status": "todo",
+   "en": "Y-Yes, I suppose so.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -307,8 +307,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 45,
    "jp": "次からは、自分の持ち物の管理、\\n気をつけような",
-   "en": "",
-   "status": "todo",
+   "en": "Next time, be more careful about\\nkeeping track of your belongings, okay?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -321,8 +321,8 @@
    "speaker": "ドリス",
    "orig_len": 4,
    "jp": "ハイ",
-   "en": "",
-   "status": "todo",
+   "en": "Yes.",
+   "status": "done",
    "notes": ""
   }
  ]

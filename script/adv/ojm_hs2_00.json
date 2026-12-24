@@ -14,8 +14,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 26,
    "jp": "さて、そろそろ来るころかな",
-   "en": "",
-   "status": "todo",
+   "en": "Well, she ought to be here any minute now.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -28,8 +28,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 16,
    "jp": "海夢、あがるわよ",
-   "en": "",
-   "status": "todo",
+   "en": "Kaimu, I'm coming in!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,8 +42,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 22,
    "jp": "ああ。勝手に入って来い",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah, let yourself in.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -56,8 +56,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 47,
    "jp": "ふーっ、それじゃあ一緒に、\\n宿題始めるとしますか",
-   "en": "",
-   "status": "todo",
+   "en": "Phew! Well then, shall we get\\nstarted on our homework together?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -70,8 +70,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 35,
    "jp": "ねえ、海夢は宿題\\nどの辺までやった？",
-   "en": "",
-   "status": "todo",
+   "en": "Hey, how far have you gotten\\non your homework, Kaimu?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -84,8 +84,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 62,
    "jp": "うーん、数学のドリルが\\n数ページ……それくらいかなあ。\\n姶良は？",
-   "en": "",
-   "status": "todo",
+   "en": "Hmm, a few pages of the math workbook...\\nabout that much. What about you, Aira?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -98,8 +98,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 72,
    "jp": "同じく数学のドリル。\\n３分の１くらいまではなんとか\\nやってみたんだけど……",
-   "en": "",
-   "status": "todo",
+   "en": "Same, the math workbook. I managed\\nto get about a third of the way through...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -112,8 +112,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 80,
    "jp": "お、丁度よかった。俺、証明の\\n問題がわかんなかったんだよな。\\nちょっと見せてくれよ",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, perfect timing! I was totally stuck on\\nthe proof problems. Let me take a peek.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,8 +126,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 37,
    "jp": "えーっ、\\n人の答え写すのはダメだって！",
-   "en": "",
-   "status": "todo",
+   "en": "Hey, no copying my answers!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -140,8 +140,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 49,
    "jp": "写すんじゃないよ、\\nちょっと参考にさせてもらうだけ",
-   "en": "",
-   "status": "todo",
+   "en": "I'm not copying, I just want\\nto use it as a quick reference.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 41,
    "jp": "もう、しょうがないなあ。\\nちらっとだけだよ",
-   "en": "",
-   "status": "todo",
+   "en": "Honestly, you're hopeless.\\nJust a quick glance, okay?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -168,8 +168,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 22,
    "jp": "サンキュ。どれどれ……",
-   "en": "",
-   "status": "todo",
+   "en": "Thanks. Let's see here...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -182,8 +182,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 4,
    "jp": "！！",
-   "en": "",
-   "status": "todo",
+   "en": "!!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -196,8 +196,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 12,
    "jp": "どうかした？",
-   "en": "",
-   "status": "todo",
+   "en": "Something wrong?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -210,8 +210,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 4,
    "jp": "……",
-   "en": "",
-   "status": "todo",
+   "en": "...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -224,8 +224,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 18,
    "jp": "姶良……おまえ……",
-   "en": "",
-   "status": "todo",
+   "en": "Aira... you...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -238,8 +238,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 6,
    "jp": "なに？",
-   "en": "",
-   "status": "todo",
+   "en": "What?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -252,8 +252,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 35,
    "jp": "こんな汚い字で、\\n答えが読めるか！！",
-   "en": "",
-   "status": "todo",
+   "en": "How am I supposed to read\\nanswers in handwriting this messy?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -266,8 +266,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 33,
    "jp": "なによー、\\n人の字にケチつける気？",
-   "en": "",
-   "status": "todo",
+   "en": "What's your deal?! You gonna\\nnitpick my handwriting now?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -280,8 +280,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 16,
    "jp": "それならな、姶良",
-   "en": "",
-   "status": "todo",
+   "en": "All right then, Aira.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -294,8 +294,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 51,
    "jp": "この三角形の定理の部分、\\n一体なんて書いてあるんだ？",
-   "en": "",
-   "status": "todo",
+   "en": "What on earth does this\\ntriangle theorem part say?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -308,8 +308,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 86,
    "jp": "ここ？　えっと『２辺と３の\\n聞の角が３れぞれ竹寺しレレ\\nこつの三角形ほま回でぬる』……？",
-   "en": "",
-   "status": "todo",
+   "en": "Here? Uh, \"Two trungles are\\ncongrumt if two sicles and\\nthe incluclod angie are equd\"...?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -322,8 +322,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 52,
    "jp": "ほらみろ。\\nもう、定理の原型を\\nとどめてないじゃないか",
-   "en": "",
-   "status": "todo",
+   "en": "See? That doesn't even\\nresemble the theorem anymore!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -336,8 +336,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 82,
    "jp": "こ、こんなのはね。感覚で\\n覚えるところなのよ。文字で\\n書くから、わかんなくなるのよっ",
-   "en": "",
-   "status": "todo",
+   "en": "Th-This stuff is all about memorizing\\nby feel! Writing it out in words\\nis what makes it confusing!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -350,8 +350,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 78,
    "jp": "おいおい。これ、先生に提出する\\nんだぞ？　そんな屁理屈が\\n通用すると思ってるのか",
-   "en": "",
-   "status": "todo",
+   "en": "Hey, come on. You have to turn this\\nin to the teacher, you know. You\\nreally think an excuse like that'll fly?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -364,8 +364,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 6,
    "jp": "ううっ",
-   "en": "",
-   "status": "todo",
+   "en": "Urgh...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -378,8 +378,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 51,
    "jp": "まずは読める字を書かなきゃ\\nだめだろ。全部書きなおせ",
-   "en": "",
-   "status": "todo",
+   "en": "First off, you need to write\\nlegibly. Rewrite the whole thing.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -392,8 +392,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 22,
    "jp": "もう、わかったわよ……",
-   "en": "",
-   "status": "todo",
+   "en": "Fine, I get it...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -406,8 +406,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 30,
    "jp": "それで、答えを書き直して……と",
-   "en": "",
-   "status": "todo",
+   "en": "So I just rewrite the answer\\nlike this... and there.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -420,8 +420,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 8,
    "jp": "待った！",
-   "en": "",
-   "status": "todo",
+   "en": "Hold it!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -434,8 +434,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 4,
    "jp": "え？",
-   "en": "",
-   "status": "todo",
+   "en": "Huh?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -448,8 +448,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 82,
    "jp": "なんなんだ、その字の書き方は……\\n体を机にぺったりで、\\n持ち方もめちゃくちゃだし……",
-   "en": "",
-   "status": "todo",
+   "en": "What is that writing form... You're\\npractically lying flat on the desk,\\nand your grip is all over the place...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -462,8 +462,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 51,
    "jp": "え？　今までずっとこうやって\\n字を書いてきたけど……",
-   "en": "",
-   "status": "todo",
+   "en": "Huh? I've always written like this, though...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -476,8 +476,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 80,
    "jp": "そんな鉛筆の持ち方と姿勢じゃ、\\nそりゃ字も汚くなるわな。\\nほら、ちょっと貸してみろ",
-   "en": "",
-   "status": "todo",
+   "en": "No wonder your handwriting's a\\nmess with posture and a pencil grip\\nlike that. Here, gimme your hand.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -490,8 +490,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 8,
    "jp": "えっ……",
-   "en": "",
-   "status": "todo",
+   "en": "Huh...?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -504,8 +504,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 24,
    "jp": "ほら、もっと背筋伸ばして",
-   "en": "",
-   "status": "todo",
+   "en": "Come on, straighten your back more.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -518,8 +518,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 16,
    "jp": "えー、疲れるよぉ",
-   "en": "",
-   "status": "todo",
+   "en": "Aww, that's tiring...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -532,8 +532,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 72,
    "jp": "何言ってるんだ、背筋をシャンと\\nすればこそ、シャンとした字が\\nかけるんだぞ",
-   "en": "",
-   "status": "todo",
+   "en": "What are you talking about?\\nSitting up straight and crisp is\\nhow you write neat and crisp!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -546,8 +546,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 41,
    "jp": "そんな猫背だから、\\n字もぐにゃぐにゃなんだ",
-   "en": "",
-   "status": "todo",
+   "en": "Slouching like that is why\\nyour writing's all squiggly.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -560,8 +560,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 26,
    "jp": "そうとは限らないじゃないの",
-   "en": "",
-   "status": "todo",
+   "en": "That's not necessarily true!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -574,8 +574,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 70,
    "jp": "あー、あとその鉛筆の持ち方！\\n正しい持ち方は……\\n薬指がこっちに来て……",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, and that pencil grip too! The right way\\nto hold it is... your ring finger goes here...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -588,8 +588,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 16,
    "jp": "あっ……手が……",
-   "en": "",
-   "status": "todo",
+   "en": "Ah... your hand...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -602,8 +602,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 57,
    "jp": "それで、人差し指が、こうだっ！\\nさあ、これで字を書いてみろ",
-   "en": "",
-   "status": "todo",
+   "en": "And your index finger goes like\\nthis! Now try writing with that.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -616,8 +616,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 66,
    "jp": "書いてみろって言われても……\\nき、気が散って、\\nうまくかけないわよ！",
-   "en": "",
-   "status": "todo",
+   "en": "Easy for you to say, try writing...\\nI-I'm too distracted to write properly!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -630,8 +630,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 56,
    "jp": "なんでだよ。\\nいつもと同じ感覚で\\n書けばいいだけじゃないか",
-   "en": "",
-   "status": "todo",
+   "en": "Why? Just write the\\nsame way you always do.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -644,8 +644,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 58,
    "jp": "だ、だって。\\n海夢がそんなすぐ傍で、\\nあ、あたしの手を……っ",
-   "en": "",
-   "status": "todo",
+   "en": "B-Because! You're right up next\\nto me, h-holding my hand, Kaimu...!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -658,8 +658,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 12,
    "jp": "ん？　なに？",
-   "en": "",
-   "status": "todo",
+   "en": "Hm? What?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -672,8 +672,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 56,
    "jp": "あっ……\\nまたそんな……しっかりと\\n握ってくるんだから……",
-   "en": "",
-   "status": "todo",
+   "en": "Ah... You're holding on... so tightly again...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -686,8 +686,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 80,
    "jp": "どうしたんだ、姶良。顔真っ赤\\nだぞ？　もしかして、夏風邪でも\\nこじらせたんじゃ……",
-   "en": "",
-   "status": "todo",
+   "en": "What's wrong, Aira? Your face\\nis bright red. Don't tell me you\\ncame down with a summer cold...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -700,8 +700,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 84,
    "jp": "な、ななな、なんでもないってば！\\nとにかく、書けばいいんでしょ、\\n書けば！　えっと……",
-   "en": "",
-   "status": "todo",
+   "en": "I-I-I-It's nothing, okay?! You just want\\nme to write, right?! Fine, I'll write! Um...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -714,8 +714,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 8,
    "jp": "あっ……",
-   "en": "",
-   "status": "todo",
+   "en": "Oh...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -728,8 +728,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 74,
    "jp": "な？　ほら見ろ。さっきより\\n断然読みやすい字が\\n書けるようになったじゃないか",
-   "en": "",
-   "status": "todo",
+   "en": "See? Look at that. Your handwriting's way\\neasier to read now than before, right?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -742,8 +742,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 41,
    "jp": "う、うう……\\nそれはまあ、わかったけど……",
-   "en": "",
-   "status": "todo",
+   "en": "U-Ugh... Well, I guess I see that, but...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -756,8 +756,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 6,
    "jp": "けど？",
-   "en": "",
-   "status": "todo",
+   "en": "But?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -770,8 +770,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 43,
    "jp": "は、早くどきなさいよっ！\\nもういいでしょ！？",
-   "en": "",
-   "status": "todo",
+   "en": "H-Hurry up and back off\\nalready! That's enough, isn't it?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -784,8 +784,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 18,
    "jp": "？　わ、わかったよ",
-   "en": "",
-   "status": "todo",
+   "en": "Huh? O-Okay, got it.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -798,8 +798,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 41,
    "jp": "はあぁぁぁ～……\\n心臓止まるかと思った……",
-   "en": "",
-   "status": "todo",
+   "en": "Haaaah~... Thought my\\nheart was gonna stop...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -812,8 +812,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 53,
    "jp": "ほら、さっきの調子で、\\n他の回答の字も全部直していけよ",
-   "en": "",
-   "status": "todo",
+   "en": "Come on, keep that up and fix the\\nhandwriting on all your other answers too.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -826,8 +826,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 62,
    "jp": "わ、わかってるわよ。\\n……まったく、\\nこっちの気も知らないで……",
-   "en": "",
-   "status": "todo",
+   "en": "I-I know, I know! ...Honestly,\\ncompletely clueless about how I feel...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -840,8 +840,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 20,
    "jp": "ん？　何か言ったか？",
-   "en": "",
-   "status": "todo",
+   "en": "Hm? Did you say something?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -854,8 +854,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 31,
    "jp": "な……なんでもないわよ！\\nふん！",
-   "en": "",
-   "status": "todo",
+   "en": "N-Nothing at all! Hmph!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -868,8 +868,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 16,
    "jp": "？　変な姶良……",
-   "en": "",
-   "status": "todo",
+   "en": "Huh? Aira's acting weird...",
+   "status": "done",
    "notes": ""
   }
  ]

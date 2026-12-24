@@ -14,8 +14,8 @@
    "speaker": "コロネ",
    "orig_len": 14,
    "jp": "ああ、退屈です",
-   "en": "",
-   "status": "todo",
+   "en": "Oh dear, I'm ever so bored.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -28,8 +28,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 22,
    "jp": "どうした。やぶから棒に",
-   "en": "",
-   "status": "todo",
+   "en": "What's up, saying that out of the blue?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,8 +42,8 @@
    "speaker": "コロネ",
    "orig_len": 76,
    "jp": "家のことも大抵済ませて\\nしまいましたし、ご飯までには\\nまだ時間がありますし……",
-   "en": "",
-   "status": "todo",
+   "en": "I've already finished most\\nof the housework, and it's\\nstill quite a while until dinner...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -56,8 +56,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 22,
    "jp": "うーん、そうだなぁ……",
-   "en": "",
-   "status": "todo",
+   "en": "Hmm, let's see...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -69,8 +69,8 @@
    "choice_count": 2,
    "orig_len": 58,
    "jp": "【さて、どうしようか…】\\n休むように言う\\n一緒に遊んであげる",
-   "en": "",
-   "status": "todo",
+   "en": "[Now, what to do...]\\nTell her to take a break\\nPlay together with her",
+   "status": "done",
    "notes": ""
   }
  ]

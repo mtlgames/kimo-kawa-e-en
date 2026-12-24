@@ -14,8 +14,8 @@
    "speaker": "サリエル",
    "orig_len": 26,
    "jp": "夜とはいえ、暑いですね……",
-   "en": "",
-   "status": "todo",
+   "en": "Even at night, it is terribly hot...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -28,8 +28,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 24,
    "jp": "気分転換に花火でもするか",
-   "en": "",
-   "status": "todo",
+   "en": "Wanna set off some fireworks\\nfor a change of pace?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,8 +42,8 @@
    "speaker": "サリエル",
    "orig_len": 80,
    "jp": "ああ、花火って火薬を使って、\\nどーんって夜空に花が咲いて見える\\nという、アレですか",
-   "en": "",
-   "status": "todo",
+   "en": "Ah, fireworks--those gunpowder\\nthings that go boom and bloom\\nlike flowers in the night sky?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -56,8 +56,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 78,
    "jp": "そんなでっかい花火、\\nうちにあるわけないだろう。\\n家庭用のちっちゃいやつだ。ほら",
-   "en": "",
-   "status": "todo",
+   "en": "Like I'd have huge ones like that\\nlying around the house! These\\nare little handheld ones. Look.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -70,8 +70,8 @@
    "speaker": "サリエル",
    "orig_len": 47,
    "jp": "５０センチほどの棒の先に、\\n紙が巻いてありますね",
-   "en": "",
-   "status": "todo",
+   "en": "There's paper wrapped around the tip\\nof a stick about fifty centimeters long.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -84,8 +84,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 82,
    "jp": "その中に火薬が詰まってて、\\n先端の紙のほうから着火するんだ。\\nほら、そのまま持ってて",
-   "en": "",
-   "status": "todo",
+   "en": "There's gunpowder packed inside,\\nand you light it from the paper\\ntip. Here, hold it just like that.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -98,8 +98,8 @@
    "speaker": "サリエル",
    "orig_len": 8,
    "jp": "は、はい",
-   "en": "",
-   "status": "todo",
+   "en": "Y-Yes.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -112,8 +112,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 43,
    "jp": "あとは、こっちで\\nろうそくを立てておいて……",
-   "en": "",
-   "status": "todo",
+   "en": "Now I'll just set up a candle over here...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,8 +126,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 37,
    "jp": "ほら、先端をろうそくの\\n火にあててみて",
-   "en": "",
-   "status": "todo",
+   "en": "Here, try holding the tip\\nto the candle flame.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -140,8 +140,8 @@
    "speaker": "サリエル",
    "orig_len": 14,
    "jp": "はい。では……",
-   "en": "",
-   "status": "todo",
+   "en": "Yes. Here goes...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "サリエル",
    "orig_len": 6,
    "jp": "わっ！",
-   "en": "",
-   "status": "todo",
+   "en": "Whoa!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -168,8 +168,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 24,
    "jp": "ははっ。でもキレイだろう",
-   "en": "",
-   "status": "todo",
+   "en": "Haha. Pretty, though, isn't it?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -182,8 +182,8 @@
    "speaker": "サリエル",
    "orig_len": 24,
    "jp": "ええ。すごくキレイですね",
-   "en": "",
-   "status": "todo",
+   "en": "Yes. It's truly gorgeous.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -196,8 +196,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 20,
    "jp": "さて、俺もつけるかな",
-   "en": "",
-   "status": "todo",
+   "en": "All right, guess I'll light mine too.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -210,8 +210,8 @@
    "speaker": "サリエル",
    "orig_len": 8,
    "jp": "あつっ！",
-   "en": "",
-   "status": "todo",
+   "en": "Ow, hot!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -224,8 +224,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 55,
    "jp": "わっ、ごめん！　そっち側に\\nサリエルがいるの、忘れてた！",
-   "en": "",
-   "status": "todo",
+   "en": "Whoa, sorry! I forgot you were\\nstanding on that side, Sariel!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -238,8 +238,8 @@
    "speaker": "サリエル",
    "orig_len": 8,
    "jp": "でも……",
-   "en": "",
-   "status": "todo",
+   "en": "Still...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -252,8 +252,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 4,
    "jp": "え？",
-   "en": "",
-   "status": "todo",
+   "en": "Huh?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -266,8 +266,8 @@
    "speaker": "サリエル",
    "orig_len": 32,
    "jp": "今の、ちょっと気持ちよかった……",
-   "en": "",
-   "status": "todo",
+   "en": "That actually felt... kind of good...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -280,8 +280,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 18,
    "jp": "えっ！？　マジで？",
-   "en": "",
-   "status": "todo",
+   "en": "What?! Seriously?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -294,8 +294,8 @@
    "speaker": "サリエル",
    "orig_len": 37,
    "jp": "もっと……火花、\\nもっとかけてください",
-   "en": "",
-   "status": "todo",
+   "en": "More... Please shower me with more sparks!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -308,8 +308,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 10,
    "jp": "えっと……",
-   "en": "",
-   "status": "todo",
+   "en": "Uh...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -321,8 +321,8 @@
    "choice_count": 2,
    "orig_len": 48,
    "jp": "【さて、どうしようか…】\\n火花をかけてやる\\n止める",
-   "en": "",
-   "status": "todo",
+   "en": "[Now, what to do...]\\nShower her with sparks\\nStop her",
+   "status": "done",
    "notes": ""
   },
   {
@@ -335,8 +335,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 45,
    "jp": "本当は、人に火を向けちゃ\\nいけないんだけど……",
-   "en": "",
-   "status": "todo",
+   "en": "Technically you're never supposed\\nto point fireworks at people, but...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -349,8 +349,8 @@
    "speaker": "サリエル",
    "orig_len": 26,
    "jp": "は、はやく、お願いしますっ",
-   "en": "",
-   "status": "todo",
+   "en": "H-Hurry, please!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -363,8 +363,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 47,
    "jp": "サリエルは厳密には\\n人じゃないしな……ま、いっか",
-   "en": "",
-   "status": "todo",
+   "en": "Strictly speaking, Sariel isn't\\nhuman anyway... Oh well, why not.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -377,8 +377,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 24,
    "jp": "よーし、いくぞっ。それっ",
-   "en": "",
-   "status": "todo",
+   "en": "All right, here goes! Take this!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -391,8 +391,8 @@
    "speaker": "サリエル",
    "orig_len": 32,
    "jp": "きゃーっ！　あち、あち、あちっ！",
-   "en": "",
-   "status": "todo",
+   "en": "Eek! Hot, hot, hot!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -405,8 +405,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 16,
    "jp": "あっ、逃げたなっ",
-   "en": "",
-   "status": "todo",
+   "en": "Hey, don't run away!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -419,8 +419,8 @@
    "speaker": "サリエル",
    "orig_len": 14,
    "jp": "あち、あちっ！",
-   "en": "",
-   "status": "todo",
+   "en": "Hot, hot!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -433,8 +433,8 @@
    "speaker": "サリエル",
    "orig_len": 41,
    "jp": "あついけど……いいっ！\\n気持ち……いいっ！",
-   "en": "",
-   "status": "todo",
+   "en": "It's hot, yet... so good! It feels... so good!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -447,8 +447,8 @@
    "speaker": "サリエル",
    "orig_len": 43,
    "jp": "きゃーっ、あちちちちちっ！\\nあちちちちちっ！",
-   "en": "",
-   "status": "todo",
+   "en": "Eek! Ouch-ouch-ouch-ouch!\\nHot-hot-hot-hot!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -461,8 +461,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 30,
    "jp": "それそれそれっ……あ、終わった",
-   "en": "",
-   "status": "todo",
+   "en": "Take that, and that... Oh, it went out.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -475,8 +475,8 @@
    "speaker": "サリエル",
    "orig_len": 49,
    "jp": "あ……終わってしまいましたか。\\nでは次の花火を……",
-   "en": "",
-   "status": "todo",
+   "en": "Oh... Is it already over? Then\\nlet's light the next one...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -489,8 +489,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 12,
    "jp": "ちょっと待て",
-   "en": "",
-   "status": "todo",
+   "en": "Hold on a second.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -503,8 +503,8 @@
    "speaker": "サリエル",
    "orig_len": 4,
    "jp": "え？",
-   "en": "",
-   "status": "todo",
+   "en": "Huh?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -517,8 +517,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 55,
    "jp": "おまえ、腕とかいっぱいやけど\\nしてる気がするんだけど……",
-   "en": "",
-   "status": "todo",
+   "en": "Aren't your arms covered\\nin burns right now...?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -531,8 +531,8 @@
    "speaker": "サリエル",
    "orig_len": 24,
    "jp": "あ。そうですね。多少……",
-   "en": "",
-   "status": "todo",
+   "en": "Oh. So they are. Just a little...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -545,8 +545,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 22,
    "jp": "多少って量じゃないだろ",
-   "en": "",
-   "status": "todo",
+   "en": "That's way more than \"a little\"!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -559,8 +559,8 @@
    "speaker": "サリエル",
    "orig_len": 55,
    "jp": "大丈夫ですよ。天界の薬を塗れば\\nすぐに治りますので。ほら",
-   "en": "",
-   "status": "todo",
+   "en": "It's quite all right. A dab of medicine\\nfrom Heaven heals them right up. Look.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -573,8 +573,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 26,
    "jp": "すごいな。がまの油みたいだ",
-   "en": "",
-   "status": "todo",
+   "en": "Whoa, amazing. It's like miracle toad oil.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -587,8 +587,8 @@
    "speaker": "サリエル",
    "orig_len": 63,
    "jp": "そんなわけで、やけども問題ない\\nので、早く次、早くやりましょう！",
-   "en": "",
-   "status": "todo",
+   "en": "So burns are no issue at all! Come on,\\nlet's hurry up and do the next one!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -601,8 +601,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 37,
    "jp": "そういうことなら。\\nよーし、いくぞっ！",
-   "en": "",
-   "status": "todo",
+   "en": "Well, if you say so. All right, here we go!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -615,8 +615,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 32,
    "jp": "何言ってるんだ。やけどするだろう",
-   "en": "",
-   "status": "todo",
+   "en": "What're you talking\\nabout? You'll get burned!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -629,8 +629,8 @@
    "speaker": "サリエル",
    "orig_len": 24,
    "jp": "でも……あの痛いのが……",
-   "en": "",
-   "status": "todo",
+   "en": "But... that sting felt so...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -643,8 +643,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 70,
    "jp": "それに、花火にもちゃんと\\n『人に向けて遊ばない』って\\n注意書きがあるんだ",
-   "en": "",
-   "status": "todo",
+   "en": "Besides, it literally says right on\\nthe package: \"Do not point at people.\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -657,8 +657,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 84,
    "jp": "おまえがいくら人間界の住人\\nじゃないとはいえ、人間界のルール\\nにはちゃんと従わないとな",
-   "en": "",
-   "status": "todo",
+   "en": "Even if you aren't from the\\nHuman World, you still have to\\nfollow the Human World's rules.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -671,8 +671,8 @@
    "speaker": "サリエル",
    "orig_len": 6,
    "jp": "う……",
-   "en": "",
-   "status": "todo",
+   "en": "Ugh...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -685,8 +685,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 49,
    "jp": "お、花火終わったな。\\nじゃ、次の花火に火をつけるか",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, it burned out. Guess\\nI'll light the next one.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -699,8 +699,8 @@
    "speaker": "サリエル",
    "orig_len": 80,
    "jp": "そうですね。これはこれで、\\nキレイですものね。次はどんな\\n花が咲くのか、楽しみです",
-   "en": "",
-   "status": "todo",
+   "en": "Indeed. Watching them normally is\\npretty in its own way, too. I can't wait\\nto see what kind of flower blooms next.",
+   "status": "done",
    "notes": ""
   }
  ]

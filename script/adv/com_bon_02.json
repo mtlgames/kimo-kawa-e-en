@@ -14,8 +14,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 60,
    "jp": "おいまろん。\\nいま町で盆踊りやってるけど、\\n一緒にいかないか？",
-   "en": "",
-   "status": "todo",
+   "en": "Hey, Maron. They're having\\na Bon Odori festival in town\\nright now--wanna go together?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -28,8 +28,8 @@
    "speaker": "まろん",
    "orig_len": 25,
    "jp": "なに、ちょれ？　\\nうまい？",
-   "en": "",
-   "status": "todo",
+   "en": "Whash that? Is it yummy?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,8 +42,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 39,
    "jp": "盆踊りの音楽に合わせて、\\n一緒に踊るんだ",
-   "en": "",
-   "status": "todo",
+   "en": "You dance along to Bon\\nOdori music with everyone.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -56,8 +56,8 @@
    "speaker": "まろん",
    "orig_len": 23,
    "jp": "お遊戯！？　\\nいくいく！",
-   "en": "",
-   "status": "todo",
+   "en": "Dancin' games?! Wanna go, wanna go!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -70,8 +70,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 18,
    "jp": "よし、じゃあ行こう",
-   "en": "",
-   "status": "todo",
+   "en": "Alright, let's head over.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -84,8 +84,8 @@
    "speaker": "まろん",
    "orig_len": 26,
    "jp": "いち、にぃ、ぱん、ぱんっ！",
-   "en": "",
-   "status": "todo",
+   "en": "One, two, clap, clap!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -98,8 +98,8 @@
    "speaker": "まろん",
    "orig_len": 20,
    "jp": "きゃはっ、たのちーい",
-   "en": "",
-   "status": "todo",
+   "en": "Kyaha! Shooo fun!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -112,8 +112,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 18,
    "jp": "うんうん、上手上手",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah, yeah, you're a natural.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,8 +126,8 @@
    "speaker": "まろん",
    "orig_len": 14,
    "jp": "もっと踊りゅー",
-   "en": "",
-   "status": "todo",
+   "en": "Wanna danch more!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -140,8 +140,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 31,
    "jp": "はは。\\nあんなに動き回っちゃって",
-   "en": "",
-   "status": "todo",
+   "en": "Haha. Look at her bouncing\\nall over the place.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 72,
    "jp": "あいつ、やってることが\\nお子ちゃまだから、\\nきっと好きだと思ったんだよな。",
-   "en": "",
-   "status": "todo",
+   "en": "She's basically a little kid at\\nheart, so I figured she'd love this.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -168,8 +168,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 20,
    "jp": "連れてきて正解だった",
-   "en": "",
-   "status": "todo",
+   "en": "Bringing her along was the right call.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -182,8 +182,8 @@
    "speaker": "まろん",
    "orig_len": 18,
    "jp": "海夢も、いっちょー",
-   "en": "",
-   "status": "todo",
+   "en": "Kaimu, do it wiff me!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -196,8 +196,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 23,
    "jp": "ああ。\\nわかったわかった",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah, yeah, alright.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -210,8 +210,8 @@
    "speaker": "まろん",
    "orig_len": 24,
    "jp": "いち、にぃ、ぱん、ぱんっ",
-   "en": "",
-   "status": "todo",
+   "en": "One, two, clap, clap!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -224,8 +224,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 26,
    "jp": "いち、にぃ、ぱん、ぱんっ！",
-   "en": "",
-   "status": "todo",
+   "en": "One, two, clap, clap!",
+   "status": "done",
    "notes": ""
   }
  ]

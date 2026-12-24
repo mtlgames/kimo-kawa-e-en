@@ -12,8 +12,8 @@
    "speaker": "コロネ",
    "orig_len": 18,
    "jp": "ふんふふんふ～ん♪",
-   "en": "",
-   "status": "todo",
+   "en": "Hmm-hm-hmmm~♪",
+   "status": "done",
    "notes": ""
   },
   {
@@ -26,8 +26,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 76,
    "jp": "……まあ、せっかく楽しそうに\\n掃除してるんだし、好きに\\nさせてあげてもいいかな",
-   "en": "",
-   "status": "todo",
+   "en": "...Well, she looks like she's\\nhaving fun cleaning, so I guess\\nI can just let her do her thing.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -40,8 +40,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 33,
    "jp": "夕飯までには終わらせろよ、\\nコロネ",
-   "en": "",
-   "status": "todo",
+   "en": "Make sure you finish before\\ndinner, okay, Korone?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -54,8 +54,8 @@
    "speaker": "コロネ",
    "orig_len": 20,
    "jp": "はい。お任せですの♪",
-   "en": "",
-   "status": "todo",
+   "en": "Yes, leave it to me♪",
+   "status": "done",
    "notes": ""
   }
  ]

@@ -12,8 +12,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 72,
    "jp": "相手は猫とはいえ……\\nコロネも一応人間並みの\\n知性はあるから、大丈夫だろう",
-   "en": "",
-   "status": "todo",
+   "en": "Sure, it's a cat, but Korone's\\ngot human-level smarts,\\nso she'll probably be fine.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -26,8 +26,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 76,
    "jp": "っていうか、普通、どっちかが\\n怒ることはあるけど、\\nケンカにはならないよな……",
-   "en": "",
-   "status": "todo",
+   "en": "I mean, usually one of 'em gets mad, sure,\\nbut it doesn't turn into an actual fight...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -40,8 +40,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 45,
    "jp": "やっぱり、犬と猫は\\n相性が悪いってことなのか？",
-   "en": "",
-   "status": "todo",
+   "en": "Guess dogs and cats really\\njust don't get along, huh?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -54,8 +54,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 72,
    "jp": "まあ、普段からケンカしてる\\nだろうし、俺がわざわざ\\n止めに入ることもないか",
-   "en": "",
-   "status": "todo",
+   "en": "Well, she probably deals with\\nthis all the time, so no need\\nfor me to jump in and stop it.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -68,8 +68,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 62,
    "jp": "俺がいないときも、\\n自分で対処しないと\\nいけないわけだからな……",
-   "en": "",
-   "status": "todo",
+   "en": "She's gotta be able to handle it\\nherself when I'm not around, after all...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -82,8 +82,8 @@
    "speaker": "ねこ",
    "orig_len": 10,
    "jp": "しゃーっ！",
-   "en": "",
-   "status": "todo",
+   "en": "Hssss!!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -96,8 +96,8 @@
    "speaker": "コロネ",
    "orig_len": 33,
    "jp": "うーっ、\\nこっちにくるな、ですの！",
-   "en": "",
-   "status": "todo",
+   "en": "Grrr--stay away from me, I say!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 47,
    "jp": "……そんなわけで、コロネ。\\nがんばって戦ってこい",
-   "en": "",
-   "status": "todo",
+   "en": "...So with that in mind, good\\nluck out there, Korone.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -124,8 +124,8 @@
    "speaker": "コロネ",
    "orig_len": 26,
    "jp": "あっ、海夢さん！　助け……",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, Kaimu-san! Help--",
+   "status": "done",
    "notes": ""
   },
   {
@@ -138,8 +138,8 @@
    "speaker": "ねこ",
    "orig_len": 12,
    "jp": "しゅぱーっ！",
-   "en": "",
-   "status": "todo",
+   "en": "Mrrooow-hiss!!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -152,8 +152,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 51,
    "jp": "怪我して帰ってきたら、\\n手当てぐらいはしてやるからな",
-   "en": "",
-   "status": "todo",
+   "en": "If you come home scratched\\nup, I'll patch you up at least!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -166,8 +166,8 @@
    "speaker": "コロネ",
    "orig_len": 50,
    "jp": "きゃうっ！\\nこの、やりましたわねっ！\\nわうわうっ！！",
-   "en": "",
-   "status": "todo",
+   "en": "Yelp! Oh, now you've done it!! Arf, arf!!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -180,8 +180,8 @@
    "speaker": "ねこ",
    "orig_len": 10,
    "jp": "みぎゃっ！",
-   "en": "",
-   "status": "todo",
+   "en": "Myaaow!!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -194,8 +194,8 @@
    "speaker": "コロネ",
    "orig_len": 22,
    "jp": "あっ！　待つんですの！",
-   "en": "",
-   "status": "todo",
+   "en": "Hey! Hold it right there!!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -208,8 +208,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 60,
    "jp": "あっ！　本当に追いかけて\\nいっちゃったよ……\\nこりゃ、まずいな",
-   "en": "",
-   "status": "todo",
+   "en": "Whoa! She actually took off\\nchasing after it... Uh-oh, this is bad.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -222,8 +222,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 63,
    "jp": "止めておいたほうがよかったな……\\n後で、騒ぎにならなきゃいいけど",
-   "en": "",
-   "status": "todo",
+   "en": "Definitely should've stopped them...\\nHope this doesn't cause a scene later.",
+   "status": "done",
    "notes": ""
   }
  ]

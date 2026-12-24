@@ -14,8 +14,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 14,
    "jp": "さ、早く早く！",
-   "en": "",
-   "status": "todo",
+   "en": "Come on, hurry, hurry!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -28,8 +28,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 60,
    "jp": "姶良……\\nおまえはこういう場所にくると、\\n本当に元気になるなあ",
-   "en": "",
-   "status": "todo",
+   "en": "Aira... You really light up whenever\\nyou come to a place like this, huh?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,8 +42,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 68,
    "jp": "そりゃそうよ。\\nせっかく遊びに来てるんだから、\\n楽しまないと損じゃない",
-   "en": "",
-   "status": "todo",
+   "en": "Well, duh! We came all the way out here\\nto have fun, so it'd be a waste not to!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -56,8 +56,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 22,
    "jp": "で、次は何に乗るんだ？",
-   "en": "",
-   "status": "todo",
+   "en": "So, what are we riding next?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -70,8 +70,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 29,
    "jp": "アレよアレ！\\nコーヒーカップ！",
-   "en": "",
-   "status": "todo",
+   "en": "That one, that one! The teacups!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -84,8 +84,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 33,
    "jp": "また、微妙に\\n絶叫系な乗り物を……",
-   "en": "",
-   "status": "todo",
+   "en": "Another borderline thrill ride, huh...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -98,8 +98,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 37,
    "jp": "いいからいいから、\\nさあ乗った乗った！",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, hush! Come on, hop in, hop in!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -112,8 +112,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 28,
    "jp": "よーし、思いっきり回すわよ！",
-   "en": "",
-   "status": "todo",
+   "en": "All right, I'm gonna spin this\\nwith everything I've got!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,8 +126,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 52,
    "jp": "おいおい、少し\\n控え目にしておいたほうが……\\nうわっ！",
-   "en": "",
-   "status": "todo",
+   "en": "Whoa, hey, maybe take\\nit a little easier-- Whoa!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -140,8 +140,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 10,
    "jp": "きゃーっ！",
-   "en": "",
-   "status": "todo",
+   "en": "Eeeek!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 39,
    "jp": "そ、そんなに勢い良く回すと、\\n目を回すぞ",
-   "en": "",
-   "status": "todo",
+   "en": "If you spin it that fast,\\nyou're gonna get dizzy!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -168,8 +168,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 31,
    "jp": "きゃははははっ！　\\nたのしーっ！",
-   "en": "",
-   "status": "todo",
+   "en": "Ahahaha! This is awesome!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -182,8 +182,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 68,
    "jp": "うわっ、だんだん勢いが\\n増してきたぞ！　こりゃ、\\nまずいんじゃないか？",
-   "en": "",
-   "status": "todo",
+   "en": "Whoa, it's picking up even more\\nspeed! Isn't this getting kinda bad?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -195,8 +195,8 @@
    "choice_count": 2,
    "orig_len": 60,
    "jp": "【さて、どうしようか…】\\n無理やりとめる\\nそのまま回させておく",
-   "en": "",
-   "status": "todo",
+   "en": "[Now, what to do...]\\nStop it by force\\nLet her keep spinning it",
+   "status": "done",
    "notes": ""
   },
   {
@@ -209,8 +209,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 39,
    "jp": "きゃはははは！　\\nもっと回しちゃうわよ！",
-   "en": "",
-   "status": "todo",
+   "en": "Ahahaha! I'm spinning it even faster!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -223,8 +223,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 53,
    "jp": "ぐっ……これはそろそろ\\n目を回しちゃうんじゃないか！？",
-   "en": "",
-   "status": "todo",
+   "en": "Guh... Aren't we about to\\nget seriously dizzy here?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -237,8 +237,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 22,
    "jp": "ここは無理にでも……っ",
-   "en": "",
-   "status": "todo",
+   "en": "I gotta stop this, even if it takes force...!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -251,8 +251,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 29,
    "jp": "ちょっと海夢、\\nなにするのよ！",
-   "en": "",
-   "status": "todo",
+   "en": "Hey, Kaimu, what are you doing?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -265,8 +265,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 39,
    "jp": "これ以上はよせ、姶良。\\n目を回しちゃうよ",
-   "en": "",
-   "status": "todo",
+   "en": "That's enough, Aira! You're gonna get dizzy!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -279,8 +279,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 30,
    "jp": "目を回すためにやるんじゃない！",
-   "en": "",
-   "status": "todo",
+   "en": "Getting dizzy is the whole point of riding it!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -293,8 +293,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 51,
    "jp": "これ以上はダメ！　\\n具合悪くなったら元も子もないだろ",
-   "en": "",
-   "status": "todo",
+   "en": "No more! What's the point if you\\nend up making yourself sick?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -307,8 +307,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 20,
    "jp": "わ、わかったわよ……",
-   "en": "",
-   "status": "todo",
+   "en": "F-Fine, okay...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -321,8 +321,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 35,
    "jp": "うっ……目が回って……\\nふらふらする",
-   "en": "",
-   "status": "todo",
+   "en": "Ugh... My head's spinning... I feel so woozy...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -335,8 +335,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 68,
    "jp": "ほら、言わんこっちゃない……\\nやっぱり無理に止めておいて\\n正解だったな",
-   "en": "",
-   "status": "todo",
+   "en": "See? What did I tell you... Good\\nthing I forced it to stop after all.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -349,8 +349,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 45,
    "jp": "そのまま回させてたら、\\nどうなってたことか……",
-   "en": "",
-   "status": "todo",
+   "en": "Hate to think what would've\\nhappened if I'd let you keep spinning...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -363,8 +363,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 74,
    "jp": "そ、そのとおりね……\\n今回ばかりは、海夢の言うことに\\n従って、助かったわ……",
-   "en": "",
-   "status": "todo",
+   "en": "Y-You're right... Just this once,\\nI'm glad I listened to you, Kaimu...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -377,8 +377,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 65,
    "jp": "でも、本人は楽しんでるんだし……\\nま、好きに回させておいていいかな",
-   "en": "",
-   "status": "todo",
+   "en": "Still, she's having fun... Guess I can just\\nlet her spin it as much as she wants.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -391,8 +391,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 72,
    "jp": "きゃーっ、どんどん回すわよっ！　\\nほーら、ぐるぐるぐるぐるー……\\nがくっ！",
-   "en": "",
-   "status": "todo",
+   "en": "Eeeek, faster and faster! Here we\\ngo, round and round and round... Ack!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -405,8 +405,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 62,
    "jp": "おっと……姶良！！　\\n急に倒れそうになったりして、\\n大丈夫か！？",
-   "en": "",
-   "status": "todo",
+   "en": "Whoa-- Aira!! You almost collapsed\\nout of nowhere! Are you okay?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -419,8 +419,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 22,
    "jp": "はらひれほれはれー……",
-   "en": "",
-   "status": "todo",
+   "en": "Wibbly-wobbly-woozy...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -433,8 +433,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 48,
    "jp": "あーあ。\\nやっぱり、完全に目を\\n回しちゃってる……",
-   "en": "",
-   "status": "todo",
+   "en": "Oh boy... Sure enough, she's\\ncompletely spun herself dizzy...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -447,8 +447,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 20,
    "jp": "あ～、気持ち悪い……",
-   "en": "",
-   "status": "todo",
+   "en": "Ughh, I feel sick...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -461,8 +461,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 45,
    "jp": "だから回しすぎだって言っただろ？\\nまったく……",
-   "en": "",
-   "status": "todo",
+   "en": "Didn't I tell you that you were\\nspinning it too fast? Honestly...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -475,8 +475,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 49,
    "jp": "う～、判ってたら何で無理にでも\\nとめなかったのよ！",
-   "en": "",
-   "status": "todo",
+   "en": "Ughh, if you knew that, why\\ndidn't you stop me by force?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -489,8 +489,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 31,
    "jp": "おいおい、\\nそんなの自己責任だろ",
-   "en": "",
-   "status": "todo",
+   "en": "Hey now, that's totally on you!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -503,8 +503,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 66,
    "jp": "海夢がとめてくれてたら、\\nあたしがここまで\\n目を回すことは……うぷっ",
-   "en": "",
-   "status": "todo",
+   "en": "If you'd stopped me, Kaimu, I never\\nwould've gotten THIS dizzy... Urp!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -517,8 +517,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 64,
    "jp": "あー、いいからいいから。\\n気分がよくなるまで、\\nここでじっとしてろ",
-   "en": "",
-   "status": "todo",
+   "en": "Whoa, okay, okay! Just sit still\\nright here until you feel better.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -531,8 +531,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 10,
    "jp": "あうう……",
-   "en": "",
-   "status": "todo",
+   "en": "Ughhh...",
+   "status": "done",
    "notes": ""
   }
  ]

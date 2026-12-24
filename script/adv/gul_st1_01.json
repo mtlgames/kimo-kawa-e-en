@@ -12,8 +12,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 49,
    "jp": "う～ん、あんまり厳しくしすぎても\\nいけないだろうし",
-   "en": "",
-   "status": "todo",
+   "en": "Hmm, I guess I shouldn't\\nbe TOO strict on her...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -26,8 +26,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 62,
    "jp": "まあ、またあとで遊ぶって\\nいうことなら、\\nここは大目に見てやるか",
-   "en": "",
-   "status": "todo",
+   "en": "Well, if you're really gonna play with\\nthem again later, I'll let it slide this time.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -40,8 +40,8 @@
    "speaker": "まろん",
    "orig_len": 8,
    "jp": "わーい！",
-   "en": "",
-   "status": "todo",
+   "en": "Yay!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -54,8 +54,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 57,
    "jp": "その代わり、最後に、ちゃんと\\n片づけるまで見張ってるからな",
-   "en": "",
-   "status": "todo",
+   "en": "In return, I'm watching you at the end\\nuntil you put every last one away.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -68,8 +68,8 @@
    "speaker": "まろん",
    "orig_len": 10,
    "jp": "はうん……",
-   "en": "",
-   "status": "todo",
+   "en": "Aww...",
+   "status": "done",
    "notes": ""
   }
  ]

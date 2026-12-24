@@ -14,8 +14,8 @@
    "speaker": "コロネ",
    "orig_len": 64,
    "jp": "おかしいですの、\\nゲートの修復機能が正常に\\n働いていないみたい……",
-   "en": "",
-   "status": "todo",
+   "en": "How strange... It seems the gate's\\nself-repair function isn't working properly...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -28,8 +28,8 @@
    "speaker": "コロネ",
    "orig_len": 88,
    "jp": "それにゲートも以前より大きい……\\n抑制力が、内側からの力に\\n耐えられなくなってきてるですの",
-   "en": "",
-   "status": "todo",
+   "en": "What's more, the gate is larger than\\nbefore... Its containment is failing\\nagainst the force pushing from inside.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,8 +42,8 @@
    "speaker": "コロネ",
    "orig_len": 78,
    "jp": "何者かが、ゲートの回復機能を\\n利用して、再びゲートを\\nこじ開けようとしている……",
-   "en": "",
-   "status": "todo",
+   "en": "Someone is exploiting the gate's recovery\\nfunction to pry it open all over again...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -56,8 +56,8 @@
    "speaker": "コロネ",
    "orig_len": 39,
    "jp": "……これは、\\nわたしも覚悟を決めなければ",
-   "en": "",
-   "status": "todo",
+   "en": "...It appears I must steel\\nmyself for what's to come.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -70,8 +70,8 @@
    "speaker": "コロネ",
    "orig_len": 33,
    "jp": "海夢さん、スイカ、\\n食べませんか？",
-   "en": "",
-   "status": "todo",
+   "en": "Kaimu-san, would you care\\nfor some watermelon?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -84,8 +84,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 22,
    "jp": "あ、いいねえ。サンキュ",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, sounds awesome. Thanks.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -98,8 +98,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 70,
    "jp": "んー、うまっ。やっぱり、\\nスイカを食べると夏だなあって\\nいう感じがするな",
-   "en": "",
-   "status": "todo",
+   "en": "Mmm, delicious! Nothing really screams\\nsummer quite like eating watermelon.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -112,8 +112,8 @@
    "speaker": "コロネ",
    "orig_len": 74,
    "jp": "本当ですね。この甘くて、\\nしゃりしゃりっていう歯ごたえが、\\nたまらないですの",
-   "en": "",
-   "status": "todo",
+   "en": "Indeed. That sweet, crisp\\ncrunch is simply irresistible.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,8 +126,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 30,
    "jp": "そういえば、もうお盆なんだよな",
-   "en": "",
-   "status": "todo",
+   "en": "Come to think of it, it's already Obon, huh?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -140,8 +140,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 74,
    "jp": "ゲートが開いて、コロネが\\nうちに転がりこんできてから、\\nもうすぐ一ヶ月か……",
-   "en": "",
-   "status": "todo",
+   "en": "It's almost been a full month\\nsince the gate opened and you\\nbarged into my house, Korone...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "コロネ",
    "orig_len": 14,
    "jp": "そ、そうですね",
-   "en": "",
-   "status": "todo",
+   "en": "Y-Yes, indeed.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -168,8 +168,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 51,
    "jp": "ってことは、やっとゲートが\\n閉まり始めてもいい頃だな",
-   "en": "",
-   "status": "todo",
+   "en": "Which means it's about time the\\ngate finally started closing, right?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -182,8 +182,8 @@
    "speaker": "コロネ",
    "orig_len": 18,
    "jp": "そう……ですね……",
-   "en": "",
-   "status": "todo",
+   "en": "Yes... that's right...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -196,8 +196,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 68,
    "jp": "コロネももうすぐ、\\n任務終了ってところか。\\n案外すんなり終わりそうだな",
-   "en": "",
-   "status": "todo",
+   "en": "Guess your mission's almost\\nover too, Korone. Turned out\\nway smoother than I expected.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -210,8 +210,8 @@
    "speaker": "コロネ",
    "orig_len": 4,
    "jp": "……",
-   "en": "",
-   "status": "todo",
+   "en": "...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -224,8 +224,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 80,
    "jp": "あの魔界っ子たちも案外\\nおとなしかったし、あとは\\n集めるほうか……って、どうした？",
-   "en": "",
-   "status": "todo",
+   "en": "Those Demon Realm girls ended up behaving\\nsurprisingly well, so now we just gotta\\nround them up... Wait, what's wrong?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -238,8 +238,8 @@
    "speaker": "コロネ",
    "orig_len": 12,
    "jp": "……海夢さん",
-   "en": "",
-   "status": "todo",
+   "en": "...Kaimu-san.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -252,8 +252,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 10,
    "jp": "どうした？",
-   "en": "",
-   "status": "todo",
+   "en": "What is it?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -266,8 +266,8 @@
    "speaker": "コロネ",
    "orig_len": 55,
    "jp": "あ、あの……これからわたしと\\n『蛍狩り』に行きませんか？",
-   "en": "",
-   "status": "todo",
+   "en": "U-Um... would you care to go\\n\"firefly viewing\" with me right now?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -280,8 +280,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 8,
    "jp": "蛍狩り？",
-   "en": "",
-   "status": "todo",
+   "en": "Firefly viewing?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -294,8 +294,8 @@
    "speaker": "コロネ",
    "orig_len": 28,
    "jp": "ええ。以前川原でお話した……",
-   "en": "",
-   "status": "todo",
+   "en": "Yes. The one we spoke about\\nby the riverbank earlier...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -308,8 +308,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 72,
    "jp": "そりゃ、構わないけど……\\nでも蛍って、今の時期は\\nもういないんじゃないか？",
-   "en": "",
-   "status": "todo",
+   "en": "I don't mind, sure, but... aren't fireflies\\nalready gone by this time of year?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -322,8 +322,8 @@
    "speaker": "コロネ",
    "orig_len": 64,
    "jp": "ええ。本来なら、\\nそうなのですが……\\nとにかく、一緒に来てください",
-   "en": "",
-   "status": "todo",
+   "en": "Yes, ordinarily that would be the case,\\nhowever... Just please, come with me.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -336,8 +336,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 78,
    "jp": "？　そこまで言うなら……いいよ。\\n夜風も少し出てきて、\\nいい夕涼みになるだろうし",
-   "en": "",
-   "status": "todo",
+   "en": "Huh? If you insist... sure. A nice\\nnight breeze is picking up, so\\nit'll be a good way to cool off.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -350,8 +350,8 @@
    "speaker": "コロネ",
    "orig_len": 28,
    "jp": "ありがとうございます、ですの",
-   "en": "",
-   "status": "todo",
+   "en": "Thank you ever so much.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -364,8 +364,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 76,
    "jp": "うわあ……驚きだな。\\nまさか今の時期に、こんなに\\nたくさん蛍がいるってのは……",
-   "en": "",
-   "status": "todo",
+   "en": "Whoa... I'm amazed. I never\\nthought there'd be this many\\nfireflies out at this time of year...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -378,8 +378,8 @@
    "speaker": "コロネ",
    "orig_len": 26,
    "jp": "ええ、とってもキレイですの",
-   "en": "",
-   "status": "todo",
+   "en": "Yes, they're ever so lovely.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -392,8 +392,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 48,
    "jp": "あ、その花……\\n庭に植えてたやつ、\\n切ってきたんだ",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, that flower... You cut one of\\nthe ones you planted in the yard.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -406,8 +406,8 @@
    "speaker": "コロネ",
    "orig_len": 4,
    "jp": "はい",
-   "en": "",
-   "status": "todo",
+   "en": "Yes.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -420,8 +420,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 51,
    "jp": "あ、蛍が花に集まって……\\nなんだか、すごく幻想的だな",
-   "en": "",
-   "status": "todo",
+   "en": "Look, the fireflies are gathering\\naround the flower... It's so enchanting.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -434,8 +434,8 @@
    "speaker": "コロネ",
    "orig_len": 22,
    "jp": "幻想的……そうですわね",
-   "en": "",
-   "status": "todo",
+   "en": "Enchanting... Yes, indeed.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -448,8 +448,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 8,
    "jp": "コロネ？",
-   "en": "",
-   "status": "todo",
+   "en": "Korone?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -462,8 +462,8 @@
    "speaker": "コロネ",
    "orig_len": 60,
    "jp": "実は……ここに見える\\nたくさんの光の粒は、\\n蛍ではないんですの",
-   "en": "",
-   "status": "todo",
+   "en": "In truth... all these tiny motes of light\\nwe see here aren't actually fireflies.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -476,8 +476,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 4,
    "jp": "え？",
-   "en": "",
-   "status": "todo",
+   "en": "Huh?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -490,8 +490,8 @@
    "speaker": "コロネ",
    "orig_len": 37,
    "jp": "よく、その光をごらんに\\nなってください",
-   "en": "",
-   "status": "todo",
+   "en": "Please take a closer look at those lights.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -504,8 +504,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 26,
    "jp": "あ……本当だ、虫がいない！",
-   "en": "",
-   "status": "todo",
+   "en": "Whoa... You're right, there aren't any bugs!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -518,8 +518,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 40,
    "jp": "え！？\\nじゃあこの光たちは、\\nいったい……",
-   "en": "",
-   "status": "todo",
+   "en": "Wait!? Then what on earth\\nare all these lights...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -532,8 +532,8 @@
    "speaker": "コロネ",
    "orig_len": 45,
    "jp": "ええ、実はこれらは……\\n魔力のかけらなんですの",
-   "en": "",
-   "status": "todo",
+   "en": "Yes, the truth is... these\\nare fragments of magic.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -546,8 +546,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 18,
    "jp": "魔力の……かけら？",
-   "en": "",
-   "status": "todo",
+   "en": "Fragments of... magic?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -560,8 +560,8 @@
    "speaker": "コロネ",
    "orig_len": 48,
    "jp": "ゲートの内側から\\n予想以上の力が\\n加わってまして、",
-   "en": "",
-   "status": "todo",
+   "en": "Far more force than expected is pushing\\nagainst the gate from the inside,",
+   "status": "done",
    "notes": ""
   },
   {
@@ -574,8 +574,8 @@
    "speaker": "コロネ",
    "orig_len": 53,
    "jp": "わたしひとりの抑制力では、\\n効かなくなりつつあるんです",
-   "en": "",
-   "status": "todo",
+   "en": "and my containment power\\nalone is starting to lose its hold.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -588,8 +588,8 @@
    "speaker": "コロネ",
    "orig_len": 86,
    "jp": "それで、ゲートが少しずつ、\\n開いてきてまして、魔界の最下位\\n住人たちが、溢れているんです",
-   "en": "",
-   "status": "todo",
+   "en": "Because of that, the gate has been opening\\nbit by bit, and the lowest-ranking denizens\\nof the Demon Realm are spilling out.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -602,8 +602,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 26,
    "jp": "それって、つまるところ……",
-   "en": "",
-   "status": "todo",
+   "en": "So in other words, those are...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -616,8 +616,8 @@
    "speaker": "コロネ",
    "orig_len": 37,
    "jp": "ええ、人間界で言う\\n『ヒトダマ』ですの",
-   "en": "",
-   "status": "todo",
+   "en": "Yes--what you call \"will-o'-the-wisps\"\\nhere in the Human World.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -630,8 +630,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 4,
    "jp": "！！",
-   "en": "",
-   "status": "todo",
+   "en": "!!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -644,8 +644,8 @@
    "speaker": "コロネ",
    "orig_len": 54,
    "jp": "このあたりは、\\n彼らにとって居心地のいい\\n場所のようです",
-   "en": "",
-   "status": "todo",
+   "en": "It seems this area is a comfortable\\nspot for them to linger.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -658,8 +658,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 16,
    "jp": "そう……なのか？",
-   "en": "",
-   "status": "todo",
+   "en": "Is... that right?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -672,8 +672,8 @@
    "speaker": "コロネ",
    "orig_len": 86,
    "jp": "あ。彼らは基本的に意思はなく、\\n人や環境に害を与えないので、\\nその辺はご安心くださいませ",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, they have no real will of their own\\nand cause no harm to people or nature,\\nso please rest assured on that count.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -686,8 +686,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 26,
    "jp": "ご安心っていわれてもな……",
-   "en": "",
-   "status": "todo",
+   "en": "Easy for you to say \"rest assured\"...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -700,8 +700,8 @@
    "speaker": "コロネ",
    "orig_len": 30,
    "jp": "でも……すごくキレイでしょう？",
-   "en": "",
-   "status": "todo",
+   "en": "Even so... aren't they breathtaking?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -714,8 +714,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 80,
    "jp": "ああ……それは、本当にキレイで\\nびっくりしたよ。まるでこの世じゃ\\nないみたいな……",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah... Honestly, they're so gorgeous\\nit caught me off guard. Almost\\nlike something not of this world...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -728,8 +728,8 @@
    "speaker": "コロネ",
    "orig_len": 55,
    "jp": "わたし……海夢さんに、\\nこれを見せてあげたかったんですの",
-   "en": "",
-   "status": "todo",
+   "en": "I really... wanted to show\\nyou this sight, Kaimu-san.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -742,8 +742,8 @@
    "speaker": "コロネ",
    "orig_len": 78,
    "jp": "ゲートを閉じてしまえば、\\n彼らもこちらにはそう簡単に\\n来られなくなりますから……",
-   "en": "",
-   "status": "todo",
+   "en": "Once the gate is closed, they won't be able\\nto cross over here so easily anymore...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -756,8 +756,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 10,
    "jp": "コロネ……",
-   "en": "",
-   "status": "todo",
+   "en": "Korone...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -770,8 +770,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 26,
    "jp": "ん？　晴れてるのに、雷か？",
-   "en": "",
-   "status": "todo",
+   "en": "Huh? Thunder, on a clear night?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -784,8 +784,8 @@
    "speaker": "コロネ",
    "orig_len": 33,
    "jp": "えっ！？\\nそんなに早くにですの！？",
-   "en": "",
-   "status": "todo",
+   "en": "What?! Already?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -798,8 +798,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 46,
    "jp": "コロネ？\\nいったい、何がどうしたって\\n言うんだ？",
-   "en": "",
-   "status": "todo",
+   "en": "Korone? What on earth is happening?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -812,8 +812,8 @@
    "speaker": "コロネ",
    "orig_len": 76,
    "jp": "ゲートの抑制力が……\\n完全に効かなくなって、ゲートが\\n急激に成長しているんです",
-   "en": "",
-   "status": "todo",
+   "en": "My hold on the gate has completely\\ngiven out! The gate is expanding rapidly!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -826,8 +826,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 14,
    "jp": "ってことは……",
-   "en": "",
-   "status": "todo",
+   "en": "Which means...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -840,8 +840,8 @@
    "speaker": "コロネ",
    "orig_len": 62,
    "jp": "上位クリーチャーが下界に\\n下りてくる前に、\\nなんとかしませんと！",
-   "en": "",
-   "status": "todo",
+   "en": "We must do something before\\nany high-ranking creatures\\ncross into the mortal world!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -854,8 +854,8 @@
    "speaker": "ゴーレム",
    "orig_len": 8,
    "jp": "むふーっ",
-   "en": "",
-   "status": "todo",
+   "en": "Mufuuu!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -868,8 +868,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 50,
    "jp": "なんだ……\\nあのゲートから顔を\\n出しているやつは！！",
-   "en": "",
-   "status": "todo",
+   "en": "What is that...?! What's that thing\\npoking its head out of the gate?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -882,8 +882,8 @@
    "speaker": "コロネ",
    "orig_len": 24,
    "jp": "あいつは……ゴーレム！！",
-   "en": "",
-   "status": "todo",
+   "en": "That's... Golem!!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -896,8 +896,8 @@
    "speaker": "ゴーレム",
    "orig_len": 60,
    "jp": "みむむむむ……\\nまだ、小さい……もっと大きく、\\nなってから……",
-   "en": "",
-   "status": "todo",
+   "en": "Mimmmmmm... Still too small...\\nNeeds to get bigger first...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -910,8 +910,8 @@
    "speaker": "コロネ",
    "orig_len": 43,
    "jp": "ぐっ……海夢さんは、\\nここでお待ちください！",
-   "en": "",
-   "status": "todo",
+   "en": "Kh... Kaimu-san, please wait right here!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -924,8 +924,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 14,
    "jp": "あっ、コロネ！",
-   "en": "",
-   "status": "todo",
+   "en": "H-Hey, Korone!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -938,8 +938,8 @@
    "speaker": "コロネ",
    "orig_len": 74,
    "jp": "ゴーレム！　ヘルゲートを使っての\\n異次元の移動は禁じられている\\nはずですの！",
-   "en": "",
-   "status": "todo",
+   "en": "Golem! Crossing dimensions through\\nthe Hell Gate is strictly forbidden!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -952,8 +952,8 @@
    "speaker": "ゴーレム",
    "orig_len": 68,
    "jp": "そんなの、かんけーない。\\nそっちの世界、楽しそう。\\nおれ、そっちで遊ぶ",
-   "en": "",
-   "status": "todo",
+   "en": "Don't caaare about that. Your world\\nlooks fun. I'm gonna play over there.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -966,8 +966,8 @@
    "speaker": "コロネ",
    "orig_len": 35,
    "jp": "いけませんわ！\\nゲートよ……閉じろ！",
-   "en": "",
-   "status": "todo",
+   "en": "I won't allow it! Gate... close!!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -980,8 +980,8 @@
    "speaker": "ゴーレム",
    "orig_len": 27,
    "jp": "ぐがががががっ！\\nぐあーっ！",
-   "en": "",
-   "status": "todo",
+   "en": "Gugagagagah! Gwaaah!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -994,8 +994,8 @@
    "speaker": "コロネ",
    "orig_len": 8,
    "jp": "ぐっ……",
-   "en": "",
-   "status": "todo",
+   "en": "Guh...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1008,8 +1008,8 @@
    "speaker": "ゴーレム",
    "orig_len": 54,
    "jp": "うぐうっ……\\nおまえ、邪魔するなっ。\\nむふふううううっ！",
-   "en": "",
-   "status": "todo",
+   "en": "Ugugh... Don't get in my way. Mufufuuuuu!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1022,8 +1022,8 @@
    "speaker": "コロネ",
    "orig_len": 29,
    "jp": "きゃあああっ！\\nぐ、ぐぐ……っ",
-   "en": "",
-   "status": "todo",
+   "en": "Kyaaaah! Guh, ngh...!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1036,8 +1036,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 27,
    "jp": "コロネ！\\nしっかりするんだ！",
-   "en": "",
-   "status": "todo",
+   "en": "Korone! Hang in there!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1050,8 +1050,8 @@
    "speaker": "コロネ",
    "orig_len": 80,
    "jp": "まだまだ……。だてに……\\nこの日のために、庭で花を\\n育てていたわけではないですの！",
-   "en": "",
-   "status": "todo",
+   "en": "I'm not done yet... I didn't grow those\\nflowers in the yard for this day for nothing!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1064,8 +1064,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 18,
    "jp": "この日の……ため？",
-   "en": "",
-   "status": "todo",
+   "en": "For... this day?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1078,8 +1078,8 @@
    "speaker": "コロネ",
    "orig_len": 57,
    "jp": "トリカブトよ……その威力を、\\nわたしに貸してくださいませ！",
-   "en": "",
-   "status": "todo",
+   "en": "O wolfsbane... lend me your power!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1092,8 +1092,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 14,
    "jp": "トリカブト！？",
-   "en": "",
-   "status": "todo",
+   "en": "Wolfsbane?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1106,8 +1106,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 49,
    "jp": "あっ！　花に、周囲の光が\\nどんどん集まって……！！",
-   "en": "",
-   "status": "todo",
+   "en": "Whoa! All the lights around us\\nare rushing into the flower...!!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1120,8 +1120,8 @@
    "speaker": "コロネ",
    "orig_len": 39,
    "jp": "これがトリカブトの、\\n本来の使い方ですの",
-   "en": "",
-   "status": "todo",
+   "en": "This is the true way to use wolfsbane.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1134,8 +1134,8 @@
    "speaker": "ゴーレム",
    "orig_len": 22,
    "jp": "むむっ！？　なんだ！？",
-   "en": "",
-   "status": "todo",
+   "en": "Mumu?! Whazzat?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1148,8 +1148,8 @@
    "speaker": "コロネ",
    "orig_len": 58,
    "jp": "トリカブトには\\n空気中の微弱な魔力を\\n吸収する力がありまして",
-   "en": "",
-   "status": "todo",
+   "en": "Wolfsbane has the ability to absorb\\nfaint traces of magic from the air,",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1162,8 +1162,8 @@
    "speaker": "コロネ",
    "orig_len": 39,
    "jp": "毒はそれらが根で\\n結晶化されたものですの",
-   "en": "",
-   "status": "todo",
+   "en": "and its poison is simply that\\nmagic crystallized in its roots.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1176,8 +1176,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 22,
    "jp": "え！？　そうだったんだ",
-   "en": "",
-   "status": "todo",
+   "en": "What?! Seriously?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1190,8 +1190,8 @@
    "speaker": "コロネ",
    "orig_len": 88,
    "jp": "みなさん、その毒のインパクトが\\n強いので、そちらのほうにばかり\\n目がいってしまっていますが",
-   "en": "",
-   "status": "todo",
+   "en": "Its poison leaves such a strong impression\\nthat everyone only ever focuses on that,",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1204,8 +1204,8 @@
    "speaker": "コロネ",
    "orig_len": 94,
    "jp": "花の部分には、自分の魔力を花全体\\nにたまった魔力と合成させ、力を\\n増幅させる能力があるんですの！",
-   "en": "",
-   "status": "todo",
+   "en": "yet the blossom itself can fuse\\nmy own magic with all the energy\\nstored inside the plant and amplify it!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1218,8 +1218,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 37,
    "jp": "それで……したたかな花、\\nなんだな……",
-   "en": "",
-   "status": "todo",
+   "en": "So that's why... it's such\\na formidable flower, huh...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1232,8 +1232,8 @@
    "speaker": "ゴーレム",
    "orig_len": 45,
    "jp": "おまえ、生意気！\\nおれ、めちゃくちゃ怒ったぞ！",
-   "en": "",
-   "status": "todo",
+   "en": "You're cheeky! Now I'm super mad!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1246,8 +1246,8 @@
    "speaker": "コロネ",
    "orig_len": 39,
    "jp": "いきますわよ！\\nゴーレム、覚悟しなさい！",
-   "en": "",
-   "status": "todo",
+   "en": "Here I go! Brace yourself, Golem!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1260,8 +1260,8 @@
    "speaker": "ゴーレム",
    "orig_len": 22,
    "jp": "返り撃ちにしてやるう！",
-   "en": "",
-   "status": "todo",
+   "en": "I'll smash you right baaack!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1274,8 +1274,8 @@
    "speaker": "コロネ",
    "orig_len": 14,
    "jp": "ええええいっ！",
-   "en": "",
-   "status": "todo",
+   "en": "Hyaaaaah!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1288,8 +1288,8 @@
    "speaker": "ゴーレム",
    "orig_len": 27,
    "jp": "ぐっ……\\nうがあああああっ！",
-   "en": "",
-   "status": "todo",
+   "en": "Guh... Ugaaaaaah!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1302,8 +1302,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 20,
    "jp": "うわああああああっ！",
-   "en": "",
-   "status": "todo",
+   "en": "Uwaaaaaaah!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1316,8 +1316,8 @@
    "speaker": "コロネ",
    "orig_len": 8,
    "jp": "ぐっ……",
-   "en": "",
-   "status": "todo",
+   "en": "Ngh...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1330,8 +1330,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 53,
    "jp": "コロネ！　どこだ！？　\\n真っ白で周囲が何も見えないぞ！",
-   "en": "",
-   "status": "todo",
+   "en": "Korone! Where are you?! Everything's\\npure white, I can't see a thing!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1344,8 +1344,8 @@
    "speaker": "コロネ",
    "orig_len": 32,
    "jp": "海夢さん！　わたしはここですの！",
-   "en": "",
-   "status": "todo",
+   "en": "Kaimu-san! I'm right here!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1358,8 +1358,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 24,
    "jp": "どうだ！？　やったか！？",
-   "en": "",
-   "status": "todo",
+   "en": "Well?! Did we get him?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1372,8 +1372,8 @@
    "speaker": "コロネ",
    "orig_len": 66,
    "jp": "恐らく……あの強大なパワーを\\n持ってすれば、さすがの\\nゴーレムも……",
-   "en": "",
-   "status": "todo",
+   "en": "Most likely... With a blast that\\npowerful, even Golem couldn't...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1386,8 +1386,8 @@
    "speaker": "ゴーレム",
    "orig_len": 39,
    "jp": "ふっふっふー、おれ、\\n大丈夫だったもんね",
-   "en": "",
-   "status": "todo",
+   "en": "Heh-heh-heeeh, I'm totally fine, see?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1400,8 +1400,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 8,
    "jp": "えっ！？",
-   "en": "",
-   "status": "todo",
+   "en": "What?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1414,8 +1414,8 @@
    "speaker": "コロネ",
    "orig_len": 22,
    "jp": "そ……そんなはずはっ！",
-   "en": "",
-   "status": "todo",
+   "en": "Th-That's impossible!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1428,8 +1428,8 @@
    "speaker": "ゴーレム",
    "orig_len": 84,
    "jp": "自分で制御していたゲートの\\n大きさが、あだになったなー。\\nいい隠れ場所になったもんなー",
-   "en": "",
-   "status": "todo",
+   "en": "Trying to control the gate's size backfired\\non ya~ Made a real nice hiding spot for me~",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1442,8 +1442,8 @@
    "speaker": "コロネ",
    "orig_len": 14,
    "jp": "そ、そんな……",
-   "en": "",
-   "status": "todo",
+   "en": "N-No way...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1456,8 +1456,8 @@
    "speaker": "ゴーレム",
    "orig_len": 54,
    "jp": "ふむーん、ふむーん。\\nもうおまえの\\n力も尽きてるようだし",
-   "en": "",
-   "status": "todo",
+   "en": "Hmm-hmm, hmm-hmm. Looks\\nlike you're all out of juice now,",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1470,8 +1470,8 @@
    "speaker": "ゴーレム",
    "orig_len": 45,
    "jp": "そろそろ本気で、そっちに\\nあそびにいこうかなー",
-   "en": "",
-   "status": "todo",
+   "en": "so maybe it's time I get serious\\nand come over there to plaaay~",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1484,8 +1484,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 56,
    "jp": "くっ……コロネ！　\\nもう一度、さっきのやつを\\n食らわそう！",
-   "en": "",
-   "status": "todo",
+   "en": "Damn... Korone! Hit him with\\nthat attack one more time!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1498,8 +1498,8 @@
    "speaker": "コロネ",
    "orig_len": 47,
    "jp": "だ、だめですの……\\nわたしの魔力はさっきので……",
-   "en": "",
-   "status": "todo",
+   "en": "I-I can't... That last blast\\nused up all my magic...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1512,8 +1512,8 @@
    "speaker": "コロネ",
    "orig_len": 18,
    "jp": "……！　そうですわ",
-   "en": "",
-   "status": "todo",
+   "en": "...! Of course!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1526,8 +1526,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 12,
    "jp": "どうした！？",
-   "en": "",
-   "status": "todo",
+   "en": "What is it?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1540,8 +1540,8 @@
    "speaker": "コロネ",
    "orig_len": 70,
    "jp": "ひとつだけ……残っていました。\\nゴーレムの進行を、\\n食い止める方法が……",
-   "en": "",
-   "status": "todo",
+   "en": "There is still... one way left. One\\nway to stop Golem's advance...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1554,8 +1554,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 31,
    "jp": "おお！\\nじゃあさっそくそれを……",
-   "en": "",
-   "status": "todo",
+   "en": "Whoa! Then hurry up and--",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1568,8 +1568,8 @@
    "speaker": "コロネ",
    "orig_len": 28,
    "jp": "……ええ、でも、その前に……",
-   "en": "",
-   "status": "todo",
+   "en": "...Yes, but first...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1582,8 +1582,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 6,
    "jp": "なに？",
-   "en": "",
-   "status": "todo",
+   "en": "What?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1596,8 +1596,8 @@
    "speaker": "コロネ",
    "orig_len": 8,
    "jp": "海夢さん",
-   "en": "",
-   "status": "todo",
+   "en": "Kaimu-san.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1610,8 +1610,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 6,
    "jp": "あ……",
-   "en": "",
-   "status": "todo",
+   "en": "Ah...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1624,8 +1624,8 @@
    "speaker": "コロネ",
    "orig_len": 60,
    "jp": "本当に、\\nご迷惑かけてすいませんでした。\\nそして……ありがとう",
-   "en": "",
-   "status": "todo",
+   "en": "I'm truly sorry for all the trouble\\nI caused you. And... thank you.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1638,8 +1638,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 28,
    "jp": "え……いきなり、何言って……",
-   "en": "",
-   "status": "todo",
+   "en": "Huh... What are you saying all of a sudden...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1652,8 +1652,8 @@
    "speaker": "コロネ",
    "orig_len": 20,
    "jp": "では！　たあああっ！",
-   "en": "",
-   "status": "todo",
+   "en": "Now! Hyaaaah!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1666,8 +1666,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 8,
    "jp": "コロネ！",
-   "en": "",
-   "status": "todo",
+   "en": "Korone!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1680,8 +1680,8 @@
    "speaker": "ゴーレム",
    "orig_len": 82,
    "jp": "なに？また懲りずにおれと戦うの？\\n魔力ももうないっていうのに、\\nしょうがないなあ……",
-   "en": "",
-   "status": "todo",
+   "en": "Huh? Still wanna fight me? Even with no\\nmagic left... Sheesh, you never learn...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1694,8 +1694,8 @@
    "speaker": "コロネ",
    "orig_len": 58,
    "jp": "残念ながら……\\nわたしのお相手は、\\nあなたじゃないんですの！",
-   "en": "",
-   "status": "todo",
+   "en": "I'm afraid... you aren't my opponent!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1708,8 +1708,8 @@
    "speaker": "ゴーレム",
    "orig_len": 10,
    "jp": "ふむっ！？",
-   "en": "",
-   "status": "todo",
+   "en": "Hmmh?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1722,8 +1722,8 @@
    "speaker": "コロネ",
    "orig_len": 35,
    "jp": "わたしのお相手は……\\nこちらですの！",
-   "en": "",
-   "status": "todo",
+   "en": "My true target... is right here!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1736,8 +1736,8 @@
    "speaker": "ゴーレム",
    "orig_len": 18,
    "jp": "なにっ……まさか！",
-   "en": "",
-   "status": "todo",
+   "en": "What... No way!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1750,8 +1750,8 @@
    "speaker": "コロネ",
    "orig_len": 90,
    "jp": "そう……わたしは、ヘルゲートの\\n管理人……なにがあっても、\\nゲートは閉じさせていただきます！",
-   "en": "",
-   "status": "todo",
+   "en": "That's right... I am the guardian\\nof the Hell Gate. No matter what\\nit takes, I will seal this gate shut!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1764,8 +1764,8 @@
    "speaker": "コロネ",
    "orig_len": 98,
    "jp": "『合』ももうすぐ終わる。ゲートさ\\nえ閉じてしまえば、これから数百年\\nの間は、ゲートは開かないですもの",
-   "en": "",
-   "status": "todo",
+   "en": "The \"Conjunction\" will end soon as well.\\nAs long as I close the gate, it won't\\nopen again for hundreds of years.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1778,8 +1778,8 @@
    "speaker": "ゴーレム",
    "orig_len": 26,
    "jp": "そんなの、おれがゆるさ……",
-   "en": "",
-   "status": "todo",
+   "en": "I won't let you do tha--",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1792,8 +1792,8 @@
    "speaker": "ゴーレム",
    "orig_len": 34,
    "jp": "うわあっ！　……おまえ、まさか……",
-   "en": "",
-   "status": "todo",
+   "en": "Whoa! ...Wait, are you seriously...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1806,8 +1806,8 @@
    "speaker": "コロネ",
    "orig_len": 54,
    "jp": "言ったでしょう？　\\nなにがあっても、\\nゲートは閉じるって",
-   "en": "",
-   "status": "todo",
+   "en": "Didn't I tell you? No matter what\\nit takes, I will seal the gate.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1820,8 +1820,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 24,
    "jp": "おい……コロネ、まさか！",
-   "en": "",
-   "status": "todo",
+   "en": "Hey... Korone, you can't mean--!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1834,8 +1834,8 @@
    "speaker": "コロネ",
    "orig_len": 20,
    "jp": "海夢さん……お元気で",
-   "en": "",
-   "status": "todo",
+   "en": "Kaimu-san... stay well.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1848,8 +1848,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 20,
    "jp": "コロネ！　コロネ！！",
-   "en": "",
-   "status": "todo",
+   "en": "Korone! Korone!!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1862,8 +1862,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 46,
    "jp": "くっ……コロネ！　\\nコロネ！\\nどこにいるんだ！？",
-   "en": "",
-   "status": "todo",
+   "en": "Ngh... Korone! Korone! Where are you?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1876,8 +1876,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 24,
    "jp": "いったい、何が起こっ……",
-   "en": "",
-   "status": "todo",
+   "en": "What on earth just happ--",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1890,8 +1890,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 4,
    "jp": "！！",
-   "en": "",
-   "status": "todo",
+   "en": "!!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1904,8 +1904,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 18,
    "jp": "こ、これは……！！",
-   "en": "",
-   "status": "todo",
+   "en": "Th-This is...!!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1918,8 +1918,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 37,
    "jp": "これ……もしかして、\\nヘルゲートか！？",
-   "en": "",
-   "status": "todo",
+   "en": "Is this... the Hell Gate?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1932,8 +1932,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 35,
    "jp": "しかも……コロネ、\\nお前まで……！！",
-   "en": "",
-   "status": "todo",
+   "en": "And... Korone, even you...!!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1946,8 +1946,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 86,
    "jp": "自らの命と引き換えに、魔力で\\nゲートを石化させて……俺たちの\\n生活を、守ってくれたんだな",
-   "en": "",
-   "status": "todo",
+   "en": "You traded your own life to turn\\nthe gate to stone with your magic...\\nall to protect our lives, didn't you...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1960,8 +1960,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 60,
    "jp": "コロネ……ごめんな。\\n俺が傍にいながら、\\n何もできなかった……",
-   "en": "",
-   "status": "todo",
+   "en": "Korone... I'm sorry. I was right there\\nbeside you, and I couldn't do a thing...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1974,8 +1974,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 67,
    "jp": "あ……ゲートが、光に包まれて……\\nさっきの小さな光たちと、一緒に……",
-   "en": "",
-   "status": "todo",
+   "en": "Oh... The gate's being wrapped\\nin light... together with all\\nthose tiny lights from before...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1988,8 +1988,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 28,
    "jp": "すごく、キレイな、光の束……",
-   "en": "",
-   "status": "todo",
+   "en": "Such a gorgeous stream of light...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2002,8 +2002,8 @@
    "speaker": "コロネ",
    "orig_len": 55,
    "jp": "わたし……海夢さんに、\\nこれを見せてあげたかったんですの",
-   "en": "",
-   "status": "todo",
+   "en": "I really... wanted to show\\nyou this sight, Kaimu-san.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2016,8 +2016,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 51,
    "jp": "コロネ……最期に俺に、\\nもう一度見せてくれたんだね。",
-   "en": "",
-   "status": "todo",
+   "en": "Korone... You showed it to me one\\nlast time before the end, didn't you.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2030,8 +2030,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 47,
    "jp": "お前がおれに見せたがっていた、\\nこの光の渦を……",
-   "en": "",
-   "status": "todo",
+   "en": "This swirling vortex of light\\nyou wanted me to see...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2044,8 +2044,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 30,
    "jp": "サンキュな、コロネ。それと……",
-   "en": "",
-   "status": "todo",
+   "en": "Thanks, Korone. And...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2058,8 +2058,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 47,
    "jp": "さよなら。おまえのことは、\\nずっと、忘れない……",
-   "en": "",
-   "status": "todo",
+   "en": "Goodbye. I'll never forget you... not ever...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2072,8 +2072,8 @@
    "speaker": "ゴーレム",
    "orig_len": 39,
    "jp": "ちきしょう！\\nゲートが、閉じて………！！",
-   "en": "",
-   "status": "todo",
+   "en": "Dammit! The gate's closing...!!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2086,8 +2086,8 @@
    "speaker": "ゴーレム",
    "orig_len": 80,
    "jp": "おれが、こんなやつに\\n負けるわけが……ちきしょう、\\nちきしょう！　ちきしょうっ！！",
-   "en": "",
-   "status": "todo",
+   "en": "How could I lose to someone like\\nthis... Dammit, dammit! Dammit!!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2100,8 +2100,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 35,
    "jp": "くっ……\\nや、やっと光が収まって……",
-   "en": "",
-   "status": "todo",
+   "en": "Ngh... Th-The light's finally fading...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2114,8 +2114,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 26,
    "jp": "はっ！　コロネ！　どこだ！",
-   "en": "",
-   "status": "todo",
+   "en": "Wait! Korone! Where are you?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2128,8 +2128,8 @@
    "speaker": "コロネ",
    "orig_len": 6,
    "jp": "う……",
-   "en": "",
-   "status": "todo",
+   "en": "Ugh...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2142,8 +2142,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 8,
    "jp": "コロネ！",
-   "en": "",
-   "status": "todo",
+   "en": "Korone!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2156,8 +2156,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 33,
    "jp": "大丈夫か、コロネ！\\nしっかりしろ！",
-   "en": "",
-   "status": "todo",
+   "en": "Are you okay, Korone?! Stay with me!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2170,8 +2170,8 @@
    "speaker": "コロネ",
    "orig_len": 28,
    "jp": "海夢さん……ゲート……は……",
-   "en": "",
-   "status": "todo",
+   "en": "Kaimu-san... the gate... is it...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2184,8 +2184,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 72,
    "jp": "ああ、もうなくなってる。\\nゴーレムの姿も、見えないから、\\nもう大丈夫だろう",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah, it's gone now. No sign\\nof Golem either, so we're safe.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2198,8 +2198,8 @@
    "speaker": "コロネ",
    "orig_len": 22,
    "jp": "本当……よかっ、た……",
-   "en": "",
-   "status": "todo",
+   "en": "Really...? Thank... goodness...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2212,8 +2212,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 41,
    "jp": "あ、おい、どうしたんだ！？\\n何だこの光は！",
-   "en": "",
-   "status": "todo",
+   "en": "H-Hey, what's happening?!\\nWhat is this light?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2226,8 +2226,8 @@
    "speaker": "コロネ",
    "orig_len": 41,
    "jp": "海夢さん……\\nありが、とう……です、の……",
-   "en": "",
-   "status": "todo",
+   "en": "Kaimu-san... thank... you... so much...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2240,8 +2240,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 28,
    "jp": "おい、コロネ！？　コロネ！！",
-   "en": "",
-   "status": "todo",
+   "en": "Hey, Korone?! Korone!!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2254,8 +2254,8 @@
    "speaker": "コロネ",
    "orig_len": 50,
    "jp": "わたし……\\nもし、生まれ変わるとしたら……\\nまた……",
-   "en": "",
-   "status": "todo",
+   "en": "If I... am ever reborn... I'd want to... again...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2268,8 +2268,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 53,
    "jp": "おい、そんなこと言うな！　\\nずっと俺と一緒にいてくれ！",
-   "en": "",
-   "status": "todo",
+   "en": "Hey, don't talk like that!\\nStay with me forever!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2282,8 +2282,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 14,
    "jp": "コロネーッ！！",
-   "en": "",
-   "status": "todo",
+   "en": "Koroneeee!!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2296,8 +2296,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 72,
    "jp": "こうして……俺の家にやってきた\\n奇妙な同居人は、この日を境に、\\n姿を消した",
-   "en": "",
-   "status": "todo",
+   "en": "And so... the strange housemate\\nwho had moved into my home\\nvanished on that very day.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2310,8 +2310,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 58,
    "jp": "だが同じ日、\\n俺は新たな家族と同居することに\\nなったのだった",
-   "en": "",
-   "status": "todo",
+   "en": "Yet on that very same day, I ended up\\nliving with a new member of the family.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2324,8 +2324,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 10,
    "jp": "それは……",
-   "en": "",
-   "status": "todo",
+   "en": "And that was...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2338,8 +2338,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 32,
    "jp": "ほらー、ごはんだぞ。こっちに来い",
-   "en": "",
-   "status": "todo",
+   "en": "Hey there, dinner time! Come on over.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2352,8 +2352,8 @@
    "speaker": "いぬ",
    "orig_len": 12,
    "jp": "はっはっはっ",
-   "en": "",
-   "status": "todo",
+   "en": "Pant, pant, pant!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2366,8 +2366,8 @@
    "speaker": "いぬ",
    "orig_len": 18,
    "jp": "わう、わうわうっ！",
-   "en": "",
-   "status": "todo",
+   "en": "Woof, woof-woof!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2380,8 +2380,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 20,
    "jp": "わー、待て、待てっ！",
-   "en": "",
-   "status": "todo",
+   "en": "Whoa, stay, stay!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2394,8 +2394,8 @@
    "speaker": "いぬ",
    "orig_len": 8,
    "jp": "わう……",
-   "en": "",
-   "status": "todo",
+   "en": "Arf...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2408,8 +2408,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 45,
    "jp": "よーし、いい子だ。\\nそれじゃあいくぞ？　お手！",
-   "en": "",
-   "status": "todo",
+   "en": "Good girl. All right, here we go. Shake!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2422,8 +2422,8 @@
    "speaker": "いぬ",
    "orig_len": 6,
    "jp": "わうっ",
-   "en": "",
-   "status": "todo",
+   "en": "Arf!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2436,8 +2436,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 10,
    "jp": "おかわり！",
-   "en": "",
-   "status": "todo",
+   "en": "Other paw!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2450,8 +2450,8 @@
    "speaker": "いぬ",
    "orig_len": 6,
    "jp": "わうっ",
-   "en": "",
-   "status": "todo",
+   "en": "Arf!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2464,8 +2464,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 8,
    "jp": "ワンは？",
-   "en": "",
-   "status": "todo",
+   "en": "How about a \"woof\"?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2478,8 +2478,8 @@
    "speaker": "いぬ",
    "orig_len": 8,
    "jp": "わんっ！",
-   "en": "",
-   "status": "todo",
+   "en": "Woof!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2492,8 +2492,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 51,
    "jp": "よーし、食っていいぞ。\\nお前の大好きなドッグフードだ",
-   "en": "",
-   "status": "todo",
+   "en": "All right, dig in! It's your favorite dog food.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2506,8 +2506,8 @@
    "speaker": "いぬ",
    "orig_len": 18,
    "jp": "わん、わんわんっ！",
-   "en": "",
-   "status": "todo",
+   "en": "Woof, woof-woof!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2520,8 +2520,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 94,
    "jp": "以前はドッグフード好きだったのに、\\n俺が食べさせなかったもんなあ……\\n思う存分食えて、嬉しいだろ",
-   "en": "",
-   "status": "todo",
+   "en": "You always loved dog food before, and\\nI never let you have any... Must feel\\ngreat to eat all you want now, huh?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2534,8 +2534,8 @@
    "speaker": "いぬ",
    "orig_len": 12,
    "jp": "わん、わんっ",
-   "en": "",
-   "status": "todo",
+   "en": "Woof, woof!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2548,8 +2548,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 41,
    "jp": "めし食ったら、\\n川原に一緒に散歩行こうな？",
-   "en": "",
-   "status": "todo",
+   "en": "Once you're done eating, let's go\\nfor a walk by the riverbank, okay?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2562,8 +2562,8 @@
    "speaker": "いぬ",
    "orig_len": 6,
    "jp": "わん！",
-   "en": "",
-   "status": "todo",
+   "en": "Woof!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2576,8 +2576,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 56,
    "jp": "見慣れたメイド服は\\nもう見ることはないけど……\\nよいしょっ",
-   "en": "",
-   "status": "todo",
+   "en": "I'll never see that familiar maid\\nuniform again, I guess... Hup.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2590,8 +2590,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 37,
    "jp": "今の生活も幸せだから、\\nこれでいいよな",
-   "en": "",
-   "status": "todo",
+   "en": "Our life right now is happy\\ntoo, so this is just fine, right?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2604,8 +2604,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 35,
    "jp": "これからもずっと一緒だぞ、\\nコロネ？",
-   "en": "",
-   "status": "todo",
+   "en": "We'll stay together forever\\nfrom now on, okay, Korone?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2618,8 +2618,8 @@
    "speaker": "いぬ",
    "orig_len": 8,
    "jp": "わんっ！",
-   "en": "",
-   "status": "todo",
+   "en": "Woof!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2632,8 +2632,8 @@
    "speaker": "ゴーレム",
    "orig_len": 50,
    "jp": "ぐぬぬぬぬ……\\nおれ、ま、まけない！\\nむおおおおっ！",
-   "en": "",
-   "status": "todo",
+   "en": "Grrgh... I... w-won't lose! Muoooh!!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2646,8 +2646,8 @@
    "speaker": "コロネ",
    "orig_len": 16,
    "jp": "ぐっ……きゃあっ",
-   "en": "",
-   "status": "todo",
+   "en": "Ugh... Kyaa!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2660,8 +2660,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 22,
    "jp": "コロネ！　大丈夫か！？",
-   "en": "",
-   "status": "todo",
+   "en": "Korone! Are you okay?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2674,8 +2674,8 @@
    "speaker": "コロネ",
    "orig_len": 53,
    "jp": "海夢……さん……っ！\\nわ、わたしの力では……とても……",
-   "en": "",
-   "status": "todo",
+   "en": "Kaimu...-san...! W-With my\\npower alone, I can't possibly...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2688,8 +2688,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 26,
    "jp": "諦めるな！　俺がついてる！",
-   "en": "",
-   "status": "todo",
+   "en": "Don't give up! I'm right here with you!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2702,8 +2702,8 @@
    "speaker": "コロネ",
    "orig_len": 4,
    "jp": "え？",
-   "en": "",
-   "status": "todo",
+   "en": "Huh?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2716,8 +2716,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 28,
    "jp": "魔界に……帰れええええっ！！",
-   "en": "",
-   "status": "todo",
+   "en": "Go baaaack... to the Demon Realm!!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2730,8 +2730,8 @@
    "speaker": "ゴーレム",
    "orig_len": 30,
    "jp": "な……なんだ、急に、力がっ！！",
-   "en": "",
-   "status": "todo",
+   "en": "Wh... What?! All of a sudden... such power!!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2744,8 +2744,8 @@
    "speaker": "ゴーレム",
    "orig_len": 22,
    "jp": "うわああああああっ！！",
-   "en": "",
-   "status": "todo",
+   "en": "Gwaaaaaaah!!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2758,8 +2758,8 @@
    "speaker": "コロネ",
    "orig_len": 18,
    "jp": "海夢さん、海夢さん",
-   "en": "",
-   "status": "todo",
+   "en": "Kaimu-san, Kaimu-san.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2772,8 +2772,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 6,
    "jp": "ん……",
-   "en": "",
-   "status": "todo",
+   "en": "Ngh...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2786,8 +2786,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 24,
    "jp": "あ……俺、気を失って……",
-   "en": "",
-   "status": "todo",
+   "en": "Oh... Did I pass out...?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2800,8 +2800,8 @@
    "speaker": "コロネ",
    "orig_len": 10,
    "jp": "そうですの",
-   "en": "",
-   "status": "todo",
+   "en": "Indeed you did.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2814,8 +2814,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 45,
    "jp": "俺をここまで運んできて\\nくれたのか……サンキュ",
-   "en": "",
-   "status": "todo",
+   "en": "You carried me all the way here? ...Thanks.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2828,8 +2828,8 @@
    "speaker": "コロネ",
    "orig_len": 43,
    "jp": "いえいえ、お気になさらずとも、\\n大丈夫ですの",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, not at all! Please don't\\ngive it a second thought.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2842,8 +2842,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 14,
    "jp": "ゲートは……？",
-   "en": "",
-   "status": "todo",
+   "en": "What about the gate...?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2856,8 +2856,8 @@
    "speaker": "コロネ",
    "orig_len": 72,
    "jp": "無事、閉じることができました。\\nゴーレムの進入も、\\n防ぐことができましたし",
-   "en": "",
-   "status": "todo",
+   "en": "I managed to close it safely,\\nand we stopped Golem from\\nbreaking through as well.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2870,8 +2870,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 22,
    "jp": "そうか……よかった……",
-   "en": "",
-   "status": "todo",
+   "en": "I see... Thank goodness...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2884,8 +2884,8 @@
    "speaker": "コロネ",
    "orig_len": 43,
    "jp": "すべては、海夢さん……\\nあなたのおかげですの",
-   "en": "",
-   "status": "todo",
+   "en": "It is all thanks to you, Kaimu-san.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2898,8 +2898,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 61,
    "jp": "どうして……俺、何もしてないぜ？\\nコロネを励ましたくらいで……",
-   "en": "",
-   "status": "todo",
+   "en": "Wait, why? I didn't even do anything\\nexcept cheer you on, Korone...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2912,8 +2912,8 @@
    "speaker": "コロネ",
    "orig_len": 66,
    "jp": "ご存知ないのですね……ふふ。\\nではそういうことにして\\nおきましょうか",
-   "en": "",
-   "status": "todo",
+   "en": "So you truly don't know... Hee-hee.\\nVery well, then let's leave it at that.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2926,8 +2926,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 64,
    "jp": "よく判らないけど……\\nまあ万時うまくいったなら、\\nよかった……ん？",
-   "en": "",
-   "status": "todo",
+   "en": "I don't really get it, but hey, if\\neverything worked out, then great... Hm?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2940,8 +2940,8 @@
    "speaker": "コロネ",
    "orig_len": 14,
    "jp": "どうしました？",
-   "en": "",
-   "status": "todo",
+   "en": "Is something the matter?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2954,8 +2954,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 45,
    "jp": "それならコロネは、\\nどうしてここにいるんだ！？",
-   "en": "",
-   "status": "todo",
+   "en": "Wait, then why are you still here, Korone?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2968,8 +2968,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 45,
    "jp": "ゲートが閉じたら、\\nおまえも帰るはずじゃあ……",
-   "en": "",
-   "status": "todo",
+   "en": "Once the gate closed, weren't\\nyou supposed to go back too...?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2982,8 +2982,8 @@
    "speaker": "コロネ",
    "orig_len": 59,
    "jp": "ふふっ、開いていたゲートは\\nすべて閉じてしまったのですが……",
-   "en": "",
-   "status": "todo",
+   "en": "Hee-hee, I did close all of the gates\\nthat had opened, yes, however...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2996,8 +2996,8 @@
    "speaker": "コロネ",
    "orig_len": 54,
    "jp": "内緒で一箇所だけ、\\n小さなゲートを\\n作っておいたんですの",
-   "en": "",
-   "status": "todo",
+   "en": "I secretly opened just one\\ntiny little gate in advance.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3010,8 +3010,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 4,
    "jp": "え？",
-   "en": "",
-   "status": "todo",
+   "en": "Huh?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3024,8 +3024,8 @@
    "speaker": "コロネ",
    "orig_len": 88,
    "jp": "わたしの魔界の自宅と、\\n海夢さんちのわたしの部屋をつなぐ\\n誰にも内緒のヘルゲート……ですわ",
-   "en": "",
-   "status": "todo",
+   "en": "It links my Demon Realm home and my\\nroom at your house, Kaimu-san--our own\\nHell Gate... completely secret, of course.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3038,8 +3038,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 10,
    "jp": "コロネ……",
-   "en": "",
-   "status": "todo",
+   "en": "Korone...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3052,8 +3052,8 @@
    "speaker": "生徒Ａ",
    "orig_len": 34,
    "jp": "コロネちゃーん、夏休みどうだった？",
-   "en": "",
-   "status": "todo",
+   "en": "Hey, Korone-chan! How was\\nyour summer vacation?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3066,8 +3066,8 @@
    "speaker": "生徒Ｂ",
    "orig_len": 34,
    "jp": "学校おわったら、一緒にお茶しない？",
-   "en": "",
-   "status": "todo",
+   "en": "Wanna grab some tea\\ntogether after school?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3080,8 +3080,8 @@
    "speaker": "コロネ",
    "orig_len": 14,
    "jp": "え、ええと……",
-   "en": "",
-   "status": "todo",
+   "en": "Um, well...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3094,8 +3094,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 20,
    "jp": "……相変らずの光景ね",
-   "en": "",
-   "status": "todo",
+   "en": "...Same old sight as ever.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3108,8 +3108,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 74,
    "jp": "まあ、転校してすぐに夏休みに\\n入ったから、結局転校生なのは\\n変わらないからな",
-   "en": "",
-   "status": "todo",
+   "en": "Well, summer started right after\\nshe transferred in, so she's still\\nbasically the new kid to them.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3122,8 +3122,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 88,
    "jp": "なんだか変な感じね。あたしたちは\\n見慣れてるから、全然転校生って\\nいう感じがしないんだけど",
-   "en": "",
-   "status": "todo",
+   "en": "Feels kinda weird, doesn't it? We're\\nso used to her that she doesn't\\nfeel like a transfer student at all.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3136,8 +3136,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 16,
    "jp": "そうだな……ん？",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah, true... Hm?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3150,8 +3150,8 @@
    "speaker": "コロネ",
    "orig_len": 8,
    "jp": "海夢さん",
-   "en": "",
-   "status": "todo",
+   "en": "Kaimu-san.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3164,8 +3164,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 22,
    "jp": "ん？　どうした、コロネ",
-   "en": "",
-   "status": "todo",
+   "en": "Hm? What's up, Korone?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3178,8 +3178,8 @@
    "speaker": "コロネ",
    "orig_len": 61,
    "jp": "海夢さん……改めましてわたしを、\\nあなたにお仕えさせてください",
-   "en": "",
-   "status": "todo",
+   "en": "Kaimu-san... Once more, I humbly ask\\nyou: please allow me to serve you.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3192,8 +3192,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 50,
    "jp": "なっ……！　\\nい、いきなり、\\nどうしたっていうの！？",
-   "en": "",
-   "status": "todo",
+   "en": "Wh--?! Wh-What's got\\ninto you all of a sudden?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3206,8 +3206,8 @@
    "speaker": "女子生徒Ａ",
    "orig_len": 43,
    "jp": "ええっ、これってもしかして……\\n愛の告白！？",
-   "en": "",
-   "status": "todo",
+   "en": "Whoa, wait--is this... a love confession?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3220,8 +3220,8 @@
    "speaker": "生徒Ｂ",
    "orig_len": 33,
    "jp": "コロネちゃん、\\n俺狙ってたのに……",
-   "en": "",
-   "status": "todo",
+   "en": "Aw man, and I had my eye\\non Korone-chan too...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3234,8 +3234,8 @@
    "speaker": "女子生徒Ａ",
    "orig_len": 41,
    "jp": "それにしても、\\n変わった告白のしかたよねー",
-   "en": "",
-   "status": "todo",
+   "en": "Still, that's a pretty unusual\\nway to confess, huh?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3248,8 +3248,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 35,
    "jp": "海夢……あんたこれ……\\nどうするの？",
-   "en": "",
-   "status": "todo",
+   "en": "Kaimu... What are you... gonna do about this?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3262,8 +3262,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 21,
    "jp": "ん？\\nああ……もちろん",
-   "en": "",
-   "status": "todo",
+   "en": "Hm? Yeah... of course.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3276,8 +3276,8 @@
    "speaker": "コロネ",
    "orig_len": 6,
    "jp": "あ……",
-   "en": "",
-   "status": "todo",
+   "en": "Oh...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3290,8 +3290,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 35,
    "jp": "じゃあこれから、\\nよろしくな、コロネ",
-   "en": "",
-   "status": "todo",
+   "en": "I'll be counting on you from now on, Korone.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3304,8 +3304,8 @@
    "speaker": "コロネ",
    "orig_len": 26,
    "jp": "きゃーっ！　嬉しいですわ！",
-   "en": "",
-   "status": "todo",
+   "en": "Kyaa! I'm ever so happy!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3318,8 +3318,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 6,
    "jp": "わっ！",
-   "en": "",
-   "status": "todo",
+   "en": "Whoa!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3332,8 +3332,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 24,
    "jp": "わわっ、ちょっと、待て！",
-   "en": "",
-   "status": "todo",
+   "en": "W-Whoa, hey, hold on!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3346,8 +3346,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 43,
    "jp": "あはは、くすぐったい！\\nくすぐったいってば！",
-   "en": "",
-   "status": "todo",
+   "en": "Ahaha, that tickles! Hey, that really tickles!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3360,8 +3360,8 @@
    "speaker": "女子生徒Ａ",
    "orig_len": 37,
    "jp": "きゃーっ！\\nコロネちゃんったら、大胆！",
-   "en": "",
-   "status": "todo",
+   "en": "Kyaa! Korone-chan, you're so bold!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3374,8 +3374,8 @@
    "speaker": "生徒Ａ",
    "orig_len": 39,
    "jp": "川浦も、照れないで、\\n堂々としたもんだな",
-   "en": "",
-   "status": "todo",
+   "en": "Look at Kawaura, taking it like\\na champ, not even blushing!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3388,8 +3388,8 @@
    "speaker": "生徒Ｂ",
    "orig_len": 37,
    "jp": "これでクラス公認カップルの\\n誕生だな！",
-   "en": "",
-   "status": "todo",
+   "en": "And just like that, our\\nclass-approved couple is born!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3402,8 +3402,8 @@
    "speaker": "生徒Ａ",
    "orig_len": 33,
    "jp": "新たなカップル誕生、\\nばんざーい！",
-   "en": "",
-   "status": "todo",
+   "en": "Hooray for the brand-new couple!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3416,8 +3416,8 @@
    "speaker": "女子生徒Ａ",
    "orig_len": 22,
    "jp": "ふたりとも、お幸せに！",
-   "en": "",
-   "status": "todo",
+   "en": "Wishing you two all the happiness!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3430,8 +3430,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 58,
    "jp": "ちょ、ちょ、ちょっと！\\nな、なにそんなに\\nくっついてるのよ！",
-   "en": "",
-   "status": "todo",
+   "en": "H-H-Hey, hold it! Wh-Why are you\\ntwo clinging together like that?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3444,8 +3444,8 @@
    "speaker": "生徒Ｂ",
    "orig_len": 55,
    "jp": "あれ、鈴木さんどうしたの？\\nカップル誕生、嬉しくないの？",
-   "en": "",
-   "status": "todo",
+   "en": "Huh, what's wrong, Suzuki-san?\\nAren't you happy for the new couple?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3458,8 +3458,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 86,
    "jp": "そ、そりゃ、嬉しいわよ。\\nやっと海夢にも春がきたなって……\\nでも、いくらなんでもブツブツ",
-   "en": "",
-   "status": "todo",
+   "en": "O-Of course I'm happy! Good for\\nKaimu finally finding love... Still,\\nthere's a limit to... mumble, mumble...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3472,8 +3472,8 @@
    "speaker": "コロネ",
    "orig_len": 56,
    "jp": "ふふふっ、これからも、\\nよろしくお願いしますね、\\n海夢さん",
-   "en": "",
-   "status": "todo",
+   "en": "Hee-hee-hee, I look forward to being\\nwith you from now on, Kaimu-san.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3486,8 +3486,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 6,
    "jp": "ああ！",
-   "en": "",
-   "status": "todo",
+   "en": "You bet!",
+   "status": "done",
    "notes": ""
   }
  ]

@@ -14,8 +14,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 16,
    "jp": "ちょっと、海夢！",
-   "en": "",
-   "status": "todo",
+   "en": "Hey, Kaimu!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -28,8 +28,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 4,
    "jp": "ん？",
-   "en": "",
-   "status": "todo",
+   "en": "Hm?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,8 +42,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 18,
    "jp": "はあっ、はあっ……",
-   "en": "",
-   "status": "todo",
+   "en": "Hah... hah...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -56,8 +56,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 33,
    "jp": "どうしたんだ？\\nそんなに慌てて……",
-   "en": "",
-   "status": "todo",
+   "en": "What's up? Why're you in such a rush...?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -70,8 +70,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 37,
    "jp": "『どうしたんだ？』\\nじゃないでしょ！？",
-   "en": "",
-   "status": "todo",
+   "en": "Don't give me \"What's up?\"!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -84,8 +84,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 78,
    "jp": "せっかくあたしが、あんたの\\n補習に付き合ってあげようと思って\\n学校で待ってたのに",
-   "en": "",
-   "status": "todo",
+   "en": "I went out of my way to wait at school\\nto keep you company for remedial classes,",
+   "status": "done",
    "notes": ""
   },
   {
@@ -98,8 +98,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 62,
    "jp": "自分の補習が終わったら\\nとっとと帰っちゃうって\\nどういうこと！？",
-   "en": "",
-   "status": "todo",
+   "en": "and the second your class ends,\\nyou just ditch me and walk straight\\nhome?! What's the big idea?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -112,8 +112,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 72,
    "jp": "『どういうこと！？』\\nって言われてもなあ……\\n別に約束してたわけじゃないし",
-   "en": "",
-   "status": "todo",
+   "en": "Even if you ask \"What's the big idea?!\"...\\nIt's not like we made plans or anything.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,8 +126,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 45,
    "jp": "約束してなくても\\nそういうのはちゃんと察知して",
-   "en": "",
-   "status": "todo",
+   "en": "Even without plans, you're\\nsupposed to pick up on that stuff,",
+   "status": "done",
    "notes": ""
   },
   {
@@ -140,8 +140,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 51,
    "jp": "『待っててくれてありがとう』\\nくらい言うのが筋でしょ",
-   "en": "",
-   "status": "todo",
+   "en": "and at least say \"Thanks for waiting\\nfor me\"! That's basic courtesy!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 20,
    "jp": "そういうもんなのか？",
-   "en": "",
-   "status": "todo",
+   "en": "Is that how it works?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -168,8 +168,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 28,
    "jp": "そうよ。男として当然の義務よ",
-   "en": "",
-   "status": "todo",
+   "en": "Yes! It's your basic duty as a guy!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -182,8 +182,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 54,
    "jp": "はいはい。\\nわざわざ暑いのに待っててくれて\\nサンキュなー",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah, yeah. Thanks for waiting\\naround in this heat, appreciate it.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -196,8 +196,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 56,
    "jp": "むっ……なんだか\\nすごくテキトーにあしらわれた\\n気がするわ",
-   "en": "",
-   "status": "todo",
+   "en": "Hmph... I feel like I'm being brushed\\noff super half-heartedly here.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -210,8 +210,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 86,
    "jp": "なんだよ。お礼を言えって\\n言われたからちゃんと言ったのに\\nそれでも文句言われるのかよ……",
-   "en": "",
-   "status": "todo",
+   "en": "Come on! You told me to thank\\nyou, I thanked you, and\\nyou're STILL complaining...?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -224,8 +224,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 45,
    "jp": "そんなこと言うなら\\n今言ったお礼、取り消すぞ？",
-   "en": "",
-   "status": "todo",
+   "en": "Keep talking like that and I'll take\\nback that thank-you, y'know.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -238,8 +238,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 31,
    "jp": "ま、待った待った、\\nそれはなし！",
-   "en": "",
-   "status": "todo",
+   "en": "W-Wait, wait, no take-backs!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -252,8 +252,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 47,
    "jp": "なら、いいじゃないか。\\nお迎えサンキュってことで",
-   "en": "",
-   "status": "todo",
+   "en": "Then we're good, right? So anyway,\\nthanks for coming to meet me.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -266,8 +266,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 2,
    "jp": "！",
-   "en": "",
-   "status": "todo",
+   "en": "!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -280,8 +280,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 55,
    "jp": "……さ、最初から素直に、\\nそう言ってくれればいいのよ……",
-   "en": "",
-   "status": "todo",
+   "en": "...Y-You should've just said\\nthat honestly from the start...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -294,8 +294,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 74,
    "jp": "ま、今日のところは\\nそれで許してあげるわ。\\n今度はちゃんとフォローするのよ！",
-   "en": "",
-   "status": "todo",
+   "en": "Well, I'll let you off the hook today. Next\\ntime, make sure you handle it properly!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -308,8 +308,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 8,
    "jp": "はいはい",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah, yeah.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -322,8 +322,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 86,
    "jp": "そんなコト言われても、こっちは\\n頼んでないし、待っててもらって\\n喜んでるわけでもないから",
-   "en": "",
-   "status": "todo",
+   "en": "Even if you say that, I never\\nasked you to wait, and it's not\\nlike I was thrilled about it either,",
+   "status": "done",
    "notes": ""
   },
   {
@@ -336,8 +336,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 26,
    "jp": "お礼なんて言う義理はないぞ",
-   "en": "",
-   "status": "todo",
+   "en": "so I don't owe you any thank-you.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -350,8 +350,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 39,
    "jp": "むっ、海夢ってばホント\\n可愛くないわねえ",
-   "en": "",
-   "status": "todo",
+   "en": "Hmph, you really aren't cute at all, Kaimu.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -364,8 +364,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 56,
    "jp": "っていうか、そういうの\\n『親切の押し売り』\\nっていうんだぞ",
-   "en": "",
-   "status": "todo",
+   "en": "Besides, there's a name for that, you\\nknow: \"pushing unwanted kindness.\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -378,8 +378,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 8,
    "jp": "むう……",
-   "en": "",
-   "status": "todo",
+   "en": "Mmmgh...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -392,8 +392,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 94,
    "jp": "自分がしてあげたいことをするん\\nじゃなくて相手がしてほしいことを\\nするのが親切なんじゃないのか？",
-   "en": "",
-   "status": "todo",
+   "en": "Isn't real kindness doing what the\\nother person actually wants, not\\njust whatever you feel like doing?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -406,8 +406,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 31,
    "jp": "う……\\nそ、それはそうだけどっ！",
-   "en": "",
-   "status": "todo",
+   "en": "Urk... W-Well, maybe so, but...!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -420,8 +420,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 47,
    "jp": "それをうまいことフォローするのが\\n幼馴染でしょっ",
-   "en": "",
-   "status": "todo",
+   "en": "Playing along smoothly is what a\\nchildhood friend is supposed to do!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -434,8 +434,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 26,
    "jp": "まったく、無茶言うなあ……",
-   "en": "",
-   "status": "todo",
+   "en": "Man, talk about unreasonable...",
+   "status": "done",
    "notes": ""
   }
  ]

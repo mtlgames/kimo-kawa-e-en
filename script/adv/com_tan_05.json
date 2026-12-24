@@ -14,8 +14,8 @@
    "speaker": "サリエル",
    "orig_len": 50,
    "jp": "海夢。\\n私から誕生日のプレゼントが\\nあるのですが……",
-   "en": "",
-   "status": "todo",
+   "en": "Kaimu. I have a birthday\\npresent for you as well...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -28,8 +28,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 12,
    "jp": "え、本当か？",
-   "en": "",
-   "status": "todo",
+   "en": "Huh, really?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,8 +42,8 @@
    "speaker": "サリエル",
    "orig_len": 39,
    "jp": "よかったら、\\n受け取ってもらえませんか？",
-   "en": "",
-   "status": "todo",
+   "en": "If it pleases you, would you accept it?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -56,8 +56,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 48,
    "jp": "もちろんだよ。\\nサンキュな。\\n中身、見てもいいか？",
-   "en": "",
-   "status": "todo",
+   "en": "Of course! Thanks a lot.\\nMind if I take a look inside?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -70,8 +70,8 @@
    "speaker": "サリエル",
    "orig_len": 12,
    "jp": "もちろんです",
-   "en": "",
-   "status": "todo",
+   "en": "By all means.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -84,8 +84,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 12,
    "jp": "どれどれ……",
-   "en": "",
-   "status": "todo",
+   "en": "Let's see here...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -98,8 +98,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 58,
    "jp": "何か茶色い小瓶が入ってるぞ。\\n中身はなんだ？　\\nジュースか？",
-   "en": "",
-   "status": "todo",
+   "en": "There's some kinda little brown\\nbottle in here. What's in it? Juice?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -112,8 +112,8 @@
    "speaker": "サリエル",
    "orig_len": 10,
    "jp": "精力剤です",
-   "en": "",
-   "status": "todo",
+   "en": "It is a virility tonic.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,8 +126,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 10,
    "jp": "ぶはっ！！",
-   "en": "",
-   "status": "todo",
+   "en": "Pffft!!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -140,8 +140,8 @@
    "speaker": "サリエル",
    "orig_len": 49,
    "jp": "なんでしたら、今晩、\\nお試しくださってもいいですよ",
-   "en": "",
-   "status": "todo",
+   "en": "If you would like, you are\\nwelcome to try it out tonight.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 14,
    "jp": "いや、あの……",
-   "en": "",
-   "status": "todo",
+   "en": "Uh, well, I mean...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -168,8 +168,8 @@
    "speaker": "サリエル",
    "orig_len": 37,
    "jp": "あ、大丈夫です。\\nちゃんと合法ですから",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, do not worry. It is completely legal.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -182,8 +182,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 37,
    "jp": "そういう問題じゃないと\\n思うんだが……",
-   "en": "",
-   "status": "todo",
+   "en": "I don't think that's the issue here...",
+   "status": "done",
    "notes": ""
   }
  ]

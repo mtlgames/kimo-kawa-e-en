@@ -14,8 +14,8 @@
    "speaker": "ドリス",
    "orig_len": 32,
    "jp": "アア、コレナンカスゴクキレイダワ",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, this one is ever so lovely.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -28,8 +28,8 @@
    "speaker": "ドリス",
    "orig_len": 53,
    "jp": "ン～、デモコッチノモ捨テガタイシ\\n……ドウシヨウカシラ",
-   "en": "",
-   "status": "todo",
+   "en": "Hmm... yet this one is hard to pass\\nup as well... Whatever shall I do?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,8 +42,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 30,
    "jp": "何を見てるんだ？　通販雑誌か？",
-   "en": "",
-   "status": "todo",
+   "en": "What are you looking at?\\nA mail-order catalog?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -56,8 +56,8 @@
    "speaker": "ドリス",
    "orig_len": 51,
    "jp": "エエ、次ハドレヲ着用シヨウカ、\\nチョット悩ンデテ……",
-   "en": "",
-   "status": "todo",
+   "en": "Yes, I am having a bit of trouble\\ndeciding which one to wear next...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -70,8 +70,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 47,
    "jp": "へえ。そうなんだ。俺でよければ\\n相談に乗ろうか？",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, yeah? If you want, I can help you pick.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -84,8 +84,8 @@
    "speaker": "ドリス",
    "orig_len": 20,
    "jp": "エ？　イインデスカ？",
-   "en": "",
-   "status": "todo",
+   "en": "Oh? Would you truly?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -98,8 +98,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 76,
    "jp": "まあ参考意見ぐらいにしか\\nならんけどな。第三者からの\\n意見も大事だと思うからさ",
-   "en": "",
-   "status": "todo",
+   "en": "Well, it's just one opinion, though getting an\\noutside perspective can be pretty helpful.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -112,8 +112,8 @@
    "speaker": "ドリス",
    "orig_len": 22,
    "jp": "アリガトウゴザイマス！",
-   "en": "",
-   "status": "todo",
+   "en": "Thank you very much!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,8 +126,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 37,
    "jp": "……で、\\nどれを買おうか悩んでるんだ？",
-   "en": "",
-   "status": "todo",
+   "en": "...So, which ones are you torn between?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -140,8 +140,8 @@
    "speaker": "ドリス",
    "orig_len": 28,
    "jp": "エット……コレト、コレト……",
-   "en": "",
-   "status": "todo",
+   "en": "Let me see... This one, and this one...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 22,
    "jp": "……って、目、目玉！？",
-   "en": "",
-   "status": "todo",
+   "en": "...Wait, e-eyeballs?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -168,8 +168,8 @@
    "speaker": "ドリス",
    "orig_len": 57,
    "jp": "ハイ、目ノ色ヲチョット変エテ\\nミヨウカナト、思イマシテ……",
-   "en": "",
-   "status": "todo",
+   "en": "Yes, I was thinking of changing\\nmy eye color a little...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -182,8 +182,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 16,
    "jp": "あ、そ、そう……",
-   "en": "",
-   "status": "todo",
+   "en": "O-Oh, I see...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -196,8 +196,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 90,
    "jp": "人形の目とはいえ、眼球がいっぱい\\n並んでる写真ってのは、やっぱり\\nどこかグロテスクだよな……",
-   "en": "",
-   "status": "todo",
+   "en": "Even if they're doll eyes, a\\npage full of eyeballs lined up\\nin rows is still kinda grotesque...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -210,8 +210,8 @@
    "speaker": "ドリス",
    "orig_len": 59,
    "jp": "ココハヤッパリ無難ナ青カ茶カナア\\nトハ思ッテタリスルンデスガ",
-   "en": "",
-   "status": "todo",
+   "en": "I was thinking a safe choice like blue\\nor brown would be best, however...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -224,8 +224,8 @@
    "speaker": "ドリス",
    "orig_len": 37,
    "jp": "コノ辺ノ赤イ目も、\\n素敵ナンデスヨネ～",
-   "en": "",
-   "status": "todo",
+   "en": "These red eyes here\\nare quite lovely as well~",
+   "status": "done",
    "notes": ""
   },
   {
@@ -238,8 +238,8 @@
    "speaker": "ドリス",
    "orig_len": 28,
    "jp": "海夢サンハ、ドウ思イマスカ？",
-   "en": "",
-   "status": "todo",
+   "en": "What do you think, Kaimu-san?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -252,8 +252,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 18,
    "jp": "お、俺？　俺は……",
-   "en": "",
-   "status": "todo",
+   "en": "M-Me? Well, I...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -265,8 +265,8 @@
    "choice_count": 3,
    "orig_len": 69,
    "jp": "【どれがいいかな……】\\n無難な色がいい\\n冒険してみたら？\\nどっちでもいい",
-   "en": "",
-   "status": "todo",
+   "en": "[Which one's best...?]\\nGo with a safe color\\nWhy not be adventurous?\\nEither one is fine",
+   "status": "done",
    "notes": ""
   },
   {
@@ -279,8 +279,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 45,
    "jp": "やっぱり、ここは無難な色で\\nいいんじゃないか？",
-   "en": "",
-   "status": "todo",
+   "en": "I think going with a safe\\ncolor is probably best.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -293,8 +293,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 59,
    "jp": "んで、今使ってる目が青いから、\\n茶色のほうを使ってみるとかさ",
-   "en": "",
-   "status": "todo",
+   "en": "And since your eyes are blue right\\nnow, maybe try going with brown.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -307,8 +307,8 @@
    "speaker": "ドリス",
    "orig_len": 59,
    "jp": "ソウデスネ。気分ニヨッテ気軽ニ\\nツケラレル色ガ、ヨサソウカナ",
-   "en": "",
-   "status": "todo",
+   "en": "Indeed. A color I can casually wear\\ndepending on my mood might be nice.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -321,8 +321,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 8,
    "jp": "そうだね",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah, right?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -335,8 +335,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 78,
    "jp": "どうせだったら、普段使わない色を\\n買ってみて、冒険してみても\\nいいんじゃないか？",
-   "en": "",
-   "status": "todo",
+   "en": "If you're buying new ones anyway,\\nwhy not be adventurous and try\\na color you don't normally wear?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -349,8 +349,8 @@
    "speaker": "ドリス",
    "orig_len": 10,
    "jp": "ソウデスネ",
-   "en": "",
-   "status": "todo",
+   "en": "Indeed.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -363,8 +363,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 57,
    "jp": "さっき言ってたこの赤でもいいし、\\n思い切って違う色でも……",
-   "en": "",
-   "status": "todo",
+   "en": "That red you mentioned would be cool,\\nor even a totally different color...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -377,8 +377,8 @@
    "speaker": "ドリス",
    "orig_len": 92,
    "jp": "ソウデスネ。セッカク予備デ持ツン\\nダッタラ、印象ガガラット変ワッタ\\nホウガ、オモシロイデスヨネ",
-   "en": "",
-   "status": "todo",
+   "en": "Indeed. If I am going to keep spares,\\nhaving a color that completely\\nchanges my look would be fun.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -391,8 +391,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 4,
    "jp": "ああ",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -405,8 +405,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 92,
    "jp": "別に、どっちでもいいと思うぞ。\\nドリスが身につけるものなんだ\\nから、ドリスの好きな方を買ったら",
-   "en": "",
-   "status": "todo",
+   "en": "Honestly, either one is fine. You're\\nthe one wearing them, Doris,\\nso just buy whichever you like.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -419,8 +419,8 @@
    "speaker": "ドリス",
    "orig_len": 61,
    "jp": "……モウ！　ソレジャア海夢サンニ\\n相談シタ意味ガナイジャナイノ",
-   "en": "",
-   "status": "todo",
+   "en": "...Honestly! That defeats the entire purpose\\nof asking for your advice, Kaimu-san.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -433,8 +433,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 20,
    "jp": "そうか？　うーん……",
-   "en": "",
-   "status": "todo",
+   "en": "Does it? Hmm...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -447,8 +447,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 88,
    "jp": "しかし、結構自由に目の色って変え\\nられるもんなんだな。人間で言う\\nカラコンみたいなものかな",
-   "en": "",
-   "status": "todo",
+   "en": "Still, it's wild how freely you\\ncan swap eye colors. Kinda like\\ncolored contacts for humans.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -461,8 +461,8 @@
    "speaker": "ドリス",
    "orig_len": 60,
    "jp": "エエ。種類モ豊富ナノデ、\\n見テイテトテモ楽シイデス。\\nデモ……",
-   "en": "",
-   "status": "todo",
+   "en": "Yes. There is such a wide\\nvariety that simply browsing\\nis quite enjoyable. However...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -475,8 +475,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 6,
    "jp": "でも？",
-   "en": "",
-   "status": "todo",
+   "en": "However?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -489,8 +489,8 @@
    "speaker": "ドリス",
    "orig_len": 82,
    "jp": "ヤッパリ、生ノ目ガ一番魅力的\\nデスネ。今度、海夢サントオ目目ノ\\n交換ヲシテミタイデス",
-   "en": "",
-   "status": "todo",
+   "en": "Living eyes are truly the most\\ncharming of all. Sometime, I would love\\nto trade eyes with you, Kaimu-san.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -503,8 +503,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 30,
    "jp": "え！？　あ、い、いや、その……",
-   "en": "",
-   "status": "todo",
+   "en": "Huh?! Uh, n-no, um...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -517,8 +517,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 84,
    "jp": "お、俺はやっぱり、ドリスには、\\n今使ってる目の色が、一番、\\n似合ってると思うな。ははは",
-   "en": "",
-   "status": "todo",
+   "en": "I-I really think the eye color you have\\nright now suits you best, Doris! Hahaha...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -531,8 +531,8 @@
    "speaker": "ドリス",
    "orig_len": 12,
    "jp": "ソウデスカ？",
-   "en": "",
-   "status": "todo",
+   "en": "Do you think so?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -545,8 +545,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 53,
    "jp": "ああ！　それかもっと別の、\\n緑とかもいいんじゃないか？",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah! Or maybe another color,\\nlike green, would look great too!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -559,8 +559,8 @@
    "speaker": "ドリス",
    "orig_len": 51,
    "jp": "アア、ソウデスネ。緑モチョット、\\n興味アルンデスヨネ",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, indeed. I have been somewhat\\ninterested in green as well.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -573,8 +573,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 10,
    "jp": "うんうん！",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah, yeah!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -587,8 +587,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 76,
    "jp": "ほっ……話がそれてよかった。\\n俺の目の交換なんてされたら、\\nどうなることか……",
-   "en": "",
-   "status": "todo",
+   "en": "Phew... Glad I changed the subject.\\nWhat would've happened if she\\nactually swapped my eyes...?",
+   "status": "done",
    "notes": ""
   }
  ]

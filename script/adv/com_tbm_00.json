@@ -14,8 +14,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 55,
    "jp": "たまにはテレビでもつけるか。\\nいい番組やってないかな……",
-   "en": "",
-   "status": "todo",
+   "en": "Guess I'll turn on the TV for once.\\nWonder if anything good's on...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -28,8 +28,8 @@
    "speaker": "アナウンサー",
    "orig_len": 76,
    "jp": "次のニュースです。昨日から、\\n風間町で七夕祭りが始まり、\\n町をにぎわせています",
-   "en": "",
-   "status": "todo",
+   "en": "Next in the news: Kazama Town's\\nTanabata Festival kicked off yesterday,\\nfilling the streets with lively crowds.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,8 +42,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 39,
    "jp": "ああ、そういえば、\\n七夕祭りの時期だっけ",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, right, it's already time\\nfor the Tanabata Festival.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -56,8 +56,8 @@
    "speaker": "アナウンサー",
    "orig_len": 57,
    "jp": "祭りは本日最終日を迎え、\\n最大の盛り上がりを見せる模様です",
-   "en": "",
-   "status": "todo",
+   "en": "Today is the final day of the festival, and\\nexcitement is expected to reach its peak.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -70,8 +70,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 84,
    "jp": "ああ、今日が最終日なのか。\\n最近はあんまり外出してないから、\\n誰か誘って一緒に行くかな",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, today's the last day? I haven't\\ngone out much lately, so maybe I\\nshould invite someone to go with me.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -83,8 +83,8 @@
    "choice_count": 2,
    "orig_len": 44,
    "jp": "【誰を誘うかな…】\\nまろんを誘う\\nドリスを誘う",
-   "en": "",
-   "status": "todo",
+   "en": "[Who should I invite...]\\nInvite Maron\\nInvite Doris",
+   "status": "done",
    "notes": ""
   }
  ]

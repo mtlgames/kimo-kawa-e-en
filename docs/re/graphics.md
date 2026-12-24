@@ -118,7 +118,7 @@ Survey method (**verified**, 100% coverage):
 | 78 | `adv/screen/adv_cg_47` | BG (`NCGR/NSCR`) | `きゃはははははっ！たのしーっ！` | Aira speech-bubble CG |
 | 79 | `adv/screen/adv_cg_48` | BG (`NCGR/NSCR`) | `あたしの傍から…離れて、いかないで` | Aira speech-bubble CG |
 | 80 | `adv/screen/adv_cg_60` | BG (`NCGR/NSCR`) | `芽衣戸コロネ` (on classroom chalkboard) | Korone transfer-student intro CG |
-| 81 | `adv/screen/adv_bg_43` | BG (`NCGR/NSCR`) | `海夢へ！ 朝ごはん 目玉焼き 作っておいたから チンして食べてね 母より` | Mom's handwritten breakfast note on table |
+| 81 | `adv/screen/adv_bg_43` | BG (`NCGR/NSCR`) | `海夢へ！ おはー 目玉焼き 作っておいたから チンして食べてね♥ はにぃより` | Honey's handwritten breakfast note on table |
 
 *(Note: `extra/cell/extra_cg_thm02..05` contain tiny ~32×24 px gallery thumbnails of `adv_cg_31..48`; their speech bubbles are unreadable pixel specks at thumbnail scale and do not need separate redrawing unless desired.)*
 

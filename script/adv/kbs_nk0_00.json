@@ -14,8 +14,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 32,
    "jp": "……ん？　なんだか、物音がするぞ",
-   "en": "",
-   "status": "todo",
+   "en": "...Hm? Is that a noise I hear?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -28,8 +28,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 43,
    "jp": "……なんだ？\\nちょっと、様子を見に行くか……",
-   "en": "",
-   "status": "todo",
+   "en": "...What is it? Better go check it out...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,8 +42,8 @@
    "speaker": "コロネ",
    "orig_len": 22,
    "jp": "そわそわ、そわそわ……",
-   "en": "",
-   "status": "todo",
+   "en": "Fidget, fidget...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -56,8 +56,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 28,
    "jp": "あ、コロネ……どうしたんだ？",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, Korone... What's wrong?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -70,8 +70,8 @@
    "speaker": "コロネ",
    "orig_len": 12,
    "jp": "あ、海夢さん",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, Kaimu-san.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -84,8 +84,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 59,
    "jp": "何をそんなにあっちへいったり、\\nこっちへいったりしてるんだ？",
-   "en": "",
-   "status": "todo",
+   "en": "Why are you pacing back\\nand forth like that?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -98,8 +98,8 @@
    "speaker": "コロネ",
    "orig_len": 41,
    "jp": "あ、あの、ちょっと、\\nノドが渇きまして……",
-   "en": "",
-   "status": "todo",
+   "en": "U-Um, well, I got a bit thirsty, you see...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -112,8 +112,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 52,
    "jp": "ノドが渇いたなら、\\n冷蔵庫に冷えた麦茶が\\n入ってるけど",
-   "en": "",
-   "status": "todo",
+   "en": "If you're thirsty, there's\\ncold barley tea in the fridge.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,8 +126,8 @@
    "speaker": "コロネ",
    "orig_len": 70,
    "jp": "あ、ああ、そうでした。\\nありがとうございます。\\nさ、冷蔵庫、冷蔵庫……と",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, r-right, of course! Thank you very\\nmuch. Now then, the fridge, the fridge...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -140,8 +140,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 18,
    "jp": "……眠れないのか？",
-   "en": "",
-   "status": "todo",
+   "en": "...Can't sleep?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "コロネ",
    "orig_len": 4,
    "jp": "え？",
-   "en": "",
-   "status": "todo",
+   "en": "Oh?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -168,8 +168,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 62,
    "jp": "ノドが渇いたくらいじゃ、\\nそんなにうろうろそわそわ\\nしないだろ？",
-   "en": "",
-   "status": "todo",
+   "en": "Nobody paces around that restlessly\\njust because they're thirsty, right?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -182,8 +182,8 @@
    "speaker": "コロネ",
    "orig_len": 72,
    "jp": "あ……ええ、実は。\\nなんだか気持ちが高ぶってしまって\\n……すみませんですの",
-   "en": "",
-   "status": "todo",
+   "en": "Ah... yes, to tell the truth, my mind's\\na bit too keyed up... I'm ever so sorry.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -196,8 +196,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 90,
    "jp": "まあ、自分の家とはまた勝手が\\n違うだろうからな……コロネが\\n寝るまで、俺が寝かせつけてやるよ",
-   "en": "",
-   "status": "todo",
+   "en": "Well, it's different from your own\\nhome, after all... Tell you what, I'll stay\\nand help you get to sleep, Korone.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -210,8 +210,8 @@
    "speaker": "コロネ",
    "orig_len": 20,
    "jp": "え？　いいんですの？",
-   "en": "",
-   "status": "todo",
+   "en": "Oh? Would you really?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -224,8 +224,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 84,
    "jp": "コロネもゲートの管理とか大変そう\\nだしな。休む時間はしっかり\\n休んでおいたほうがいいし",
-   "en": "",
-   "status": "todo",
+   "en": "You've got your hands full watching\\nover the gate too, Korone. You ought\\nto get proper rest when you can.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -238,8 +238,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 37,
    "jp": "じゃ、その麦茶飲んだら\\n上にあがろうな",
-   "en": "",
-   "status": "todo",
+   "en": "All right, once you finish that\\nbarley tea, let's head upstairs.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -252,8 +252,8 @@
    "speaker": "コロネ",
    "orig_len": 4,
    "jp": "はい",
-   "en": "",
-   "status": "todo",
+   "en": "Yes.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -266,8 +266,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 28,
    "jp": "ほら、コロネはベッドに入って",
-   "en": "",
-   "status": "todo",
+   "en": "Go on, get into bed, Korone.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -280,8 +280,8 @@
    "speaker": "コロネ",
    "orig_len": 14,
    "jp": "はい、ですの♪",
-   "en": "",
-   "status": "todo",
+   "en": "Yes, right away♪",
+   "status": "done",
    "notes": ""
   },
   {
@@ -294,8 +294,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 59,
    "jp": "さて……ああは言ったものの、\\nどうやって寝かせつけるかな……",
-   "en": "",
-   "status": "todo",
+   "en": "Okay... I offered to do this, sure, but\\nhow exactly do I put her to sleep...?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -308,8 +308,8 @@
    "speaker": "コロネ",
    "orig_len": 18,
    "jp": "ふんふふんふ～ん♪",
-   "en": "",
-   "status": "todo",
+   "en": "Hmm-hm-hmmm~♪",
+   "status": "done",
    "notes": ""
   },
   {
@@ -322,8 +322,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 37,
    "jp": "嬉しそうに鼻歌なんか\\n歌っちゃって……",
-   "en": "",
-   "status": "todo",
+   "en": "Look at her, happily humming away...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -336,8 +336,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 66,
    "jp": "しかし、コロネって、\\n本当に人間そっくりだよな。\\n目とか、口とか……",
-   "en": "",
-   "status": "todo",
+   "en": "Still, Korone really does look just\\nlike a human. Her eyes, her mouth...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -350,8 +350,8 @@
    "speaker": "コロネ",
    "orig_len": 14,
    "jp": "ふんふふ～ん♪",
-   "en": "",
-   "status": "todo",
+   "en": "Hmm-hmmm~♪",
+   "status": "done",
    "notes": ""
   },
   {
@@ -364,8 +364,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 14,
    "jp": "……む、胸とか",
-   "en": "",
-   "status": "todo",
+   "en": "...H-Her chest...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -378,8 +378,8 @@
    "speaker": "コロネ",
    "orig_len": 57,
    "jp": "……うん？　どうしたんですの、\\n海夢さん。顔が真っ赤ですの",
-   "en": "",
-   "status": "todo",
+   "en": "...Hm? What is the matter,\\nKaimu-san? Your face is bright red.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -392,8 +392,8 @@
    "speaker": "コロネ",
    "orig_len": 26,
    "jp": "もしやお熱があるのでは……",
-   "en": "",
-   "status": "todo",
+   "en": "Could it be that you have a fever...?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -406,8 +406,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 80,
    "jp": "わっ、わわっ……！？　\\n大丈夫だよ！　そんなに接近して\\n額に手を当ててこなくても！",
-   "en": "",
-   "status": "todo",
+   "en": "Wh-Whoa, whoa...?! I'm fine! You don't have\\nto lean in that close to check my forehead!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -420,8 +420,8 @@
    "speaker": "コロネ",
    "orig_len": 20,
    "jp": "……？　そうですか？",
-   "en": "",
-   "status": "todo",
+   "en": "...? Is that so?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -434,8 +434,8 @@
    "speaker": "コロネ",
    "orig_len": 26,
    "jp": "それならいいんですけど……",
-   "en": "",
-   "status": "todo",
+   "en": "Well, if you say so...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -448,8 +448,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 60,
    "jp": "ふぅー……いかんいかん。\\nなに意識しちゃってるんだよ、\\n俺……",
-   "en": "",
-   "status": "todo",
+   "en": "Phew... No, no, get a grip! What am\\nI getting all worked up over...?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -462,8 +462,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 41,
    "jp": "確かにコロネは女の子だけど、\\n犬なんだぞ！",
-   "en": "",
-   "status": "todo",
+   "en": "Sure, Korone's a girl, but she's a dog!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -476,8 +476,8 @@
    "speaker": "コロネ",
    "orig_len": 16,
    "jp": "あの……海夢さん",
-   "en": "",
-   "status": "todo",
+   "en": "Um... Kaimu-san.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -490,8 +490,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 10,
    "jp": "う、うん？",
-   "en": "",
-   "status": "todo",
+   "en": "Y-Yeah?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -504,8 +504,8 @@
    "speaker": "コロネ",
    "orig_len": 55,
    "jp": "その……もしよろしければ、\\n子守歌を歌ってくれませんか？",
-   "en": "",
-   "status": "todo",
+   "en": "Well... if you don't mind,\\ncould you sing me a lullaby?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -518,8 +518,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 6,
    "jp": "え！？",
-   "en": "",
-   "status": "todo",
+   "en": "Huh?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -532,8 +532,8 @@
    "speaker": "コロネ",
    "orig_len": 43,
    "jp": "心地よい音楽があれば、\\nよく眠れる気がします",
-   "en": "",
-   "status": "todo",
+   "en": "I feel like I could sleep soundly if\\nthere were some soothing music.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -546,8 +546,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 54,
    "jp": "歌か……困ったな。\\n俺、オンチなんだよな……\\nあ、そうだ",
-   "en": "",
-   "status": "todo",
+   "en": "A song, huh... That's a problem.\\nI'm totally tone-deaf... Oh, I know!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -560,8 +560,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 74,
    "jp": "コロネが寝付くまで、オルゴール\\n鳴らしてやるよ。それなら\\n大丈夫じゃないか？",
-   "en": "",
-   "status": "todo",
+   "en": "I'll play a music box until you fall\\nasleep, Korone. That should work, right?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -574,8 +574,8 @@
    "speaker": "コロネ",
    "orig_len": 16,
    "jp": "ええ、助かります",
-   "en": "",
-   "status": "todo",
+   "en": "Yes, that would be lovely.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -588,8 +588,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 90,
    "jp": "よし、あった。母さんが昔使ってた\\nやつ。ちょっと古いから音が\\n心配だけど……まあ、大丈夫だろ",
-   "en": "",
-   "status": "todo",
+   "en": "Nice, found it. Mom used to have\\nthis one. It's kinda old so I hope it\\nstill sounds okay... Well, it'll be fine.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -602,8 +602,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 20,
    "jp": "それじゃ……おやすみ",
-   "en": "",
-   "status": "todo",
+   "en": "All right then... good night.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -616,8 +616,8 @@
    "speaker": "コロネ",
    "orig_len": 20,
    "jp": "おやすみなさいですの",
-   "en": "",
-   "status": "todo",
+   "en": "Good night to you too.",
+   "status": "done",
    "notes": ""
   }
  ]

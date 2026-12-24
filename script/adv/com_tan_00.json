@@ -14,8 +14,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 39,
    "jp": "さて、買い物も済んだし、\\nそろそろ帰るか",
-   "en": "",
-   "status": "todo",
+   "en": "Alright, got all the shopping\\ndone. Time to head home.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -28,8 +28,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 78,
    "jp": "それにしても姶良のやつ、\\nいきなり買出しに出させるなんて、\\n人使いが荒いなあ……",
-   "en": "",
-   "status": "todo",
+   "en": "Still, Aira sure is bossy, sending me\\nout on a shopping run out of nowhere...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,8 +42,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 58,
    "jp": "あっ、海夢。\\n部屋の電球が切れちゃったから、\\n買ってきてよ。",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, Kaimu. The lightbulb in the room\\nburned out, so go buy a new one.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -56,8 +56,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 35,
    "jp": "ついでに乾電池と、\\nセロテープと……",
-   "en": "",
-   "status": "todo",
+   "en": "And grab some batteries and\\nclear tape while you're at it...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -70,8 +70,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 74,
    "jp": "まあどれも必要なものではあるし、\\n一個一個は小さなもの\\nだからいいけどさ……",
-   "en": "",
-   "status": "todo",
+   "en": "Well, we do need all of 'em, and they're\\nall small stuff, so I guess it's fine...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -84,8 +84,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 10,
    "jp": "ただい……",
-   "en": "",
-   "status": "todo",
+   "en": "I'm ho--",
+   "status": "done",
    "notes": ""
   },
   {
@@ -98,8 +98,8 @@
    "speaker": "まろん",
    "orig_len": 20,
    "jp": "たんじょび、おめれと",
-   "en": "",
-   "status": "todo",
+   "en": "Happy birfday!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -112,8 +112,8 @@
    "speaker": "コロネ",
    "orig_len": 26,
    "jp": "お誕生日おめでとう、ですの",
-   "en": "",
-   "status": "todo",
+   "en": "A very happy birthday to you!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,8 +126,8 @@
    "speaker": "珊瑚（さんご）",
    "orig_len": 18,
    "jp": "お誕生日おめでとう",
-   "en": "",
-   "status": "todo",
+   "en": "Happy birthday!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -140,8 +140,8 @@
    "speaker": "ドリス",
    "orig_len": 28,
    "jp": "オ誕生日オメデトウゴザイマス",
-   "en": "",
-   "status": "todo",
+   "en": "Wishing you a most happy birthday.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "サリエル",
    "orig_len": 28,
    "jp": "お誕生日おめでとうございます",
-   "en": "",
-   "status": "todo",
+   "en": "Happy birthday to you.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -168,8 +168,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 16,
    "jp": "お誕生日おめでと",
-   "en": "",
-   "status": "todo",
+   "en": "Happy birthday.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -182,8 +182,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 51,
    "jp": "そうだったのか……それで、\\n俺をお使いに出したんだな",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, so that's why you\\nsent me out on an errand.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -196,8 +196,8 @@
    "speaker": "コロネ",
    "orig_len": 39,
    "jp": "少し、海夢さんを\\n驚かせたかったんですの",
-   "en": "",
-   "status": "todo",
+   "en": "We wanted to surprise\\nyou a little, Kaimu-san.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -210,8 +210,8 @@
    "speaker": "珊瑚（さんご）",
    "orig_len": 46,
    "jp": "そうそう。\\nその間に、みんなで\\n準備したんだから",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah, yeah! We all got everything\\nready while you were out!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -224,8 +224,8 @@
    "speaker": "ドリス",
    "orig_len": 39,
    "jp": "時間ガ限ラレテタカラ、\\n準備モ大変デシタ",
-   "en": "",
-   "status": "todo",
+   "en": "Our time was quite limited, so the\\npreparations were rather arduous.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -238,8 +238,8 @@
    "speaker": "サリエル",
    "orig_len": 41,
    "jp": "即席にしては、\\nそれなりにはなったでしょう",
-   "en": "",
-   "status": "todo",
+   "en": "For a last-minute setup, I think\\nit turned out rather well.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -252,8 +252,8 @@
    "speaker": "まろん",
    "orig_len": 20,
    "jp": "あちし、がんばっちゃ",
-   "en": "",
-   "status": "todo",
+   "en": "I twied weally hard!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -266,8 +266,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 10,
    "jp": "みんな……",
-   "en": "",
-   "status": "todo",
+   "en": "Everyone...",
+   "status": "done",
    "notes": ""
   }
  ]

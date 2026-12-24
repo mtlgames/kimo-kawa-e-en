@@ -1,0 +1,23 @@
+stem	label	jp	en
+mg02/screen/02oka_info00	dpad_hint	←十字ボタンでせつめいページ送り→	← D-Pad: Flip How to Play pages →
+mg02/screen/02oka_info00	howto	せつめい	How to Play
+mg02/screen/02oka_info00	start	はじめる	Start
+mg02/screen/02oka_info00	press_a	Aボタンではじめるよ。	Press A to start!
+mg02/screen/02oka_info01	title	お金の価値は…	The Worth of Money...
+mg02/screen/02oka_info01	body	さんごが落としてしまったお金を\n回収してあげよう！！	Collect all the money\nthat Sango dropped!!
+mg02/screen/02oka_info02	title	お金の価値は…	The Worth of Money...
+mg02/screen/02oka_info02	sango_pos	さんごの位置	Sango's Position
+mg02/screen/02oka_info02	sango_money	さんごの所持金	Sango's Money
+mg02/screen/02oka_info02	box	さんごが落とすお金をうまく回収\nしてあげよう。	Carefully collect the money\nthat Sango drops along the way.
+mg02/screen/02oka_info03	title	お金の価値は…	The Worth of Money...
+mg02/screen/02oka_info03	warn_1	が出た時は	appears,
+mg02/screen/02oka_info03	warn_2	気をつけてね。	watch out!
+mg02/screen/02oka_info03	box	ゴールまでに一定以上のお金を\n回収出来たらクリア！！	Collect enough money before\nthe goal to clear!!
+mg02/screen/02oka	title	お金の価値は…	The Worth of Money...
+mg02/screen/02oka	heading	回収するお金	Money to Collect
+mg02/screen/02oka	pickup	拾う	Pick Up
+mg02/screen/02oka	drop	落とす	Drop
+mg02/cell/02oka_obj	c11_start	スタート	Start
+mg02/cell/02oka_obj	c11_goal	ゴール	Goal
+mg02/cell/02oka_obj	c28_sweets	おかし	CANDY
+mg02/cell/02oka_obj	c33_welcome	いらっしゃい！	WELCOME!

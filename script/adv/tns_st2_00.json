@@ -14,8 +14,8 @@
    "speaker": "サリエル",
    "orig_len": 26,
    "jp": "もぐ、もぐ……ごちそうさま",
-   "en": "",
-   "status": "todo",
+   "en": "Nom, nom... Thank you for the meal.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -28,8 +28,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 18,
    "jp": "うん、食った食った",
-   "en": "",
-   "status": "todo",
+   "en": "Whew, I'm stuffed.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,8 +42,8 @@
    "speaker": "サリエル",
    "orig_len": 47,
    "jp": "コンビニのお弁当というのは、\\n侮れないものですね",
-   "en": "",
-   "status": "todo",
+   "en": "Convenience store bentos are\\nreally not to be underestimated.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -56,8 +56,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 82,
    "jp": "ああ。ちょっともの寂しい気が\\nするけど、忙しいときとか、\\n一人暮らしの身には助かるよ",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah. It feels a little lonely,\\nsure, but when you're busy or\\nliving alone, they're a lifesaver.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -70,8 +70,8 @@
    "speaker": "サリエル",
    "orig_len": 10,
    "jp": "そうですね",
-   "en": "",
-   "status": "todo",
+   "en": "Indeed.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -84,8 +84,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 39,
    "jp": "さて、ごはんも\\n食べ終わったことだし……",
-   "en": "",
-   "status": "todo",
+   "en": "Well, now that we're done eating...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -98,8 +98,8 @@
    "speaker": "サリエル",
    "orig_len": 47,
    "jp": "食べ終わった容器とか、\\nゴミ箱に捨てておきますね",
-   "en": "",
-   "status": "todo",
+   "en": "I'll go throw away the empty\\ncontainers and trash for you.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -112,8 +112,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 22,
    "jp": "ああ。よろしく……って",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah, appreciate it... Wait.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,8 +126,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 59,
    "jp": "あっ、サリエルのやつ、ゴミを\\n分別しないで全部一緒にしてたぞ",
-   "en": "",
-   "status": "todo",
+   "en": "Whoa, Sariel tossed all the trash\\ntogether without sorting it!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,8 +139,8 @@
    "choice_count": 2,
    "orig_len": 70,
    "jp": "【さて、どうしようか…】\\n分別をちゃんと教える\\n自ら片付けた心意気を買う",
-   "en": "",
-   "status": "todo",
+   "en": "[Now, what to do...]\\nTeach her how to sort trash\\nAppreciate her taking initiative",
+   "status": "done",
    "notes": ""
   },
   {
@@ -153,8 +153,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 30,
    "jp": "おいおいおい！　ちょっと待て！",
-   "en": "",
-   "status": "todo",
+   "en": "Whoa, whoa, whoa! Hold on a sec!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -167,8 +167,8 @@
    "speaker": "サリエル",
    "orig_len": 8,
    "jp": "……え？",
-   "en": "",
-   "status": "todo",
+   "en": "...Huh?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -181,8 +181,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 26,
    "jp": "ちゃんとゴミを分別しろよ！",
-   "en": "",
-   "status": "todo",
+   "en": "You've gotta sort the trash properly!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -195,8 +195,8 @@
    "speaker": "サリエル",
    "orig_len": 6,
    "jp": "分別？",
-   "en": "",
-   "status": "todo",
+   "en": "Sort it?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -209,8 +209,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 74,
    "jp": "人間の世界では、\\nゴミはちゃんと種類によって\\n分けて出さないといけないんだよ",
-   "en": "",
-   "status": "todo",
+   "en": "In the human world, you have\\nto separate your garbage by\\ntype before throwing it out.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -223,8 +223,8 @@
    "speaker": "サリエル",
    "orig_len": 30,
    "jp": "ゴミに種類なんてあるんですか？",
-   "en": "",
-   "status": "todo",
+   "en": "Garbage comes in different types?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -237,8 +237,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 76,
    "jp": "あるんだよ。燃えるゴミ、\\nプラスチックゴミ、リサイクル\\nできるペットボトル……",
-   "en": "",
-   "status": "todo",
+   "en": "Sure does. Burnables, plastics,\\nrecyclable plastic bottles...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -251,8 +251,8 @@
    "speaker": "サリエル",
    "orig_len": 35,
    "jp": "なかなか手間が\\nかかるものなのですね",
-   "en": "",
-   "status": "todo",
+   "en": "That certainly takes quite a bit of effort.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -265,8 +265,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 59,
    "jp": "仕方がないだろ。最近環境破壊\\nだなんだって、うるさいんだから",
-   "en": "",
-   "status": "todo",
+   "en": "Can't help it. Everybody's been making\\na huge fuss about the environment lately.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -279,8 +279,8 @@
    "speaker": "サリエル",
    "orig_len": 8,
    "jp": "なるほど",
-   "en": "",
-   "status": "todo",
+   "en": "I see.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -293,8 +293,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 24,
    "jp": "だから、さ。分別するぞ！",
-   "en": "",
-   "status": "todo",
+   "en": "So come on. Let's get sorting!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -307,8 +307,8 @@
    "speaker": "サリエル",
    "orig_len": 10,
    "jp": "は、はいっ",
-   "en": "",
-   "status": "todo",
+   "en": "Y-Yes!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -321,8 +321,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 62,
    "jp": "まあ人間じゃないんだし、\\n分別なんていっても\\nわからないだろうな",
-   "en": "",
-   "status": "todo",
+   "en": "Well, she isn't human, so she probably\\nwouldn't know about sorting trash anyway.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -335,8 +335,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 90,
    "jp": "それに、自分から率先して『片付け\\nる』って行ってくれてるわけだし、\\n今回はその心意気を買うか",
-   "en": "",
-   "status": "todo",
+   "en": "Besides, she took the initiative\\nto clean up on her own, so I'll give\\nher credit for the thought this time.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -349,8 +349,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 35,
    "jp": "あとでこっそり、\\n俺が分別しておこう",
-   "en": "",
-   "status": "todo",
+   "en": "I'll just sort it myself on the sly later.",
+   "status": "done",
    "notes": ""
   }
  ]

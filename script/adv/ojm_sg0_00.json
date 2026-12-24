@@ -14,8 +14,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 37,
    "jp": "あ～おなかすいた。\\nいっただっきま～す",
-   "en": "",
-   "status": "todo",
+   "en": "Ooh, I'm starving~ Thanks for the food~!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -28,8 +28,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 12,
    "jp": "あっ、おい！",
-   "en": "",
-   "status": "todo",
+   "en": "Ah, hey!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,8 +42,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 12,
    "jp": "ん？　なに？",
-   "en": "",
-   "status": "todo",
+   "en": "Hm? What?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -56,8 +56,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 96,
    "jp": "おまえ、箸なんだから、ちゃんと\\n箸として使えよ。小さな子じゃある\\nまいし、箸で食べ物を突き刺すなよ",
-   "en": "",
-   "status": "todo",
+   "en": "Come on, those are chopsticks--use\\n'em like chopsticks! You're not\\na toddler, quit spearing your food!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -70,8 +70,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 37,
    "jp": "いいじゃないの、\\nおいしく食べられれば",
-   "en": "",
-   "status": "todo",
+   "en": "What's the harm, as long as it tastes good?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -84,8 +84,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 10,
    "jp": "う～ん……",
-   "en": "",
-   "status": "todo",
+   "en": "Hmm...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -97,8 +97,8 @@
    "choice_count": 2,
    "orig_len": 60,
    "jp": "【さて、どうしようか…】\\n確かにそうだが……\\n意地でも直させる",
-   "en": "",
-   "status": "todo",
+   "en": "[Now, what to do...]\\nWell, she has a point...\\nMake her fix it no matter what",
+   "status": "done",
    "notes": ""
   },
   {
@@ -111,8 +111,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 82,
    "jp": "確かに……それでも食べられる\\nわけだから、そういう意味でじゃ\\n問題はないんだけど……",
-   "en": "",
-   "status": "todo",
+   "en": "True... You can still eat like that, so\\nI guess technically it works, but...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -125,8 +125,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 46,
    "jp": "でしょ？\\nならいいじゃない、\\nこ・れ・で。えいっ",
-   "en": "",
-   "status": "todo",
+   "en": "See? Then it's totally fine like... THIS! Hiyah!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,8 +139,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 70,
    "jp": "ああ、もう言ってるそばから\\n突き刺して……ちょっとは\\n人の目気にしろよな",
-   "en": "",
-   "status": "todo",
+   "en": "Gah, spearing it right as she\\nsays that... Care a little about\\nwhat people think, will ya?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -153,8 +153,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 22,
    "jp": "うん？　なんか言った？",
-   "en": "",
-   "status": "todo",
+   "en": "Hm? Say something?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -167,8 +167,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 12,
    "jp": "いや、なにも",
-   "en": "",
-   "status": "todo",
+   "en": "No, nothing.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -181,8 +181,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 82,
    "jp": "もう中学生なんだから、そういう\\n段階は過ぎただろ。……ほらほら、\\nちゃんと箸持って！",
-   "en": "",
-   "status": "todo",
+   "en": "You're in middle school now, you're\\nway past that phase. ...Come on,\\nhold your chopsticks properly!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -195,8 +195,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 18,
    "jp": "もう、うるさいなぁ",
-   "en": "",
-   "status": "todo",
+   "en": "Ugh, you're such a nag.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -209,8 +209,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 8,
    "jp": "…………",
-   "en": "",
-   "status": "todo",
+   "en": "...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -223,8 +223,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 18,
    "jp": "ん？　今度は何よ？",
-   "en": "",
-   "status": "todo",
+   "en": "Hm? What is it now?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -237,8 +237,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 62,
    "jp": "その箸の持ち方……\\nはい、ちゃんと正しい持ち方に\\n直して食べよう",
-   "en": "",
-   "status": "todo",
+   "en": "That chopstick grip... Come on, fix how\\nyou're holding them before you eat.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -251,8 +251,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 47,
    "jp": "はいはい。……ったく、\\n注文がおおいんだから……",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah, yeah... Honestly, so picky...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -265,8 +265,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 80,
    "jp": "ふう……ちょっと目を放すと、\\nすぐに戻っちゃうよな。\\nちゃんと見ててやらないと……",
-   "en": "",
-   "status": "todo",
+   "en": "Phew... Take my eyes off her for\\none second and she slips right back.\\nGuess I've gotta keep watching her...",
+   "status": "done",
    "notes": ""
   }
  ]

@@ -14,8 +14,8 @@
    "speaker": "珊瑚（さんご）",
    "orig_len": 45,
    "jp": "海夢！　ついに来たよ！　\\n山菜取りの時間が！！",
-   "en": "",
-   "status": "todo",
+   "en": "Kaimu! It's finally here! Time\\nto forage for wild herbs!!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -28,8 +28,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 54,
    "jp": "わかったわかった。\\nそれにしてもすごい\\n張り切りようだな",
-   "en": "",
-   "status": "todo",
+   "en": "Alright, alright. Man, you're\\nreally fired up about this.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,8 +42,8 @@
    "speaker": "珊瑚（さんご）",
    "orig_len": 59,
    "jp": "だって珊瑚、これだけのために\\n林間学校、ついてきたんだもん！",
-   "en": "",
-   "status": "todo",
+   "en": "Well, duh! This is the whole reason\\nSango tagged along to Mountain Camp!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -56,8 +56,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 20,
    "jp": "ははっ、珊瑚らしいな",
-   "en": "",
-   "status": "todo",
+   "en": "Haha, that's so like you, Sango.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -70,8 +70,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 53,
    "jp": "先生の説明も終わったし、\\nそれじゃあ俺たちも始めようか",
-   "en": "",
-   "status": "todo",
+   "en": "The teacher's done explaining,\\nso let's get started too.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -84,8 +84,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 6,
    "jp": "そうね",
-   "en": "",
-   "status": "todo",
+   "en": "Sounds good.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -98,8 +98,8 @@
    "speaker": "珊瑚（さんご）",
    "orig_len": 14,
    "jp": "待ってました！",
-   "en": "",
-   "status": "todo",
+   "en": "Been waiting for this!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -112,8 +112,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 29,
    "jp": "ちょっと珊瑚、\\nどこにいくの？",
-   "en": "",
-   "status": "todo",
+   "en": "Hey, Sango, where are you going?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,8 +126,8 @@
    "speaker": "珊瑚（さんご）",
    "orig_len": 39,
    "jp": "姶良こそ。\\nこっちの方がたくさんあるって",
-   "en": "",
-   "status": "todo",
+   "en": "Right back atcha, Aira! There's\\ntons more over this way!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -140,8 +140,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 22,
    "jp": "ううん、こっちだってば",
-   "en": "",
-   "status": "todo",
+   "en": "No, I'm telling you, it's this way!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 37,
    "jp": "……もめてるようなら、\\n別々に行けば？",
-   "en": "",
-   "status": "todo",
+   "en": "...If you're gonna argue about\\nit, why not just split up?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -168,8 +168,8 @@
    "speaker": "珊瑚（さんご）",
    "orig_len": 41,
    "jp": "それもそうだね。\\nそれじゃ別行動にしようよ",
-   "en": "",
-   "status": "todo",
+   "en": "Good point! Let's go our\\nseparate ways then.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -182,8 +182,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 46,
    "jp": "いいわ。\\nそれじゃあ海夢は\\nどっちについていく？",
-   "en": "",
-   "status": "todo",
+   "en": "Fine by me. So, which one of us\\nare you coming with, Kaimu?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -196,8 +196,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 6,
    "jp": "えっ!?",
-   "en": "",
-   "status": "todo",
+   "en": "Huh!?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -209,8 +209,8 @@
    "choice_count": 3,
    "orig_len": 45,
    "jp": "【えっ!?】\\n珊瑚と行く\\n姶良と行く\\nひとりで行く",
-   "en": "",
-   "status": "todo",
+   "en": "[Huh!?]\\nGo with Sango\\nGo with Aira\\nGo alone",
+   "status": "done",
    "notes": ""
   }
  ]

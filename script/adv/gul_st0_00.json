@@ -14,8 +14,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 86,
    "jp": "ふーっ、体力づくりのための\\nランニングってのは、さすがに\\n真夏にするべきじゃなかったかな",
-   "en": "",
-   "status": "todo",
+   "en": "Phew... Maybe jogging to build\\nstamina wasn't the smartest\\nidea in the middle of summer.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -28,8 +28,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 39,
    "jp": "ちょっと、この辺で\\n一休みするか……ん？",
-   "en": "",
-   "status": "todo",
+   "en": "Guess I'll take a breather\\naround here... Hm?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,8 +42,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 72,
    "jp": "あんなところに、まろんがいるぞ。\\nスコップなんか持って、\\nどこへ行くんだ？",
-   "en": "",
-   "status": "todo",
+   "en": "Hey, that's Maron over there.\\nWhere's she going with a shovel?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "choice_count": 2,
    "orig_len": 54,
    "jp": "【さて、どうしようか…】\\nついて行く\\n気にする必要もない",
-   "en": "",
-   "status": "todo",
+   "en": "[Now, what to do...]\\nFollow her\\nNo need to worry about it",
+   "status": "done",
    "notes": ""
   }
  ]

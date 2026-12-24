@@ -1,0 +1,21 @@
+stem	label	jp	en
+mg03/screen/03cst_info00	top_hint	←十字ボタンでせつめいページ送り→	Use D-Pad to flip pages
+mg03/screen/03cst_info00	btn_info	せつめい	How to Play
+mg03/screen/03cst_info00	btn_start	はじめる	Start
+mg03/screen/03cst_info00	bot_hint	Aボタンではじめるよ。	Press the A Button to start.
+mg03/screen/03cst_info01	time_limit	制限時間。	Time limit.
+mg03/screen/03cst_info01	sec	秒	sec
+mg03/screen/03cst_info01	time_god	時の神	Time God
+mg03/screen/03cst_info01	dont_run_out	無くなるとやばい	Don't let it run out!
+mg03/screen/03cst_info01	dots	・・・。	...
+mg03/screen/03cst_info01	doris	どりす	Doris
+mg03/screen/03cst_info01	parts_desc	いろんなパーツ。\n本体にくっつけれる	Various parts.\nAttach to her body!
+mg03/screen/03cst_info01	title	キャスト・オフ	Cast-Off
+mg03/screen/03cst_info02	header	あるべき姿にすべし！	Restore her true form!
+mg03/screen/03cst_info02	parts_list	・どりすあたま\n・どりすうで\n・どりすあし	• Doris's head\n• Doris's arms\n• Doris's legs
+mg03/screen/03cst_info02	title	キャスト・オフ	Cast-Off
+mg03/screen/03cst_info03	header	シークレットセットもあるよ！\n（でも完成させないと怒られます。）	There are secret sets too!\n(Finish them or she'll get mad.)
+mg03/screen/03cst_info03	title	キャスト・オフ	Cast-Off
+mg03/screen/03cst	banner	制限時間がオーバーする前に\nどりすのパーツを付け替えて\n元の姿に戻してあげよう☆	Before the timer runs out,\nswap Doris's parts back to\nrestore her true form
+mg03/screen/03cst	title	キャスト・オフ	Cast-Off
+mg03/screen/03cst_bg	sec	秒	sec

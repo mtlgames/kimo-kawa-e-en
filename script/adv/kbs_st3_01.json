@@ -12,8 +12,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 70,
    "jp": "こら、やめろ、コロネ！\\nノミならとってやるから、\\nひとまず落ち着くんだ！",
-   "en": "",
-   "status": "todo",
+   "en": "Hey, stop it, Korone! If it's fleas, I'll\\nget 'em off you, so calm down first!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -26,8 +26,8 @@
    "speaker": "コロネ",
    "orig_len": 62,
    "jp": "うぅ……か、海夢さん……\\nノミ、本当に\\nとってくれるんですのっ？",
-   "en": "",
-   "status": "todo",
+   "en": "Ooh... K-Kaimu-san... You'll truly\\nget the fleas off for me?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -40,8 +40,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 62,
    "jp": "ああ、ノミでもなんでも\\nとってやるから、\\nとりあえずこっちへきな",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah, fleas or whatever else, I'll\\ntake care of it. Just get over here.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -54,8 +54,8 @@
    "speaker": "コロネ",
    "orig_len": 8,
    "jp": "はい……",
-   "en": "",
-   "status": "todo",
+   "en": "Yes...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -68,8 +68,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 62,
    "jp": "ああ、もうこんなに\\n汚れちゃって……さっきより\\nひどいじゃないか",
-   "en": "",
-   "status": "todo",
+   "en": "Man, look how dirty you got...\\nThis is way worse than before!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -82,8 +82,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 35,
    "jp": "砂埃、落としながら\\nノミとってくぞ？",
-   "en": "",
-   "status": "todo",
+   "en": "I'll pick off the fleas while\\nI brush off all the dust, okay?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -96,8 +96,8 @@
    "speaker": "コロネ",
    "orig_len": 26,
    "jp": "お、おねがいしますの……っ",
-   "en": "",
-   "status": "todo",
+   "en": "Y-Yes, please do...!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 49,
    "jp": "ふぅ、スカートも払ったし、\\nだいぶキレイになったな",
-   "en": "",
-   "status": "todo",
+   "en": "Phew, brushed off your skirt\\ntoo. Looking way cleaner now.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -124,8 +124,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 26,
    "jp": "どうだ？　コロネ。かゆみは",
-   "en": "",
-   "status": "todo",
+   "en": "How's the itching now, Korone?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -138,8 +138,8 @@
    "speaker": "コロネ",
    "orig_len": 61,
    "jp": "はい。すっかりなくなりましたの。\\n服もキレイになりましたし……",
-   "en": "",
-   "status": "todo",
+   "en": "Why, it's completely gone! And my\\nclothes are all clean again too...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -152,8 +152,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 30,
    "jp": "そかそか。苦労したかいあったよ",
-   "en": "",
-   "status": "todo",
+   "en": "Good, good. Worth the effort, then.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -166,8 +166,8 @@
    "speaker": "コロネ",
    "orig_len": 28,
    "jp": "海夢さん、ありがとうですの♪",
-   "en": "",
-   "status": "todo",
+   "en": "Thank you so much, Kaimu-san♪",
+   "status": "done",
    "notes": ""
   }
  ]

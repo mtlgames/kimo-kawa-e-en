@@ -1,0 +1,28 @@
+stem	label	jp	en
+mg05/screen/05str_info00	top_hint	←十字ボタンでせつめいページ送り→	Use D-Pad to flip pages
+mg05/screen/05str_info00	btn_info	せつめい	How to Play
+mg05/screen/05str_info00	btn_start	はじめる	Start
+mg05/screen/05str_info00	bot_hint	Aボタンではじめるよ。	Press the A Button to start.
+mg05/screen/05str_info01	title	柔軟体操	Stretching Exercises
+mg05/screen/05str_info02	title	柔軟体操	Stretching Exercises
+mg05/screen/05str_info02	box_top	タッチペン連打で\n柔軟度の負担ゲージ\n上昇します。	Tap fast with the\nstylus to raise the\nStrain Gauge.
+mg05/screen/05str_info02	box_bot	ギリギリマーク\nが目安。	Aim for the\nLimit Mark.
+mg05/screen/05str_info02	limit_mark	ギリ₂マーク	Limit Mark
+mg05/screen/05str_info02	strain_gauge	負担ゲージ	Strain Gauge
+mg05/screen/05str_info03	title	柔軟体操	Stretching Exercises
+mg05/screen/05str_info03	box_text	あんまり負担をかけ\nすぎるとキレられる。\n要注意。\n冷や汗にも注目。\n３回成功でクリア。	Push too hard and\nshe'll snap! Be careful.\nWatch her cold sweat.\nSucceed 3 times\nto clear!
+mg05/screen/05str_info03	watch_this	これ注意。	Watch this!
+mg05/screen/05str_info03	groan	あうぁ	Augh!
+mg05/screen/05str_info03	cheer	ガンバッ	Go!
+mg05/screen/05str_bg_up	title	柔軟体操	Stretching Exercises
+mg05/screen/05str_bg_up	aira_line1	ちょっと！	Hey!
+mg05/screen/05str_bg_up	aira_line2	画面を連打して、	RAPID-TAP the screen
+mg05/screen/05str_bg_up	aira_line3	早く手伝いなさいよっ！	and help me already!
+mg05/screen/05str_bg_up	cat_circle	この	THIS
+mg05/screen/05str_bg_up	cat_right	部分で	zone!
+mg05/screen/05str_bg_up	cat_line2	ゲージをキープ！	KEEP the gauge here!
+mg05/cell/05str_tx	c00	ゲームスタート!	Game Start!
+mg05/cell/05str_tx	c01	しつけ成功!	Discipline Success!
+mg05/cell/05str_tx	c02	しつけ失敗!	Discipline Failed!
+mg05/cell/05str_tx	c03	成功!	Success!
+mg05/cell/05str_tx	c04	失敗!	Failed!

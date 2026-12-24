@@ -11,8 +11,8 @@
    "choice_count": 2,
    "orig_len": 68,
    "jp": "【珊瑚の必須フラグセット】\\n必須イベントを１進行\\nテキスト１読んだ？へ",
-   "en": "",
-   "status": "todo",
+   "en": "[Sango Required Flag Setup]\\nAdvance required event by 1\\nTo \"Read Text 1?\"",
+   "status": "done",
    "notes": "debug utility script (unreachable)"
   },
   {
@@ -25,8 +25,8 @@
    "speaker": "",
    "orig_len": 30,
    "jp": "必須イベントを１進行させました",
-   "en": "",
-   "status": "todo",
+   "en": "Advanced required event by 1.",
+   "status": "done",
    "notes": "debug utility script (unreachable)"
   },
   {
@@ -39,8 +39,8 @@
    "speaker": "",
    "orig_len": 22,
    "jp": "珊瑚テキスト１フラグへ",
-   "en": "",
-   "status": "todo",
+   "en": "Going to Sango Text 1 flag.",
+   "status": "done",
    "notes": "debug utility script (unreachable)"
   },
   {
@@ -52,8 +52,8 @@
    "choice_count": 3,
    "orig_len": 77,
    "jp": "【珊瑚のテキスト１フラグ】\\n読んだ\\n読んでないに戻す\\nテキスト１－１読んだ？？へ",
-   "en": "",
-   "status": "todo",
+   "en": "[Sango Text 1 Flag]\\nRead\\nReset to not read\\nTo \"Read Text 1-1??\"",
+   "status": "done",
    "notes": "debug utility script (unreachable)"
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "",
    "orig_len": 16,
    "jp": "テキスト１読んだ",
-   "en": "",
-   "status": "todo",
+   "en": "Read Text 1.",
+   "status": "done",
    "notes": "debug utility script (unreachable)"
   },
   {
@@ -80,8 +80,8 @@
    "speaker": "",
    "orig_len": 20,
    "jp": "テキスト１読んでない",
-   "en": "",
-   "status": "todo",
+   "en": "Did not read Text 1.",
+   "status": "done",
    "notes": "debug utility script (unreachable)"
   },
   {
@@ -94,8 +94,8 @@
    "speaker": "",
    "orig_len": 24,
    "jp": "テキスト１－１読んだ？へ",
-   "en": "",
-   "status": "todo",
+   "en": "Going to \"Read Text 1-1?\"",
+   "status": "done",
    "notes": "debug utility script (unreachable)"
   },
   {
@@ -107,8 +107,8 @@
    "choice_count": 3,
    "orig_len": 73,
    "jp": "【珊瑚のテキスト１－１フラグ】\\n読んだ\\n読んでないに戻す\\n珊瑚を信じた？？へ",
-   "en": "",
-   "status": "todo",
+   "en": "[Sango Text 1-1 Flag]\\nRead\\nReset to not read\\nTo \"Believed Sango??\"",
+   "status": "done",
    "notes": "debug utility script (unreachable)"
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "",
    "orig_len": 20,
    "jp": "テキスト１－１読んだ",
-   "en": "",
-   "status": "todo",
+   "en": "Read Text 1-1.",
+   "status": "done",
    "notes": "debug utility script (unreachable)"
   },
   {
@@ -135,8 +135,8 @@
    "speaker": "",
    "orig_len": 24,
    "jp": "テキスト１－１読んでない",
-   "en": "",
-   "status": "todo",
+   "en": "Did not read Text 1-1.",
+   "status": "done",
    "notes": "debug utility script (unreachable)"
   },
   {
@@ -149,8 +149,8 @@
    "speaker": "",
    "orig_len": 14,
    "jp": "珊瑚信じた？へ",
-   "en": "",
-   "status": "todo",
+   "en": "Going to \"Believed Sango?\"",
+   "status": "done",
    "notes": "debug utility script (unreachable)"
   },
   {
@@ -162,8 +162,8 @@
    "choice_count": 3,
    "orig_len": 47,
    "jp": "【珊瑚を信じた？】\\n信じた\\n信じてない\\n最初へ戻る",
-   "en": "",
-   "status": "todo",
+   "en": "[Believed Sango?]\\nBelieved\\nDid not believe\\nReturn to start",
+   "status": "done",
    "notes": "debug utility script (unreachable)"
   },
   {
@@ -176,8 +176,8 @@
    "speaker": "",
    "orig_len": 12,
    "jp": "珊瑚信じた。",
-   "en": "",
-   "status": "todo",
+   "en": "Believed Sango.",
+   "status": "done",
    "notes": "debug utility script (unreachable)"
   },
   {
@@ -190,8 +190,8 @@
    "speaker": "",
    "orig_len": 10,
    "jp": "信じてない",
-   "en": "",
-   "status": "todo",
+   "en": "Did not believe.",
+   "status": "done",
    "notes": "debug utility script (unreachable)"
   }
  ]

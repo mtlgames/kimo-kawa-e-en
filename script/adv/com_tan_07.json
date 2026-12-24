@@ -14,8 +14,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 54,
    "jp": "ともあれ、\\nこんなにお祝いされたのなんて、\\n初めてだよ。",
-   "en": "",
-   "status": "todo",
+   "en": "Anyway, this is the first time I've ever\\nhad a birthday celebrated like this.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -28,8 +28,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 26,
    "jp": "みんな、ホントにサンキュな",
-   "en": "",
-   "status": "todo",
+   "en": "Really, thanks a ton, everyone.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,8 +42,8 @@
    "speaker": "コロネ",
    "orig_len": 8,
    "jp": "いえいえ",
-   "en": "",
-   "status": "todo",
+   "en": "Not at all!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -56,8 +56,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 16,
    "jp": "どういたしまして",
-   "en": "",
-   "status": "todo",
+   "en": "You're welcome.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -70,8 +70,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 30,
    "jp": "それじゃ今日はお開きにしようか",
-   "en": "",
-   "status": "todo",
+   "en": "Well then, shall we call it a night?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -84,8 +84,8 @@
    "speaker": "コロネ",
    "orig_len": 37,
    "jp": "そうですわね。\\nもう夜も遅いですし……",
-   "en": "",
-   "status": "todo",
+   "en": "Indeed. It is getting quite late, after all...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -98,8 +98,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 53,
    "jp": "みんな、今日は本当にサンキュ。\\nこれからも、よろしくな",
-   "en": "",
-   "status": "todo",
+   "en": "Seriously, thanks for today, everyone.\\nLet's keep getting along from here on out.",
+   "status": "done",
    "notes": ""
   }
  ]

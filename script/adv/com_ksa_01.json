@@ -14,8 +14,8 @@
    "speaker": "まろん",
    "orig_len": 18,
    "jp": "うんちょ、うんちょ",
-   "en": "",
-   "status": "todo",
+   "en": "Heave-ho, heave-ho...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -28,8 +28,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 57,
    "jp": "うーん、こんな感じかなあ。\\nもう少しこっちに手を加えて……",
-   "en": "",
-   "status": "todo",
+   "en": "Hmm, maybe like this? Just\\na little touch-up over here...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,8 +42,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 26,
    "jp": "おお、二人で工作してるのか",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, are you two doing\\narts and crafts together?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -56,8 +56,8 @@
    "speaker": "まろん",
    "orig_len": 16,
    "jp": "見て、できちゃ！",
-   "en": "",
-   "status": "todo",
+   "en": "Look, it'sh all done!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -70,8 +70,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 26,
    "jp": "よーし、あたしもでーきたっ",
-   "en": "",
-   "status": "todo",
+   "en": "All right, mine's all done too!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -84,8 +84,8 @@
    "speaker": "まろん",
    "orig_len": 6,
    "jp": "どう？",
-   "en": "",
-   "status": "todo",
+   "en": "How is it?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -98,8 +98,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 33,
    "jp": "うん、我ながら傑作だと\\n思わない？",
-   "en": "",
-   "status": "todo",
+   "en": "Yep, if I do say so myself,\\nisn't it a masterpiece?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -112,8 +112,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 10,
    "jp": "うーん……",
-   "en": "",
-   "status": "todo",
+   "en": "Hmm...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -125,8 +125,8 @@
    "choice_count": 3,
    "orig_len": 53,
    "jp": "【うーん……】\\nまろんをほめる\\n姶良をほめる\\nお茶を濁す",
-   "en": "",
-   "status": "todo",
+   "en": "[Hmm...]\\nPraise Maron\\nPraise Aira\\nDodge the question",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,8 +139,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 46,
    "jp": "うん。\\nまろん、よく頑張って作ったな。\\n上手上手",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah. You worked really hard on\\nthis, Maron. Great job, great job.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -153,8 +153,8 @@
    "speaker": "まろん",
    "orig_len": 20,
    "jp": "ほんと！？　わあい！",
-   "en": "",
-   "status": "todo",
+   "en": "Really?! Yay!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -167,8 +167,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 32,
    "jp": "もう、海夢ったらそっちばっかり！",
-   "en": "",
-   "status": "todo",
+   "en": "Honestly, Kaimu, it's always her with you!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -181,8 +181,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 88,
    "jp": "姶良、なかなかうまくなったよな。\\n昔は原型がなんだかわかんない\\nような作品作ってたのに……",
-   "en": "",
-   "status": "todo",
+   "en": "You've gotten pretty good, Aira. Back\\nthen, you couldn't even tell what\\nyour crafts were supposed to be...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -195,8 +195,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 18,
    "jp": "大きなお世話よ！　",
-   "en": "",
-   "status": "todo",
+   "en": "Nobody asked you!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -209,8 +209,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 76,
    "jp": "で、でも……昔から見ててくれて、\\nあ、ありが、と……って、\\nやっぱ何でもない！",
-   "en": "",
-   "status": "todo",
+   "en": "B-But... for watching me since we were\\nkids, th-th-thanks... N-No, never mind!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -223,8 +223,8 @@
    "speaker": "まろん",
    "orig_len": 12,
    "jp": "ちょぼん……",
-   "en": "",
-   "status": "todo",
+   "en": "Aww...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -237,8 +237,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 43,
    "jp": "うーん、どっちも上手に\\nできたんじゃないかな",
-   "en": "",
-   "status": "todo",
+   "en": "Hmm, I'd say you both did a pretty good job.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -251,8 +251,8 @@
    "speaker": "まろん",
    "orig_len": 6,
    "jp": "ふーん",
-   "en": "",
-   "status": "todo",
+   "en": "Hmph.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -265,8 +265,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 37,
    "jp": "もう！　\\nちゃんと良く見て比べてよね！",
-   "en": "",
-   "status": "todo",
+   "en": "Honestly! Look closely and\\nactually compare them!",
+   "status": "done",
    "notes": ""
   }
  ]

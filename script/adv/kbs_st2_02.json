@@ -12,8 +12,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 22,
    "jp": "と、とにかく、急ごうか",
-   "en": "",
-   "status": "todo",
+   "en": "A-Anyway, let's hurry!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -26,8 +26,8 @@
    "speaker": "コロネ",
    "orig_len": 8,
    "jp": "は、はい",
-   "en": "",
-   "status": "todo",
+   "en": "Y-Yes!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -40,8 +40,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 51,
    "jp": "っておい、どこへ行くんだ！？\\nそっちは反対方向だぞ！",
-   "en": "",
-   "status": "todo",
+   "en": "Wait, hey, where are you going?!\\nThat's the exact opposite way!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -54,8 +54,8 @@
    "speaker": "コロネ",
    "orig_len": 84,
    "jp": "そ、そうでしたっけ？　おしっこを\\n我慢するのに頭がいっぱいで、\\nどうにも方向感覚が……",
-   "en": "",
-   "status": "todo",
+   "en": "W-Was it?! My head is so full\\nof trying to hold it in that my\\nsense of direction is all muddled...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -68,8 +68,8 @@
    "speaker": "コロネ",
    "orig_len": 51,
    "jp": "ああ、いけない……\\nもう我慢できそうにないですの……",
-   "en": "",
-   "status": "todo",
+   "en": "Oh dear, this is bad... I don't\\nthink I can hold it any longer...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -82,8 +82,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 28,
    "jp": "えええっ！？　こ、困ったな！",
-   "en": "",
-   "status": "todo",
+   "en": "Whaaat?! Th-This is bad!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -96,8 +96,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 58,
    "jp": "仕方がない。ほら、\\nその辺の家で\\n借りてあげるから、行くぞ！",
-   "en": "",
-   "status": "todo",
+   "en": "No choice! Come on, I'll ask one of these\\nhouses if you can use theirs--let's go!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "コロネ",
    "orig_len": 20,
    "jp": "お願いします……っ！",
-   "en": "",
-   "status": "todo",
+   "en": "Please...!!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -124,8 +124,8 @@
    "speaker": "コロネ",
    "orig_len": 28,
    "jp": "ふぅ……危なかったですの……",
-   "en": "",
-   "status": "todo",
+   "en": "Phew... That was ever so close...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -138,8 +138,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 82,
    "jp": "まったく、今回はたまたま\\n親切に貸してくれる家があったけど\\nいつもこうとは限らないぞ",
-   "en": "",
-   "status": "todo",
+   "en": "Man, we got lucky finding a kind\\nneighbor this time, but it won't\\nalways work out like that.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -152,8 +152,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 49,
    "jp": "これを機に、ちゃんと\\nトイレですることを覚えような",
-   "en": "",
-   "status": "todo",
+   "en": "Let's take this as a lesson and make sure\\nyou always use a restroom from now on.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -166,8 +166,8 @@
    "speaker": "コロネ",
    "orig_len": 26,
    "jp": "はい……ごめんなさいですの",
-   "en": "",
-   "status": "todo",
+   "en": "Yes... I'm ever so sorry.",
+   "status": "done",
    "notes": ""
   }
  ]

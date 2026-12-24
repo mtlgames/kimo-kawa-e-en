@@ -14,8 +14,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 20,
    "jp": "……ほら。ごはんだぞ",
-   "en": "",
-   "status": "todo",
+   "en": "...Here. Here's your food.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -28,8 +28,8 @@
    "speaker": "サリエル",
    "orig_len": 24,
    "jp": "あ、ありがとうございます",
-   "en": "",
-   "status": "todo",
+   "en": "Th-Thank you very much.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,8 +42,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 47,
    "jp": "さて、じゃあ俺も一緒に食べるか。\\nそれじゃあ……",
-   "en": "",
-   "status": "todo",
+   "en": "All right, guess I'll eat\\nwith you too. Here goes...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -56,8 +56,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 12,
    "jp": "いただきます",
-   "en": "",
-   "status": "todo",
+   "en": "Thanks for the meal.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -70,8 +70,8 @@
    "speaker": "サリエル",
    "orig_len": 12,
    "jp": "いただきます",
-   "en": "",
-   "status": "todo",
+   "en": "Thanks for the meal.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -84,8 +84,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 24,
    "jp": "どうだ？　ご飯うまいか？",
-   "en": "",
-   "status": "todo",
+   "en": "How is it? Taste good?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -98,8 +98,8 @@
    "speaker": "サリエル",
    "orig_len": 30,
    "jp": "えっと……これと……これと……",
-   "en": "",
-   "status": "todo",
+   "en": "Um... this one... and this one...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -112,8 +112,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 30,
    "jp": "サリエル、おまえ何してるんだ？",
-   "en": "",
-   "status": "todo",
+   "en": "Sariel, what are you doing?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,8 +126,8 @@
    "speaker": "サリエル",
    "orig_len": 10,
    "jp": "……ぎくっ",
-   "en": "",
-   "status": "todo",
+   "en": "...Eep!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -140,8 +140,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 4,
    "jp": "ん？",
-   "en": "",
-   "status": "todo",
+   "en": "Hm?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "サリエル",
    "orig_len": 35,
    "jp": "ちょ、ちょっと、\\nおかずの整理を……",
-   "en": "",
-   "status": "todo",
+   "en": "J-Just organizing my side dishes a little...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -168,8 +168,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 58,
    "jp": "どれどれ。\\nにんじんに、ピーマンに……\\nこれって、もしかして",
-   "en": "",
-   "status": "todo",
+   "en": "Let's see here. Carrots, green\\npeppers... Wait, don't tell me...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -181,8 +181,8 @@
    "choice_count": 2,
    "orig_len": 72,
    "jp": "【さて、どうしようか…】\\n好き嫌いは許さない！\\n楽しく食べられれば、いいか",
-   "en": "",
-   "status": "todo",
+   "en": "[Now, what to do...]\\nNo picky eating allowed!\\nAs long as she enjoys her meal",
+   "status": "done",
    "notes": ""
   },
   {
@@ -195,8 +195,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 49,
    "jp": "おいコラ！　嫌いな食べ物だけ、\\nよけて食べるなよ！",
-   "en": "",
-   "status": "todo",
+   "en": "Hey! Don't pick out the stuff you don't like!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -209,8 +209,8 @@
    "speaker": "サリエル",
    "orig_len": 55,
    "jp": "こっ、これらの食べ物は、\\n人が食するに適していないと……",
-   "en": "",
-   "status": "todo",
+   "en": "Th-These foods are simply\\nunfit for human consumption...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -223,8 +223,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 28,
    "jp": "おまえ、人じゃないじゃないか",
-   "en": "",
-   "status": "todo",
+   "en": "You're not even human!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -237,8 +237,8 @@
    "speaker": "サリエル",
    "orig_len": 10,
    "jp": "ううっ……",
-   "en": "",
-   "status": "todo",
+   "en": "Ugh...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -251,8 +251,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 39,
    "jp": "さ、好き嫌いしないで、\\nとっとと食べる！",
-   "en": "",
-   "status": "todo",
+   "en": "Come on, no being picky--eat up right now!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -265,8 +265,8 @@
    "speaker": "サリエル",
    "orig_len": 14,
    "jp": "は、はーい……",
-   "en": "",
-   "status": "todo",
+   "en": "Y-Yes...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -279,8 +279,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 53,
    "jp": "まあ、食べ物食べてるとき\\nぐらいは、楽しく食べたいよな",
-   "en": "",
-   "status": "todo",
+   "en": "Well, mealtime should at\\nleast be enjoyable, right?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -293,8 +293,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 72,
    "jp": "少し甘いかもしれないけど、\\n好き嫌いを直すのは、\\nもう少しあとでもいいだろ",
-   "en": "",
-   "status": "todo",
+   "en": "Maybe I'm going a little easy on her, but\\nfixing her picky eating can wait a bit longer.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -307,8 +307,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 45,
    "jp": "仕方ないな……\\n次からは、ちゃんと食べるんだぞ",
-   "en": "",
-   "status": "todo",
+   "en": "Can't be helped... Make sure you\\neat it properly next time, okay?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -321,8 +321,8 @@
    "speaker": "サリエル",
    "orig_len": 16,
    "jp": "わ、わかりました",
-   "en": "",
-   "status": "todo",
+   "en": "U-Understood.",
+   "status": "done",
    "notes": ""
   }
  ]

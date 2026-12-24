@@ -12,8 +12,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 26,
    "jp": "や、やっぱりいい。やめとく",
-   "en": "",
-   "status": "todo",
+   "en": "N-Never mind, I'm good. I'll pass.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -26,8 +26,8 @@
    "speaker": "コロネ",
    "orig_len": 51,
    "jp": "あら、そうですか……では、\\nおやつなんかどうですか？",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, is that so...? Then how\\nabout a snack instead?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -40,8 +40,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 58,
    "jp": "ああ、シリアルか。\\n頭使うと糖分使うって\\n言うしな。いいかも",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, cereal? They say using your\\nbrain burns sugar, too. Sounds good.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -54,8 +54,8 @@
    "speaker": "コロネ",
    "orig_len": 26,
    "jp": "それじゃあ、器にあけますね",
-   "en": "",
-   "status": "todo",
+   "en": "Well then, I'll pour it into a bowl for you.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -68,8 +68,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 14,
    "jp": "ああ、サンキュ",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah, thanks.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -82,8 +82,8 @@
    "speaker": "コロネ",
    "orig_len": 12,
    "jp": "はい、どうぞ",
-   "en": "",
-   "status": "todo",
+   "en": "Here you are.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -96,8 +96,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 68,
    "jp": "ん？　なんだこの、シリアルに\\nしては妙に食欲をそそらない\\nニオイは……",
-   "en": "",
-   "status": "todo",
+   "en": "Hm? What's with this weirdly\\nunappetizing smell for cereal...?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "コロネ",
    "orig_len": 27,
    "jp": "え？\\nすごくいいにおいですの",
-   "en": "",
-   "status": "todo",
+   "en": "Oh? It smells absolutely wonderful, though!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -124,8 +124,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 41,
    "jp": "ん？　ちょっと待て、\\nこれって、まさか……",
-   "en": "",
-   "status": "todo",
+   "en": "Hm? Wait a second... Could this possibly be...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -138,8 +138,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 59,
    "jp": "コロネ、ちょっとこのお菓子の\\nパッケージ、見せてくれないか？",
-   "en": "",
-   "status": "todo",
+   "en": "Korone, could you show me\\nthe bag this snack came in?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -152,8 +152,8 @@
    "speaker": "コロネ",
    "orig_len": 8,
    "jp": "あ、はい",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, certainly.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -166,8 +166,8 @@
    "speaker": "コロネ",
    "orig_len": 26,
    "jp": "こちらになりますけれど……",
-   "en": "",
-   "status": "todo",
+   "en": "Here it is, if you'd like to see...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -180,8 +180,8 @@
    "speaker": "コロネ",
    "orig_len": 6,
    "jp": "きゃっ",
-   "en": "",
-   "status": "todo",
+   "en": "Eek!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -194,8 +194,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 58,
    "jp": "どれどれ……\\n『完全無添加！　\\nナチュラルブレンド　成犬用』",
-   "en": "",
-   "status": "todo",
+   "en": "Let's see here... \"100% Additive-Free!\\nNatural Blend, For Adult Dogs\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -208,8 +208,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 16,
    "jp": "や、やっぱり……",
-   "en": "",
-   "status": "todo",
+   "en": "I-I knew it...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -222,8 +222,8 @@
    "speaker": "コロネ",
    "orig_len": 18,
    "jp": "どうなさいました？",
-   "en": "",
-   "status": "todo",
+   "en": "Is something the matter?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -236,8 +236,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 28,
    "jp": "これ、ドッグフードじゃないか",
-   "en": "",
-   "status": "todo",
+   "en": "This is dog food, isn't it?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -250,8 +250,8 @@
    "speaker": "コロネ",
    "orig_len": 22,
    "jp": "え？　何か問題でも……",
-   "en": "",
-   "status": "todo",
+   "en": "Oh? Is there some problem with that...?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -264,8 +264,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 33,
    "jp": "大ありだよ。\\nこれは犬のごはんだぞ",
-   "en": "",
-   "status": "todo",
+   "en": "A huge one! This is food for dogs!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -278,8 +278,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 70,
    "jp": "確かに人間が食べても\\n害はないだろうけど、進んで\\n食べるものじゃないだろ",
-   "en": "",
-   "status": "todo",
+   "en": "Sure, it probably won't hurt a human to eat\\nit, but it's not something you eat by choice!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -292,8 +292,8 @@
    "speaker": "コロネ",
    "orig_len": 45,
    "jp": "そうなんですの？\\nおいしいですのに……ぽりぽり",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, really? It's so delicious,\\nthough... Crunch, crunch.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -306,8 +306,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 22,
    "jp": "いや、だから食うなって",
-   "en": "",
-   "status": "todo",
+   "en": "Hey, I just told you not to eat it!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -320,8 +320,8 @@
    "speaker": "コロネ",
    "orig_len": 4,
    "jp": "えー",
-   "en": "",
-   "status": "todo",
+   "en": "Aww...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -334,8 +334,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 62,
    "jp": "もっと人間らしいものを\\n食べようよ。\\n傍から見ててすごく変だから",
-   "en": "",
-   "status": "todo",
+   "en": "Let's eat more human-like food, okay?\\nIt looks super weird to anyone watching.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -348,8 +348,8 @@
    "speaker": "コロネ",
    "orig_len": 26,
    "jp": "そうですか……わかりました",
-   "en": "",
-   "status": "todo",
+   "en": "Is that so...? Very well, I understand.",
+   "status": "done",
    "notes": ""
   }
  ]

@@ -14,8 +14,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 18,
    "jp": "さあ、メシにするか",
-   "en": "",
-   "status": "todo",
+   "en": "All right, time to eat.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -28,8 +28,8 @@
    "speaker": "コロネ",
    "orig_len": 28,
    "jp": "そうですね。いただきましょう",
-   "en": "",
-   "status": "todo",
+   "en": "Indeed. Let's dig in.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,8 +42,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 22,
    "jp": "……あれ、お箸がないぞ",
-   "en": "",
-   "status": "todo",
+   "en": "...Huh? There aren't any chopsticks.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -56,8 +56,8 @@
    "speaker": "コロネ",
    "orig_len": 16,
    "jp": "お箸……ですか？",
-   "en": "",
-   "status": "todo",
+   "en": "Chopsticks... you say?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -70,8 +70,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 33,
    "jp": "箸がないと\\n食べられないじゃないか",
-   "en": "",
-   "status": "todo",
+   "en": "How are we supposed to\\neat without chopsticks?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -84,8 +84,8 @@
    "speaker": "コロネ",
    "orig_len": 26,
    "jp": "わたしは、大丈夫ですが……",
-   "en": "",
-   "status": "todo",
+   "en": "I shall be quite fine without them, though...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -98,8 +98,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 70,
    "jp": "『大丈夫ですが』じゃないだろ。\\n手づかみで食べるなんて\\nもってのほかだし",
-   "en": "",
-   "status": "todo",
+   "en": "Don't give me \"quite fine\"! Eating with your\\nbare hands is totally out of the question.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -112,8 +112,8 @@
    "speaker": "コロネ",
    "orig_len": 18,
    "jp": "手なんて使いません",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, I wouldn't use my hands.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,8 +126,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 39,
    "jp": "おいおい、犬食いなんて\\nもってのほかだぞ",
-   "en": "",
-   "status": "todo",
+   "en": "Whoa, hey! Eating like a dog is\\neven MORE out of the question!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -140,8 +140,8 @@
    "speaker": "コロネ",
    "orig_len": 8,
    "jp": "犬食い？",
-   "en": "",
-   "status": "todo",
+   "en": "Eating like a dog?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 92,
    "jp": "お皿に直接口をつけて食べる食べ方\\nのことだよ。犬みたいな食べ方\\nだから『犬食い』っていうんだよ",
-   "en": "",
-   "status": "todo",
+   "en": "Putting your face straight into the plate\\nto eat. It's called \"eating like a dog\"\\nbecause, well, that's what dogs do.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -168,8 +168,8 @@
    "speaker": "コロネ",
    "orig_len": 46,
    "jp": "ええっ！\\nそれが普通の食べ方では\\nないんですの？",
-   "en": "",
-   "status": "todo",
+   "en": "Oh my! You mean that isn't\\nthe normal way to eat?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -182,8 +182,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 80,
    "jp": "違うんだよ。だからコロネも、\\n犬食いじゃなく、イスに座って\\n手を使って食べないとな",
-   "en": "",
-   "status": "todo",
+   "en": "Of course not! You've gotta sit\\nin a chair and use your hands\\nwith chopsticks instead, Korone.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -196,8 +196,8 @@
    "speaker": "コロネ",
    "orig_len": 56,
    "jp": "ええっ！\\nでも、手を使わないほうが\\n早く食べられますし……",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, really?! But it's ever so much\\nfaster without using my hands...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -209,8 +209,8 @@
    "choice_count": 2,
    "orig_len": 66,
    "jp": "【さて、どうしようか…】\\nイスに座らせて食べさせる\\n犬食いを許可する",
-   "en": "",
-   "status": "todo",
+   "en": "[Now, what to do...]\\nMake her sit and eat properly\\nLet her eat like a dog",
+   "status": "done",
    "notes": ""
   }
  ]

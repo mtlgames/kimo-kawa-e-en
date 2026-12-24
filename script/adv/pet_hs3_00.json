@@ -14,8 +14,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 22,
    "jp": "お～、やってるやってる",
-   "en": "",
-   "status": "todo",
+   "en": "Whoa, look, it's going on!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -28,8 +28,8 @@
    "speaker": "ドリス",
    "orig_len": 22,
    "jp": "何ヲヤッテルンデスカ？",
-   "en": "",
-   "status": "todo",
+   "en": "What is going on?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,8 +42,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 10,
    "jp": "人形劇だよ",
-   "en": "",
-   "status": "todo",
+   "en": "A puppet show!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -56,8 +56,8 @@
    "speaker": "ドリス",
    "orig_len": 8,
    "jp": "人形劇！",
-   "en": "",
-   "status": "todo",
+   "en": "A puppet show!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -70,8 +70,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 41,
    "jp": "おまえ人形だから、\\nこういうのも好きだろう",
-   "en": "",
-   "status": "todo",
+   "en": "Since you're a puppet, I figured\\nyou'd like this kind of thing.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -84,8 +84,8 @@
    "speaker": "ドリス",
    "orig_len": 16,
    "jp": "ハイ。楽シミデス",
-   "en": "",
-   "status": "todo",
+   "en": "Yes. I am looking forward to it.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -98,8 +98,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 20,
    "jp": "お、そろそろ始まるぞ",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, looks like it's about to start.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -112,8 +112,8 @@
    "speaker": "ドリス",
    "orig_len": 12,
    "jp": "ドキドキ……",
-   "en": "",
-   "status": "todo",
+   "en": "My heart is racing...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,8 +126,8 @@
    "speaker": "ドリス",
    "orig_len": 32,
    "jp": "アレ？　ミナサン糸ガツイテマスネ",
-   "en": "",
-   "status": "todo",
+   "en": "Oh? Everyone has\\nstrings attached to them.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -140,8 +140,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 39,
    "jp": "ドリスだって、\\n最初はついてたじゃないか",
-   "en": "",
-   "status": "todo",
+   "en": "Hey, you had strings attached\\nto you at first too, Doris.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "ドリス",
    "orig_len": 70,
    "jp": "ソウデスガ……\\nジッサイニ人間ノ手デ動カシテ\\nイルノヲ見ルノハ初メテデス",
-   "en": "",
-   "status": "todo",
+   "en": "That is true, however... this is my first time\\nseeing human hands actually moving them.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -168,8 +168,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 43,
    "jp": "まあ、ドリスも自分の意思で\\n動いてるしな……",
-   "en": "",
-   "status": "todo",
+   "en": "Well, you move on your own will too, Doris...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -182,8 +182,8 @@
    "speaker": "ドリス",
    "orig_len": 55,
    "jp": "コノ糸ッテ、アノヨウニシテ\\n使ウノデスネ……ナルホド……",
-   "en": "",
-   "status": "todo",
+   "en": "So that is how these strings\\nare used... I see now...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -196,8 +196,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 30,
    "jp": "……って、初めて知ったのかよ！",
-   "en": "",
-   "status": "todo",
+   "en": "...Wait, you're only just finding that out?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -210,8 +210,8 @@
    "speaker": "ドリス",
    "orig_len": 26,
    "jp": "アア、人形劇ッテ、素敵……",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, puppet shows are truly wonderful...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -224,8 +224,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 35,
    "jp": "お、なかなか\\n気に入ってるみたいだな",
-   "en": "",
-   "status": "todo",
+   "en": "Whoa, looks like she's really into it.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -238,8 +238,8 @@
    "speaker": "ドリス",
    "orig_len": 72,
    "jp": "アノ糸カラ人間ノパワーガ\\n伝ワッテ、人形タチニ命ヲ\\n与エテイルノデスネ……",
-   "en": "",
-   "status": "todo",
+   "en": "Human energy flows through those\\nstrings, breathing life into the puppets...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -252,8 +252,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 84,
    "jp": "なんだ？　すごい目が爛々と\\nしてきてるぞ。しかも、手が微妙に\\nソワソワしてきてるし……",
-   "en": "",
-   "status": "todo",
+   "en": "What the...? Her eyes are\\nsparkling like crazy! And her\\nhands are twitching a little too...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -265,8 +265,8 @@
    "choice_count": 2,
    "orig_len": 64,
    "jp": "【さて、どうしようか…】\\nそっと手を握ってやる\\nもう少し様子を見る",
-   "en": "",
-   "status": "todo",
+   "en": "[Now, what to do...]\\nGently hold her hand\\nWait and see a bit longer",
+   "status": "done",
    "notes": ""
   },
   {
@@ -279,8 +279,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 96,
    "jp": "なんだか、落ち着きがなくなって\\nきてないか？　このままにしておく\\nのも、なんだか危険な気がする……",
-   "en": "",
-   "status": "todo",
+   "en": "Isn't she getting kinda restless? Leaving\\nher like this feels a little dangerous...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -293,8 +293,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 51,
    "jp": "なんとか、ドリスを落ち着かせる\\n方法は……あ、そうだ",
-   "en": "",
-   "status": "todo",
+   "en": "Is there some way to calm\\nDoris down...? Oh, I know.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -307,8 +307,8 @@
    "speaker": "ドリス",
    "orig_len": 20,
    "jp": "！！　海夢サン……？",
-   "en": "",
-   "status": "todo",
+   "en": "!! Kaimu-san...?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -321,8 +321,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 41,
    "jp": "ん？　大丈夫だから、\\nこのまま続きを見よう",
-   "en": "",
-   "status": "todo",
+   "en": "Hm? It's fine, let's just keep watching\\nthe rest of the show like this.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -335,8 +335,8 @@
    "speaker": "ドリス",
    "orig_len": 10,
    "jp": "ア……ハイ",
-   "en": "",
-   "status": "todo",
+   "en": "Oh... yes.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -349,8 +349,8 @@
    "speaker": "ドリス",
    "orig_len": 8,
    "jp": "…………",
-   "en": "",
-   "status": "todo",
+   "en": "...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -363,8 +363,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 84,
    "jp": "うん？　どうしたんだ、ドリス。\\n急に大人しくなったと思ったら、\\nいきなり握り返してきて",
-   "en": "",
-   "status": "todo",
+   "en": "Hm? What's up, Doris? One second\\nyou quiet down, and the next you're\\nsqueezing my hand right back.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -377,8 +377,8 @@
    "speaker": "ドリス",
    "orig_len": 68,
    "jp": "アア、イエ。……海夢サンノ手、\\n柔ラカクテ、温カイナト\\n思イマシテ……",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, no... I was just thinking how soft\\nand warm your hand is, Kaimu-san...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -391,8 +391,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 6,
    "jp": "えっ？",
-   "en": "",
-   "status": "todo",
+   "en": "Huh?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -405,8 +405,8 @@
    "speaker": "ドリス",
    "orig_len": 33,
    "jp": "ヤッパリイイデスネ……\\n人間ハ……",
-   "en": "",
-   "status": "todo",
+   "en": "They really are wonderful...\\nhumans, I mean...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -419,8 +419,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 12,
    "jp": "……ドリス？",
-   "en": "",
-   "status": "todo",
+   "en": "...Doris?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -433,8 +433,8 @@
    "speaker": "ドリス",
    "orig_len": 8,
    "jp": "…………",
-   "en": "",
-   "status": "todo",
+   "en": "...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -447,8 +447,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 66,
    "jp": "集中して劇を見てる……。\\nとりあえず、手を握って\\nよかったみたいだな",
-   "en": "",
-   "status": "todo",
+   "en": "She's totally focused on the\\nshow... Looks like holding her\\nhand was the right call after all.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -461,8 +461,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 88,
    "jp": "まあ、あんまり迷惑がかかるよう\\nならダメだけど、そんなに後ろに\\n迷惑かけてるわけでもないし",
-   "en": "",
-   "status": "todo",
+   "en": "Well, I wouldn't want her making\\na scene, though she's not really\\nbothering the folks behind us.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -475,8 +475,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 28,
    "jp": "もう少し様子を見てみるか……",
-   "en": "",
-   "status": "todo",
+   "en": "Guess I'll wait and see a bit longer...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -489,8 +489,8 @@
    "speaker": "ドリス",
    "orig_len": 57,
    "jp": "アア……人形ノ命ッテ、アノ腕カラ\\n吹キコマレテイクノデスネ",
-   "en": "",
-   "status": "todo",
+   "en": "Oh... So life is breathed into\\npuppets from those very arms...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -503,8 +503,8 @@
    "speaker": "ドリス",
    "orig_len": 20,
    "jp": "アノ腕……欲シイ……",
-   "en": "",
-   "status": "todo",
+   "en": "Those arms... I want them...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -517,8 +517,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 4,
    "jp": "え？",
-   "en": "",
-   "status": "todo",
+   "en": "Huh?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -531,8 +531,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 35,
    "jp": "あっ、おい、\\n立ち上がると、危な……",
-   "en": "",
-   "status": "todo",
+   "en": "Whoa, hey, don't stand up--that's danger--",
+   "status": "done",
    "notes": ""
   },
   {
@@ -545,8 +545,8 @@
    "speaker": "ドリス",
    "orig_len": 26,
    "jp": "アノ腕……ホシィ……ヨシ！",
-   "en": "",
-   "status": "todo",
+   "en": "Those arms... I want them... All right!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -559,8 +559,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 26,
    "jp": "あっ、こら！！　ドリス！！",
-   "en": "",
-   "status": "todo",
+   "en": "Hey, stop!! Doris!!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -573,8 +573,8 @@
    "speaker": "ドリス",
    "orig_len": 10,
    "jp": "えーいっ！",
-   "en": "",
-   "status": "todo",
+   "en": "Hi-yaaah!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -587,8 +587,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 16,
    "jp": "捕まえ……たっ！",
-   "en": "",
-   "status": "todo",
+   "en": "Got... cha!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -601,8 +601,8 @@
    "speaker": "ドリス",
    "orig_len": 32,
    "jp": "キャッ！　ハ、離シテクダサイッ！",
-   "en": "",
-   "status": "todo",
+   "en": "Eek! L-Let go of me, please!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -615,8 +615,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 88,
    "jp": "ダメだ！　人形を操ってる人に刃物\\nを向けたりなんかして、いったい\\n何をするつもりなんだ！？",
-   "en": "",
-   "status": "todo",
+   "en": "No way! Pointing a blade at\\nthe puppeteer--what on earth\\nwere you planning to do?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -629,8 +629,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 39,
    "jp": "誰かがケガでもしたら、\\nどうするんだ！？",
-   "en": "",
-   "status": "todo",
+   "en": "What would you do if someone got hurt?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -643,8 +643,8 @@
    "speaker": "ドリス",
    "orig_len": 61,
    "jp": "ダッテ……アノ人ノ肉ヲツケタラ、\\n人間ニナレルカモッテ、思ッテ",
-   "en": "",
-   "status": "todo",
+   "en": "B-Because... I thought if I\\nattached that person's flesh,\\nperhaps I could become human.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -657,8 +657,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 41,
    "jp": "肉をつけたらって……\\nそんなわけないだろ？",
-   "en": "",
-   "status": "todo",
+   "en": "Attach their flesh...? That's\\nobviously not how it works!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -671,8 +671,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 68,
    "jp": "ほら、ここで大人しく、\\nちゃんと座って観劇してるんだ。\\n刃物もしまって",
-   "en": "",
-   "status": "todo",
+   "en": "Come on, sit still right here and watch the\\nshow properly. And put that blade away!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -685,8 +685,8 @@
    "speaker": "ドリス",
    "orig_len": 12,
    "jp": "デ、デモ……",
-   "en": "",
-   "status": "todo",
+   "en": "B-But...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -699,8 +699,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 12,
    "jp": "でもじゃない",
-   "en": "",
-   "status": "todo",
+   "en": "No buts!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -713,8 +713,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 82,
    "jp": "まったく……どうしても刃物を\\nしまわない気だな？　言うことを\\n聞けない悪い子には……",
-   "en": "",
-   "status": "todo",
+   "en": "Good grief... You really refuse\\nto put that blade away, huh?\\nBad girls who won't listen...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -727,8 +727,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 18,
    "jp": "お尻ペンペン、だぞ",
-   "en": "",
-   "status": "todo",
+   "en": "are getting a Spanking!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -741,8 +741,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 47,
    "jp": "ふぅ……やっと刃物を\\nしまってくれたな。でも……",
-   "en": "",
-   "status": "todo",
+   "en": "Phew... She finally put\\nthe blade away. Though...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -755,8 +755,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 61,
    "jp": "刃物を振り回していたせいで、\\nみんな逃げていなくなっちゃったな",
-   "en": "",
-   "status": "todo",
+   "en": "Because she was waving a knife around,\\neverybody ran off and cleared out...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -769,8 +769,8 @@
    "speaker": "ドリス",
    "orig_len": 26,
    "jp": "……アウッ！　人形劇ガ……",
-   "en": "",
-   "status": "todo",
+   "en": "...Aww! The puppet show...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -783,8 +783,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 63,
    "jp": "まあ、これに懲りたら、人に刃物を\\n向けるなんてこと、やめるんだな",
-   "en": "",
-   "status": "todo",
+   "en": "Well, let this be a lesson--don't ever\\npoint a blade at people again, got it?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -797,8 +797,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 82,
    "jp": "ドリスが人間になりたい気持ちは\\nわかるけど、誰かを傷つけるような\\nマネはしちゃダメだ",
-   "en": "",
-   "status": "todo",
+   "en": "I get that you want to become\\nhuman, Doris, but you can't go\\naround hurting people for it.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -811,8 +811,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 68,
    "jp": "他人の心がわかって\\nあげられないやつは、\\n良い人間とは言えないんだぞ？",
-   "en": "",
-   "status": "todo",
+   "en": "Someone who can't understand\\nhow other people feel isn't much\\nof a good human, you know.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -825,8 +825,8 @@
    "speaker": "ドリス",
    "orig_len": 8,
    "jp": "ハイ……",
-   "en": "",
-   "status": "todo",
+   "en": "Yes...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -839,8 +839,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 53,
    "jp": "やれやれ。とりあえず、\\n反省してくれたみたいだけど……",
-   "en": "",
-   "status": "todo",
+   "en": "Good grief. Well, at least she\\nseems sorry for what she did...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -853,8 +853,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 61,
    "jp": "でも、ドリスたちには、ドリスたち\\nなりの気持ちがあるんだもんな",
-   "en": "",
-   "status": "todo",
+   "en": "Still, Doris and the others have\\nfeelings of their own, too.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -867,8 +867,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 94,
    "jp": "思わずお尻を叩く強行に出ちゃった\\nけど、ちゃんとその辺のことも\\nわかってあげなきゃダメだよな……",
-   "en": "",
-   "status": "todo",
+   "en": "I ended up resorting to spanking her in\\nthe heat of the moment, but I really need\\nto understand where she's coming from...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -881,8 +881,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 53,
    "jp": "今度からは、なるべく体罰を\\n控えるようにしないとな……",
-   "en": "",
-   "status": "todo",
+   "en": "From now on, I should try to hold back on\\ncorporal punishment as much as I can...",
+   "status": "done",
    "notes": ""
   }
  ]

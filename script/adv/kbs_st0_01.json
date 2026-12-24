@@ -12,8 +12,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 22,
    "jp": "少し、休んだらどうだ？",
-   "en": "",
-   "status": "todo",
+   "en": "Why don't you rest for a bit?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -26,8 +26,8 @@
    "speaker": "コロネ",
    "orig_len": 53,
    "jp": "いえ、せっかく良い天気なので、\\n体を動かしたいんですの",
-   "en": "",
-   "status": "todo",
+   "en": "No, the weather is so lovely\\ntoday, I'd much rather get moving!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -40,8 +40,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 70,
    "jp": "うーん、確かに今日の空は\\n真っ青だからなぁ。\\nわからないでもないけど……",
-   "en": "",
-   "status": "todo",
+   "en": "Hmm, the sky really is bright\\nblue today, so I kinda get it, but...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -54,8 +54,8 @@
    "speaker": "コロネ",
    "orig_len": 12,
    "jp": "じぃぃー……",
-   "en": "",
-   "status": "todo",
+   "en": "Staaare...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -68,8 +68,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 80,
    "jp": "ああ、でも、ほらっ！　こうして\\n太陽の光を浴びてるだけでも、\\n気持ちいいもんだぞ？",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, hey, look! Just soaking up the sunshine\\nlike this feels pretty great too, right?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -82,8 +82,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 86,
    "jp": "夏だからちょっと暑いぐらいだけど\\nたまにはこうしてゆっくり日光浴を\\nして、体を休めなきゃ",
-   "en": "",
-   "status": "todo",
+   "en": "Sure, it's summer so it's a bit hot,\\nbut every now and then you gotta\\nsunbathe and give your body a rest.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -96,8 +96,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 68,
    "jp": "コロネ、普段からよく働いて\\nくれるし、いろいろと\\n忙しいみたいだし……",
-   "en": "",
-   "status": "todo",
+   "en": "You work so hard around here every\\nday, Korone, and you seem pretty\\nbusy with everything else too...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "コロネ",
    "orig_len": 66,
    "jp": "うーん、海夢さんがそこまで\\n言うなら、今日はゆっくり\\n休んでみますの",
-   "en": "",
-   "status": "todo",
+   "en": "Hmm, if you insist that much, Kaimu-san,\\nthen I suppose I shall take it easy today.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -124,8 +124,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 20,
    "jp": "ああ。そうするといい",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah. You do that.",
+   "status": "done",
    "notes": ""
   }
  ]

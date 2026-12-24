@@ -12,8 +12,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 26,
    "jp": "そんなこと言ってもダメだぞ",
-   "en": "",
-   "status": "todo",
+   "en": "Even so, no way.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -26,8 +26,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 80,
    "jp": "人間の世界で生きていくためには、\\nしっかり人間と同じ食べ方を\\n身につける必要がある",
-   "en": "",
-   "status": "todo",
+   "en": "If you're gonna live in the human world, you\\nneed to properly learn how humans eat.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -40,8 +40,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 37,
    "jp": "ほら、ちゃんとイスに座って。\\n箸持って",
-   "en": "",
-   "status": "todo",
+   "en": "Come on, sit properly in your\\nchair and pick up your chopsticks.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -54,8 +54,8 @@
    "speaker": "コロネ",
    "orig_len": 10,
    "jp": "はーい……",
-   "en": "",
-   "status": "todo",
+   "en": "All riiight...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -68,8 +68,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 78,
    "jp": "それじゃあ、食うか。\\n手で道具を使ってゆっくり味わって\\n食べるのも、いいもんだぞ",
-   "en": "",
-   "status": "todo",
+   "en": "Okay, let's eat. Taking your time\\nand savoring your food with\\nutensils is nice too, you know.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -82,8 +82,8 @@
    "speaker": "コロネ",
    "orig_len": 33,
    "jp": "うーん、そうですの？\\nそれでは……",
-   "en": "",
-   "status": "todo",
+   "en": "Hmm, is that so? Very well, then...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -96,8 +96,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 12,
    "jp": "いただきます",
-   "en": "",
-   "status": "todo",
+   "en": "Let's eat!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "コロネ",
    "orig_len": 20,
    "jp": "いただきます、ですの",
-   "en": "",
-   "status": "todo",
+   "en": "Let's eat, indeed!",
+   "status": "done",
    "notes": ""
   }
  ]

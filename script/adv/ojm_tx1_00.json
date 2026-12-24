@@ -14,8 +14,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 10,
    "jp": "あちゃーっ",
-   "en": "",
-   "status": "todo",
+   "en": "Aw, shoot!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -28,8 +28,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 72,
    "jp": "うーん、あと少しで自己ベスト\\n更新できたんだけど、\\n惜しかったなあ……ん？",
-   "en": "",
-   "status": "todo",
+   "en": "Man, I was so close to beating my\\npersonal best... What a shame. ...Huh?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,8 +42,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 10,
    "jp": "じーっ……",
-   "en": "",
-   "status": "todo",
+   "en": "Staaare...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -56,8 +56,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 82,
    "jp": "あれ、姶良じゃないか。クレーン\\nゲームをじーっと見つめちゃったり\\nして……品定めか？",
-   "en": "",
-   "status": "todo",
+   "en": "Hey, isn't that Aira? Staring dead at\\na claw machine... Sizing up the prizes?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -69,8 +69,8 @@
    "choice_count": 2,
    "orig_len": 48,
    "jp": "【さて、どうしようか…】\\n話しかける\\n話しかけない",
-   "en": "",
-   "status": "todo",
+   "en": "[Now, what to do...]\\nTalk to her\\nDon't talk to her",
+   "status": "done",
    "notes": ""
   },
   {
@@ -83,8 +83,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 14,
    "jp": "何見てるんだ？",
-   "en": "",
-   "status": "todo",
+   "en": "Whatcha looking at?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -97,8 +97,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 8,
    "jp": "あ、海夢",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, Kaimu!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -111,8 +111,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 29,
    "jp": "あのぬいぐるみが\\nほしいのか？",
-   "en": "",
-   "status": "todo",
+   "en": "Do you want that plushie?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -125,8 +125,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 49,
    "jp": "べっ、べつにそんなわけじゃ……\\nただ、見てただけで",
-   "en": "",
-   "status": "todo",
+   "en": "N-No, it's nothing like that...\\nI was just looking at it!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -138,8 +138,8 @@
    "choice_count": 2,
    "orig_len": 54,
    "jp": "【さて、どうしようか…】\\nとってあげる\\nアドバイスをする",
-   "en": "",
-   "status": "todo",
+   "en": "[Now, what to do...]\\nWin it for her\\nGive her advice",
+   "status": "done",
    "notes": ""
   },
   {
@@ -152,8 +152,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 55,
    "jp": "ふーん、あそこにあるのか……\\nよし、姶良、ちょっとどいて",
-   "en": "",
-   "status": "todo",
+   "en": "Hmm, so it's right over there...\\nAll right, Aira, step aside a sec.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -166,8 +166,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 6,
    "jp": "え！？",
-   "en": "",
-   "status": "todo",
+   "en": "Huh?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -180,8 +180,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 33,
    "jp": "よし、右がこの辺で、\\n奥が……っと",
-   "en": "",
-   "status": "todo",
+   "en": "Okay, right about here, and back to... there!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -194,8 +194,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 6,
    "jp": "あ……",
-   "en": "",
-   "status": "todo",
+   "en": "Ah...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -208,8 +208,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 33,
    "jp": "よし取れたぞ、\\nこのまま行けば……",
-   "en": "",
-   "status": "todo",
+   "en": "Nice, got it! If it holds all the way...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -222,8 +222,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 16,
    "jp": "うそ、一回で……",
-   "en": "",
-   "status": "todo",
+   "en": "No way, on the first try...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -236,8 +236,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 10,
    "jp": "ほら、姶良",
-   "en": "",
-   "status": "todo",
+   "en": "Here you go, Aira.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -250,8 +250,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 4,
    "jp": "え？",
-   "en": "",
-   "status": "todo",
+   "en": "Huh?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -264,8 +264,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 33,
    "jp": "欲しかったんだろ？\\nこのぬいぐるみ",
-   "en": "",
-   "status": "todo",
+   "en": "You wanted this plushie, right?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -278,8 +278,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 84,
    "jp": "べっ、別に……そんなこと一言も\\n言ってないわよ！　ただ見てた\\nだけって、言ったでしょ？",
-   "en": "",
-   "status": "todo",
+   "en": "N-Not really! I never said a single\\nword about wanting it! I told\\nyou I was just looking, didn't I?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -292,8 +292,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 49,
    "jp": "あ、いらなかったのか。\\nじゃあ、他の適当な子に……",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, you don't want it? Guess I'll\\njust give it to some other girl...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -306,8 +306,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 53,
    "jp": "しょ、しょーがないからっ！\\n特別に、もらってあげるわっ",
-   "en": "",
-   "status": "todo",
+   "en": "W-Well, if you insist! I'll make an\\nexception and take it off your hands!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -320,8 +320,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 50,
    "jp": "なんだ、\\nやっぱり欲しかったんじゃないか。\\nはいコレ",
-   "en": "",
-   "status": "todo",
+   "en": "So you DID want it after all. Here.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -334,8 +334,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 16,
    "jp": "あ、ありが……と",
-   "en": "",
-   "status": "todo",
+   "en": "Th-Thank... you.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -348,8 +348,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 4,
    "jp": "ん？",
-   "en": "",
-   "status": "todo",
+   "en": "Hm?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -362,8 +362,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 47,
    "jp": "な、なんでもない！\\nそんなにじろじろ見ないでよ！",
-   "en": "",
-   "status": "todo",
+   "en": "N-Nothing! Quit staring at me like that!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -376,8 +376,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 12,
    "jp": "やれやれ……",
-   "en": "",
-   "status": "todo",
+   "en": "Good grief...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -390,8 +390,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 74,
    "jp": "どれ、見せてみろ……ああ、\\nあそこなら簡単だよ、\\nきっと姶良にも取れると思う",
-   "en": "",
-   "status": "todo",
+   "en": "Here, let me see... Oh, that spot's easy.\\nI bet even you could grab it, Aira.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -404,8 +404,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 4,
    "jp": "え？",
-   "en": "",
-   "status": "todo",
+   "en": "Huh?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -418,8 +418,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 58,
    "jp": "ただぬいぐるみの重心が\\nちょっと頭のほうに\\n傾いてるから……",
-   "en": "",
-   "status": "todo",
+   "en": "Only thing is, the plushie's center of\\ngravity leans a bit toward its head, so...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -432,8 +432,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 74,
    "jp": "首のちょっと上の辺にアームが\\n来るようにすれば、わりとすんなり\\n取れるはずだ",
-   "en": "",
-   "status": "todo",
+   "en": "If you line the claw up just above its neck,\\nit should lift right out pretty cleanly.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -446,8 +446,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 66,
    "jp": "なっ……わ、私は別に、\\nあれが欲しくて見てたわけじゃ\\nないんだからっ",
-   "en": "",
-   "status": "todo",
+   "en": "Wh--?! I-I wasn't looking at it\\nbecause I wanted it or anything!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -460,8 +460,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 28,
    "jp": "あ、そうなんだ。なーんだ……",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, really? Aw, shucks...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -474,8 +474,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 51,
    "jp": "さ、ココにいてもやることないし、\\nさっさと帰りましょ",
-   "en": "",
-   "status": "todo",
+   "en": "C-Come on, there's nothing to do here\\nanyway, so let's head home already!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -488,8 +488,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 57,
    "jp": "そうだなあ。俺も遊ぶもんは\\nだいたい遊んだし、帰るとするか",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah, fair enough. I've pretty\\nmuch played everything I wanted\\nto anyway, so let's head back.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -502,8 +502,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 39,
    "jp": "じっと見つめて……\\n狙いを定めてるのかな",
-   "en": "",
-   "status": "todo",
+   "en": "She's staring so intently...\\nMust be lining up her target.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -516,8 +516,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 64,
    "jp": "話しかけて気を散らせると\\nまずいから、ここは\\nそっとしておくか……",
-   "en": "",
-   "status": "todo",
+   "en": "I'd feel bad if talking to her broke her\\nfocus, so maybe I'll just leave her be...",
+   "status": "done",
    "notes": ""
   }
  ]

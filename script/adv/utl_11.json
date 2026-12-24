@@ -11,8 +11,8 @@
    "choice_count": 2,
    "orig_len": 76,
    "jp": "【姶良の必須フラグセット】\\n必須イベントを１進行\\n必須イベントを１進行（予備）",
-   "en": "",
-   "status": "todo",
+   "en": "[Aira Required Flag Setup]\\nAdvance required event by 1\\nAdvance required event by 1 (Spare)",
+   "status": "done",
    "notes": "debug utility script (unreachable)"
   },
   {
@@ -25,8 +25,8 @@
    "speaker": "",
    "orig_len": 30,
    "jp": "必須イベントを１進行させました",
-   "en": "",
-   "status": "todo",
+   "en": "Advanced required event by 1.",
+   "status": "done",
    "notes": "debug utility script (unreachable)"
   },
   {
@@ -39,8 +39,8 @@
    "speaker": "",
    "orig_len": 30,
    "jp": "必須イベントを１進行させました",
-   "en": "",
-   "status": "todo",
+   "en": "Advanced required event by 1.",
+   "status": "done",
    "notes": "debug utility script (unreachable)"
   }
  ]

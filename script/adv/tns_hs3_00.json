@@ -14,8 +14,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 43,
    "jp": "さーて、今日のごはんは\\n何にしようか……ん？",
-   "en": "",
-   "status": "todo",
+   "en": "All right, what should I make\\nfor dinner today... Hm?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -28,8 +28,8 @@
    "speaker": "サリエル",
    "orig_len": 43,
    "jp": "うーん、そう簡単には、\\n見つかりませんか……",
-   "en": "",
-   "status": "todo",
+   "en": "Hmm, I suppose they\\nwon't turn up that easily...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,8 +42,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 24,
    "jp": "あれ、サリエルじゃないか",
-   "en": "",
-   "status": "todo",
+   "en": "Hey, isn't that Sariel?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -56,8 +56,8 @@
    "speaker": "サリエル",
    "orig_len": 10,
    "jp": "ああ、海夢",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, Kaimu.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -70,8 +70,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 28,
    "jp": "何やってるんだ？　探しモノ？",
-   "en": "",
-   "status": "todo",
+   "en": "What're you up to? Looking for something?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -84,8 +84,8 @@
    "speaker": "サリエル",
    "orig_len": 30,
    "jp": "ええ。ちょっと人を探してて……",
-   "en": "",
-   "status": "todo",
+   "en": "Yes. I'm looking for someone...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -98,8 +98,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 6,
    "jp": "ふうん",
-   "en": "",
-   "status": "todo",
+   "en": "Huh.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -112,8 +112,8 @@
    "speaker": "サリエル",
    "orig_len": 92,
    "jp": "ハニエルっていう名前の人でして、\\nこの町のどこかに住んでるって\\nところまでは突き止めたのですが",
-   "en": "",
-   "status": "todo",
+   "en": "Someone named Haniel. I've\\ntracked down that they live\\nsomewhere in this town, at least.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,8 +126,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 47,
    "jp": "なんだか、どっかで聞いたこと\\nあるような名前だな",
-   "en": "",
-   "status": "todo",
+   "en": "That name sounds kind of familiar somehow.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -140,8 +140,8 @@
    "speaker": "サリエル",
    "orig_len": 14,
    "jp": "ご存知ですか？",
-   "en": "",
-   "status": "todo",
+   "en": "Do you recognize it?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 55,
    "jp": "いや、知らないけど……\\nああ、おまえの名前に似てるんだな",
-   "en": "",
-   "status": "todo",
+   "en": "Nah, I don't know them... Oh, it\\njust sounds a lot like your name.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -168,8 +168,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 43,
    "jp": "日本人の名前じゃないだろうから、\\n外国人か？",
-   "en": "",
-   "status": "todo",
+   "en": "Doesn't sound like a Japanese\\nname, so a foreigner?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -182,8 +182,8 @@
    "speaker": "サリエル",
    "orig_len": 37,
    "jp": "いえ、私もそこまでは\\nわかりかねていて",
-   "en": "",
-   "status": "todo",
+   "en": "No, even I am not entirely\\ncertain about that.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -196,8 +196,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 16,
    "jp": "知らないのかよ！",
-   "en": "",
-   "status": "todo",
+   "en": "You don't even know?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -210,8 +210,8 @@
    "speaker": "サリエル",
    "orig_len": 14,
    "jp": "す、すみません",
-   "en": "",
-   "status": "todo",
+   "en": "I-I'm sorry.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -224,8 +224,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 45,
    "jp": "それで、この辺には他に\\n手がかりがあったのか？",
-   "en": "",
-   "status": "todo",
+   "en": "So, did you have any\\nother leads around here?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -238,8 +238,8 @@
    "speaker": "サリエル",
    "orig_len": 57,
    "jp": "いえ……判っているのは風間町の\\n住人だという情報だけでして",
-   "en": "",
-   "status": "todo",
+   "en": "No... All I know for sure is that they\\nare a resident of Kazama Town.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -252,8 +252,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 35,
    "jp": "また、ずいぶんと\\nあいまいな情報だな",
-   "en": "",
-   "status": "todo",
+   "en": "Man, that's some seriously vague info.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -266,8 +266,8 @@
    "speaker": "サリエル",
    "orig_len": 68,
    "jp": "そこで……人通りの多い\\n商店街なら、彼女も\\n出てくるかも知れないと……",
-   "en": "",
-   "status": "todo",
+   "en": "So I thought... if I waited in a busy shopping\\ndistrict like this, she might turn up...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -280,8 +280,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 49,
    "jp": "なるほど。それで商店街を\\nずっとうろついていた、と",
-   "en": "",
-   "status": "todo",
+   "en": "I see. So that's why you've been\\nwandering around the shopping district.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -294,8 +294,8 @@
    "speaker": "サリエル",
    "orig_len": 4,
    "jp": "はい",
-   "en": "",
-   "status": "todo",
+   "en": "Yes.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -308,8 +308,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 66,
    "jp": "もしかして、\\nお前が下界に下りてきたのも、\\nその人を探すためなのか？",
-   "en": "",
-   "status": "todo",
+   "en": "Wait, is looking for her the reason you\\ncame down to the mortal world, too?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -322,8 +322,8 @@
    "speaker": "サリエル",
    "orig_len": 35,
    "jp": "あ、ええ……\\nまあ、そんなトコロです",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, yes... Well, something like that.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -336,8 +336,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 20,
    "jp": "早く見つかるといいな",
-   "en": "",
-   "status": "todo",
+   "en": "Hope you find her soon.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -350,8 +350,8 @@
    "speaker": "サリエル",
    "orig_len": 22,
    "jp": "ええ。頑張って探します",
-   "en": "",
-   "status": "todo",
+   "en": "Yes. I'll do my best to find her.",
+   "status": "done",
    "notes": ""
   }
  ]

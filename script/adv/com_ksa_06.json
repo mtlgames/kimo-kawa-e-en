@@ -14,8 +14,8 @@
    "speaker": "サリエル",
    "orig_len": 41,
    "jp": "えーっと、ここがこうなって、\\nこっちが……",
-   "en": "",
-   "status": "todo",
+   "en": "Um, this part goes like this, and over here...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -28,8 +28,8 @@
    "speaker": "ドリス",
    "orig_len": 26,
    "jp": "ソウソウ、ソンナカンジデス",
-   "en": "",
-   "status": "todo",
+   "en": "Yes, yes, just like that.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,8 +42,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 26,
    "jp": "おお、二人で工作してるのか",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, are you two doing\\narts and crafts together?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -56,8 +56,8 @@
    "speaker": "サリエル",
    "orig_len": 24,
    "jp": "うん、これで完成……かな",
-   "en": "",
-   "status": "todo",
+   "en": "Yes, that should be complete... I think.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -70,8 +70,8 @@
    "speaker": "ドリス",
    "orig_len": 18,
    "jp": "ワタシモ、完成デス",
-   "en": "",
-   "status": "todo",
+   "en": "Mine is complete as well.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -84,8 +84,8 @@
    "speaker": "サリエル",
    "orig_len": 35,
    "jp": "なかなかいい出来だと\\n思いませんか？",
-   "en": "",
-   "status": "todo",
+   "en": "Don't you think it turned out rather nicely?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -98,8 +98,8 @@
    "speaker": "ドリス",
    "orig_len": 31,
    "jp": "ナカナカウマク\\nデキタデショウ？",
-   "en": "",
-   "status": "todo",
+   "en": "It turned out rather well, did it not?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -112,8 +112,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 10,
    "jp": "うーん……",
-   "en": "",
-   "status": "todo",
+   "en": "Hmm...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -125,8 +125,8 @@
    "choice_count": 3,
    "orig_len": 57,
    "jp": "【うーん……】\\nサリエルをほめる\\nドリスをほめる\\nお茶を濁す",
-   "en": "",
-   "status": "todo",
+   "en": "[Hmm...]\\nPraise Sariel\\nPraise Doris\\nDodge the question",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,8 +139,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 35,
    "jp": "サリエルの教会、\\nなかなかうまいな。",
-   "en": "",
-   "status": "todo",
+   "en": "Your church turned out pretty good, Sariel.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -153,8 +153,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 39,
    "jp": "大雑把だけど、\\n的を得てるっていうか……",
-   "en": "",
-   "status": "todo",
+   "en": "It's a bit rough around the edges, sure,\\nbut it really captures the essence...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -167,8 +167,8 @@
    "speaker": "サリエル",
    "orig_len": 28,
    "jp": "判ってもらえてうれしいです。",
-   "en": "",
-   "status": "todo",
+   "en": "I'm delighted that you appreciate it.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -181,8 +181,8 @@
    "speaker": "サリエル",
    "orig_len": 66,
    "jp": "教会は、父なる神が\\nいらっしゃるところですので、\\n一生懸命作りました",
-   "en": "",
-   "status": "todo",
+   "en": "A church is the house of God the Father,\\nafter all, so I poured my heart into it.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -195,8 +195,8 @@
    "speaker": "ドリス",
    "orig_len": 76,
    "jp": "ソ、ソンナ……ワタシノ作品\\nガ、ソンナコドモダマシナ\\n作品ニ負ケルダナンテ……",
-   "en": "",
-   "status": "todo",
+   "en": "Th-That cannot be... For my work\\nto lose to such child's play...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -209,8 +209,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 68,
    "jp": "さすがドリスだな！　\\nすごい作り慣れてる\\nっていうか……芸術に近いかも",
-   "en": "",
-   "status": "todo",
+   "en": "Leave it to you, Doris! You're a real pro\\nat making stuff... This is practically art.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -223,8 +223,8 @@
    "speaker": "ドリス",
    "orig_len": 22,
    "jp": "アリガトウゴザイマス。",
-   "en": "",
-   "status": "todo",
+   "en": "Thank you very much.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -237,8 +237,8 @@
    "speaker": "ドリス",
    "orig_len": 76,
    "jp": "普段カラ自分ノぱーつヲ\\n作ッテマスノデ、コレハ練習作\\nトイッタトコロデショウカ",
-   "en": "",
-   "status": "todo",
+   "en": "I routinely craft my own\\nparts, so I suppose you could\\ncall this a practice piece.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -251,8 +251,8 @@
    "speaker": "サリエル",
    "orig_len": 51,
    "jp": "やはり、神への忠誠心が\\n足りなかったのでしょうか……",
-   "en": "",
-   "status": "todo",
+   "en": "Was my devotion to God\\nstill lacking, after all...?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -265,8 +265,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 43,
    "jp": "うーん、どっちも上手に\\nできたんじゃないかな",
-   "en": "",
-   "status": "todo",
+   "en": "Hmm, I'd say you both did a pretty good job.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -279,8 +279,8 @@
    "speaker": "サリエル",
    "orig_len": 45,
    "jp": "白黒はっきりつけてもらわないと、\\n困ります……",
-   "en": "",
-   "status": "todo",
+   "en": "You really must make a clear-cut\\njudgment, or this won't do...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -293,8 +293,8 @@
    "speaker": "ドリス",
    "orig_len": 24,
    "jp": "ウマイコト逃ゲマシタワネ",
-   "en": "",
-   "status": "todo",
+   "en": "You dodged that quite\\ncleverly, did you not?",
+   "status": "done",
    "notes": ""
   }
  ]

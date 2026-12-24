@@ -14,8 +14,8 @@
    "speaker": "コロネ",
    "orig_len": 39,
    "jp": "うわあ、\\nお店がたくさん並んでいますの～",
-   "en": "",
-   "status": "todo",
+   "en": "Oh my, look at all the\\nshops lined up in a row~",
+   "status": "done",
    "notes": ""
   },
   {
@@ -28,8 +28,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 84,
    "jp": "商店街はいろんな種類の小さな店が\\nたくさん集まっているから、\\n普段の生活に、便利だよな",
-   "en": "",
-   "status": "todo",
+   "en": "The shopping district has all kinds\\nof little shops packed together, so\\nit's super handy for everyday stuff.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,8 +42,8 @@
    "speaker": "コロネ",
    "orig_len": 84,
    "jp": "はい！　一度の移動でたくさんの\\n買い物が楽しめるなんて……\\nなんて素敵な街なんでしょう",
-   "en": "",
-   "status": "todo",
+   "en": "Yes! To enjoy so much shopping in a single\\nouting... What a marvelous town this is!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -56,8 +56,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 18,
    "jp": "はは。大げさだなあ",
-   "en": "",
-   "status": "todo",
+   "en": "Haha. You're exaggerating.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -70,8 +70,8 @@
    "speaker": "コロネ",
    "orig_len": 82,
    "jp": "まあ、あちらに並んでいる\\nアクセサリ、すごくステキ……\\nもっと近くで見てみたいですの",
-   "en": "",
-   "status": "todo",
+   "en": "Oh my, the accessories on\\ndisplay over there are simply\\ngorgeous... I'd love a closer look.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -84,8 +84,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 41,
    "jp": "さあて、じゃあ今日の\\nご飯の材料でも買うか",
-   "en": "",
-   "status": "todo",
+   "en": "All right, guess I'll buy the\\ningredients for dinner tonight.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -98,8 +98,8 @@
    "speaker": "コロネ",
    "orig_len": 51,
    "jp": "海夢さん、あちらのほうが\\nちょっと見たいのですが……",
-   "en": "",
-   "status": "todo",
+   "en": "Kaimu-san, would you mind if\\nI took a quick peek over there...?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -112,8 +112,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 18,
    "jp": "いいけど、迷うなよ",
-   "en": "",
-   "status": "todo",
+   "en": "Sure, just don't get lost.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,8 +126,8 @@
    "speaker": "コロネ",
    "orig_len": 14,
    "jp": "気をつけますの",
-   "en": "",
-   "status": "todo",
+   "en": "I shall be careful!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -140,8 +140,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 55,
    "jp": "でも、やっぱり心配だなあ。\\n俺の目の届く範囲にしておけよ",
-   "en": "",
-   "status": "todo",
+   "en": "Actually, I'm still kinda worried... Stay\\nsomewhere I can see you, okay?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "コロネ",
    "orig_len": 6,
    "jp": "はい！",
-   "en": "",
-   "status": "todo",
+   "en": "Yes!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -168,8 +168,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 41,
    "jp": "それじゃあ、俺はこの辺で\\n食材を見てるから",
-   "en": "",
-   "status": "todo",
+   "en": "All right, I'll be around\\nhere picking up groceries.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -182,8 +182,8 @@
    "speaker": "コロネ",
    "orig_len": 35,
    "jp": "わかりましたですの！\\nではまた後ほど",
-   "en": "",
-   "status": "todo",
+   "en": "Understood! I'll see you in a moment, then.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -196,8 +196,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 30,
    "jp": "うん。くれぐれも遠くに行くなよ",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah. Whatever you do,\\ndon't wander off far.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -210,8 +210,8 @@
    "speaker": "コロネ",
    "orig_len": 6,
    "jp": "はーい",
-   "en": "",
-   "status": "todo",
+   "en": "Okaay~",
+   "status": "done",
    "notes": ""
   },
   {
@@ -224,8 +224,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 41,
    "jp": "さて。俺も、さっさと\\n買い物済ませちゃおう",
-   "en": "",
-   "status": "todo",
+   "en": "Now then. Better hurry up\\nand finish my shopping too.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -238,8 +238,8 @@
    "speaker": "コロネ",
    "orig_len": 41,
    "jp": "わあ、このネックレス、\\nすごくキレイですの",
-   "en": "",
-   "status": "todo",
+   "en": "Oh my, this necklace is ever so pretty!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -252,8 +252,8 @@
    "speaker": "コロネ",
    "orig_len": 39,
    "jp": "あら、このお帽子も\\nかわいらしくてステキ",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, and this hat is just adorable too!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -266,8 +266,8 @@
    "speaker": "コロネ",
    "orig_len": 64,
    "jp": "こちらのくまさんの\\nぬいぐるみ型ポーチも、\\n乙女心をくすぐりますの",
-   "en": "",
-   "status": "todo",
+   "en": "And this plush teddy bear pouch\\nsimply makes a maiden's heart flutter!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -280,8 +280,8 @@
    "speaker": "コロネ",
    "orig_len": 78,
    "jp": "あ、そうそう！　あちらには、\\nかわいらしいブーケの\\nアレンジもございましたし……",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, that's right! Over there\\nthey had the loveliest flower\\nbouquet arrangements as well...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -294,8 +294,8 @@
    "speaker": "コロネ",
    "orig_len": 53,
    "jp": "こちらにあるブラウスも、\\nフェミニンでキュートですの♪",
-   "en": "",
-   "status": "todo",
+   "en": "And this blouse right here\\nis so feminine and cute♪",
+   "status": "done",
    "notes": ""
   },
   {
@@ -308,8 +308,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 68,
    "jp": "よし、必要なものはだいたい\\nそろえたし、あとは重たい\\n水物を買えば……",
-   "en": "",
-   "status": "todo",
+   "en": "All right, that's about everything I needed.\\nJust gotta grab the heavy drinks and...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -322,8 +322,8 @@
    "speaker": "コロネ",
    "orig_len": 10,
    "jp": "海夢さーん",
-   "en": "",
-   "status": "todo",
+   "en": "Kaimu-saaan!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -336,8 +336,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 66,
    "jp": "お、何かいいもの、\\nあったか……って、おい、\\nなんて格好してるんだ！",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, find anything good-- Whoa, hey!\\nWhat on earth are you wearing?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -350,8 +350,8 @@
    "speaker": "コロネ",
    "orig_len": 55,
    "jp": "うふふ～っ。かわいいものを\\nたくさん見つけちゃいましたー",
-   "en": "",
-   "status": "todo",
+   "en": "Hee-hee~ I found ever so many cute things!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -364,8 +364,8 @@
    "speaker": "コロネ",
    "orig_len": 72,
    "jp": "こちらがハート柄のバッグで、\\nこの大きな水玉模様の\\nスカートもステキですの",
-   "en": "",
-   "status": "todo",
+   "en": "This is a heart-patterned bag, and this\\nskirt with big polka dots is just lovely!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -378,8 +378,8 @@
    "speaker": "コロネ",
    "orig_len": 70,
    "jp": "レースをふんだんにあしらった\\nエプロンとか、ガラス玉の\\nブレスレット……",
-   "en": "",
-   "status": "todo",
+   "en": "An apron lavishly trimmed with\\nlace, a glass-bead bracelet...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -392,8 +392,8 @@
    "speaker": "コロネ",
    "orig_len": 22,
    "jp": "で、こちらがですね……",
-   "en": "",
-   "status": "todo",
+   "en": "And over here, you see...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -406,8 +406,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 30,
    "jp": "ちょっと、ストップ、ストップ！",
-   "en": "",
-   "status": "todo",
+   "en": "Hold it, stop, stop!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -420,8 +420,8 @@
    "speaker": "コロネ",
    "orig_len": 12,
    "jp": "なんですの？",
-   "en": "",
-   "status": "todo",
+   "en": "Yes, what is it?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -434,8 +434,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 62,
    "jp": "コロネ、そんなにたくさん\\n買い物したのか？　\\nお金はどうしたんだ",
-   "en": "",
-   "status": "todo",
+   "en": "Korone, did you buy all of that?!\\nWhere'd you get the money?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -448,8 +448,8 @@
    "speaker": "コロネ",
    "orig_len": 39,
    "jp": "買い物？　お金？　\\nそれってなんですの？",
-   "en": "",
-   "status": "todo",
+   "en": "Buy? Money? What are those?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -462,8 +462,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 64,
    "jp": "『なんですの？』って……\\nおいおい！　そりゃ、\\n万引きじゃないか！",
-   "en": "",
-   "status": "todo",
+   "en": "\"What are those?\" ...Whoa,\\nhold on! That's shoplifting!!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -476,8 +476,8 @@
    "speaker": "コロネ",
    "orig_len": 8,
    "jp": "万引き？",
-   "en": "",
-   "status": "todo",
+   "en": "Shoplifting?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -490,8 +490,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 88,
    "jp": "お金を払わずにお店の商品を\\n持っていくのは、犯罪なんだよ！\\nコロネ。今すぐ全部戻してこい！",
-   "en": "",
-   "status": "todo",
+   "en": "Taking goods from a shop without\\npaying is a crime! Go put every\\nsingle thing back right now, Korone!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -504,8 +504,8 @@
    "speaker": "コロネ",
    "orig_len": 24,
    "jp": "え～っ。だめですか……？",
-   "en": "",
-   "status": "todo",
+   "en": "Aww~ Are you sure I can't keep them...?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -518,8 +518,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 66,
    "jp": "もってきていいのは、\\n店の人にちゃんとお金を\\n払って買ったものだけ！",
-   "en": "",
-   "status": "todo",
+   "en": "You're only allowed to take things\\nyou properly pay the shopkeeper for!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -532,8 +532,8 @@
    "speaker": "コロネ",
    "orig_len": 43,
    "jp": "うう、よくわかりませんが、\\nわかりました……",
-   "en": "",
-   "status": "todo",
+   "en": "Ooh, I don't quite follow, but very well...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -546,8 +546,8 @@
    "speaker": "コロネ",
    "orig_len": 66,
    "jp": "うう、しょんぼりですの。\\nせっかくどれも、\\nかわいかったですのに……",
-   "en": "",
-   "status": "todo",
+   "en": "Ooh, I'm ever so disappointed... And every\\nlast one of them was so adorable, too...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -560,8 +560,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 84,
    "jp": "仕方がないよ。可愛いからといって\\n勝手にお店の商品を\\n持ち出さないのが、ルールだからね",
-   "en": "",
-   "status": "todo",
+   "en": "It can't be helped. Just because\\nsomething's cute doesn't mean you can\\nwalk off with store goods--that's the rule.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -574,8 +574,8 @@
    "speaker": "コロネ",
    "orig_len": 6,
    "jp": "はーい",
-   "en": "",
-   "status": "todo",
+   "en": "All riiight...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -588,8 +588,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 90,
    "jp": "しかし、商店街のお店の人とか、\\nあれだけジャラジャラさせてたのに\\n誰も気付かなかったってのは",
-   "en": "",
-   "status": "todo",
+   "en": "Still, the fact that nobody in the\\nshopping district noticed her\\njingling around with all that stuff...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -602,8 +602,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 34,
    "jp": "よかったというか、なんというか……",
-   "en": "",
-   "status": "todo",
+   "en": "I guess I'm relieved, or... I don't even know...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -616,8 +616,8 @@
    "speaker": "コロネ",
    "orig_len": 41,
    "jp": "でも……\\nあれは本当にかわいかったんですの",
-   "en": "",
-   "status": "todo",
+   "en": "Still... that one really was so very cute.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -630,8 +630,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 6,
    "jp": "何が？",
-   "en": "",
-   "status": "todo",
+   "en": "Which one?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -644,8 +644,8 @@
    "speaker": "コロネ",
    "orig_len": 63,
    "jp": "お花のブローチがあったんですの。\\nそれはそれは、かわいらしい……",
-   "en": "",
-   "status": "todo",
+   "en": "There was a flower brooch, you\\nsee. It was oh so utterly charming...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -658,8 +658,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 24,
    "jp": "ふうん。どんなのなんだ？",
-   "en": "",
-   "status": "todo",
+   "en": "Huh. What's it look like?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -672,8 +672,8 @@
    "speaker": "コロネ",
    "orig_len": 10,
    "jp": "あれですの",
-   "en": "",
-   "status": "todo",
+   "en": "That one right there.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -686,8 +686,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 68,
    "jp": "ああ、あれか……\\n５００円のやつだな。\\nまあそんなに高くはないんだ……",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, that one... It's 500 yen.\\nWell, that's not too expensive...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -699,8 +699,8 @@
    "choice_count": 2,
    "orig_len": 54,
    "jp": "【さて、どうしようか…】\\nコロネに買ってやる\\n我慢させる",
-   "en": "",
-   "status": "todo",
+   "en": "[Now, what to do...]\\nBuy it for Korone\\nMake her go without",
+   "status": "done",
    "notes": ""
   },
   {
@@ -713,8 +713,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 28,
    "jp": "しょうがないな。今回だけだぞ",
-   "en": "",
-   "status": "todo",
+   "en": "All right, fine. Just this once, okay?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -727,8 +727,8 @@
    "speaker": "コロネ",
    "orig_len": 4,
    "jp": "え？",
-   "en": "",
-   "status": "todo",
+   "en": "Oh?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -741,8 +741,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 4,
    "jp": "ほら",
-   "en": "",
-   "status": "todo",
+   "en": "Here.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -755,8 +755,8 @@
    "speaker": "コロネ",
    "orig_len": 70,
    "jp": "え？　これはなんですの？\\nピカピカしていて、\\nとてもキレイですけれど……",
-   "en": "",
-   "status": "todo",
+   "en": "Oh? What is this? It's so\\nshiny and pretty, though...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -769,8 +769,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 86,
    "jp": "それが『お金』だよ。ほら、この\\nブローチについている値札に\\n書いてあるのと同じ数字だろ？",
-   "en": "",
-   "status": "todo",
+   "en": "That's \"money.\" Look, see how it's the same\\nnumber written on the brooch's price tag?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -783,8 +783,8 @@
    "speaker": "コロネ",
    "orig_len": 16,
    "jp": "あ……本当ですわ",
-   "en": "",
-   "status": "todo",
+   "en": "Oh... Why, so it is!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -797,8 +797,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 39,
    "jp": "それを使って、\\nあのブローチ買ってこいよ",
-   "en": "",
-   "status": "todo",
+   "en": "Go use that and buy the brooch.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -811,8 +811,8 @@
    "speaker": "コロネ",
    "orig_len": 20,
    "jp": "え？　いいんですの？",
-   "en": "",
-   "status": "todo",
+   "en": "Oh? May I really?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -825,8 +825,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 47,
    "jp": "ま。こうして買うんだよ、\\nっていう実習ってことで",
-   "en": "",
-   "status": "todo",
+   "en": "Sure. Think of it as hands-on\\npractice for how shopping works.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -839,8 +839,8 @@
    "speaker": "コロネ",
    "orig_len": 35,
    "jp": "海夢さん……\\nありがとうございます！",
-   "en": "",
-   "status": "todo",
+   "en": "Kaimu-san... Thank you ever so much!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -853,8 +853,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 20,
    "jp": "ほら、早く行ってこい",
-   "en": "",
-   "status": "todo",
+   "en": "Come on, go on already.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -867,8 +867,8 @@
    "speaker": "コロネ",
    "orig_len": 55,
    "jp": "はい！　すいませーん、\\nこのブローチ、いただけませんか？",
-   "en": "",
-   "status": "todo",
+   "en": "Yes! Excuse meee, might I\\npurchase this brooch, please?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -881,8 +881,8 @@
    "speaker": "コロネ",
    "orig_len": 41,
    "jp": "海夢さーん、わたし、\\n買い物できましたわ！",
-   "en": "",
-   "status": "todo",
+   "en": "Kaimu-saaan! I went shopping all by myself!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -895,8 +895,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 55,
    "jp": "うん。人間界ではそうやって、\\n欲しいものを手に入れるんだ",
-   "en": "",
-   "status": "todo",
+   "en": "Yep. That's how you get the things\\nyou want in the Human World.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -909,8 +909,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 45,
    "jp": "だからもう、\\n勝手に店のものを持っていくなよ？",
-   "en": "",
-   "status": "todo",
+   "en": "So don't go taking stuff from shops\\nwithout paying ever again, okay?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -923,8 +923,8 @@
    "speaker": "コロネ",
    "orig_len": 6,
    "jp": "はい！",
-   "en": "",
-   "status": "todo",
+   "en": "Yes, I promise!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -937,8 +937,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 90,
    "jp": "まあ、我慢するしかないな。\\n人間界では、好きなものを好きな\\nだけもらえるって世界じゃないから",
-   "en": "",
-   "status": "todo",
+   "en": "Well, you'll just have to hold back.\\nIn the Human World, you can't just\\ntake whatever you want for free.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -951,8 +951,8 @@
    "speaker": "コロネ",
    "orig_len": 8,
    "jp": "はい……",
-   "en": "",
-   "status": "todo",
+   "en": "Yes...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -965,8 +965,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 78,
    "jp": "ちょっと厳しいかな。\\nでも、ここで甘やかしちゃうと、\\nコロネのためにはならないし",
-   "en": "",
-   "status": "todo",
+   "en": "Maybe I'm being a little harsh. Still, spoiling\\nyou now won't do you any good, Korone.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -979,8 +979,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 37,
    "jp": "それはコロネも\\nわかってくれてるよな？",
-   "en": "",
-   "status": "todo",
+   "en": "You understand that too, right, Korone?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -993,8 +993,8 @@
    "speaker": "コロネ",
    "orig_len": 55,
    "jp": "はい。下界にきたからには、\\n下界のしきたりに従いませんと",
-   "en": "",
-   "status": "todo",
+   "en": "Yes. Now that I am on the surface,\\nI must abide by its customs.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1007,8 +1007,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 52,
    "jp": "しきたりって、\\nなんか違う気がするけど……\\nま、いっか",
-   "en": "",
-   "status": "todo",
+   "en": "\"Customs\" feels a little off,\\nsomehow... Oh well, whatever.",
+   "status": "done",
    "notes": ""
   }
  ]

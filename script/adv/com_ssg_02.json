@@ -14,8 +14,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 29,
    "jp": "ほらほら、海夢、\\nこっちこっち",
-   "en": "",
-   "status": "todo",
+   "en": "Come on, Kaimu, over here, over here!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -28,8 +28,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 21,
    "jp": "はいはい。\\n今行くから",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah, yeah. I'm coming.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,8 +42,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 41,
    "jp": "ほら、やっぱりあたしの\\nカンは当ってたわ！",
-   "en": "",
-   "status": "todo",
+   "en": "See? My intuition was spot-on after all!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -56,8 +56,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 35,
    "jp": "この辺、ミツバが\\nたくさん生えてる！",
-   "en": "",
-   "status": "todo",
+   "en": "There's tons of mitsuba\\ngrowing around here!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -70,8 +70,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 8,
    "jp": "本当だな",
-   "en": "",
-   "status": "todo",
+   "en": "You're right.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -84,8 +84,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 55,
    "jp": "よーし、たくさん摘んで、\\nみんなをびっくりさせちゃおう！",
-   "en": "",
-   "status": "todo",
+   "en": "Alright, let's pick a whole\\nbunch and blow everyone away!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -98,8 +98,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 16,
    "jp": "そうだな……あっ",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah... Oh!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -112,8 +112,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 12,
    "jp": "どうしたの？",
-   "en": "",
-   "status": "todo",
+   "en": "What's wrong?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,8 +126,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 24,
    "jp": "あそこ……蜂の巣があるぞ",
-   "en": "",
-   "status": "todo",
+   "en": "Over there... There's a beehive.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -140,8 +140,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 18,
    "jp": "え、ウソ？　やだ！",
-   "en": "",
-   "status": "todo",
+   "en": "Wait, seriously? No thanks!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 49,
    "jp": "今のところ、近くに蜂は\\n飛んでないみたいだけど……",
-   "en": "",
-   "status": "todo",
+   "en": "Doesn't look like any bees are flying\\naround nearby right now, though...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -167,8 +167,8 @@
    "choice_count": 2,
    "orig_len": 66,
    "jp": "【蜂は飛んでない……】\\n様子を見ながら摘む\\n安全第一で違う場所を探す",
-   "en": "",
-   "status": "todo",
+   "en": "[No bees flying around...]\\nPick while keeping an eye out\\nPlay it safe and look elsewhere",
+   "status": "done",
    "notes": ""
   },
   {
@@ -181,8 +181,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 45,
    "jp": "せっかくコレだけの量のミツバを\\n見つけたんだ。",
-   "en": "",
-   "status": "todo",
+   "en": "We went to all the trouble\\nof finding this much mitsuba.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -195,8 +195,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 49,
    "jp": "蜂の巣まで少し距離があるし、\\n様子を見ながら摘むか",
-   "en": "",
-   "status": "todo",
+   "en": "The hive's a bit of a ways off, so let's\\npick carefully while keeping an eye out.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -209,8 +209,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 42,
    "jp": "うん。\\nもしかしたらカラの巣\\nかもしれないし",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah. For all we know, the\\nhive might even be empty.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -223,8 +223,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 24,
    "jp": "うん、結構採れた……かな",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah, we got a pretty good haul... I think.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -237,8 +237,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 39,
    "jp": "そうね。\\nコレだけ獲れれば、もう満足かな",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah. With this much, I think I'm satisfied.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -251,8 +251,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 8,
    "jp": "……ん？",
-   "en": "",
-   "status": "todo",
+   "en": "...Hm?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -265,8 +265,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 8,
    "jp": "きゃっ！",
-   "en": "",
-   "status": "todo",
+   "en": "Eek!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -279,8 +279,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 45,
    "jp": "わあっ、摘んだミツバの中に\\n一匹紛れ込んでた！",
-   "en": "",
-   "status": "todo",
+   "en": "Whoa, a bee got mixed into\\nthe mitsuba we picked!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -293,8 +293,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 46,
    "jp": "きゃーっ！　\\nこ、怖いっ！！　\\nとってとって！！",
-   "en": "",
-   "status": "todo",
+   "en": "Kyaaah! I-It's scary!! Get it off, get it off!!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -307,8 +307,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 41,
    "jp": "よ、よし。怒らせないように、\\nそ～っと……",
-   "en": "",
-   "status": "todo",
+   "en": "O-Okay. Nice and gently,\\nso I don't make it mad...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -321,8 +321,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 28,
    "jp": "よかった……向こうにいったぞ",
-   "en": "",
-   "status": "todo",
+   "en": "Phew... It flew away.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -335,8 +335,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 28,
    "jp": "ひぃ～っ、こ、怖かったぁ……",
-   "en": "",
-   "status": "todo",
+   "en": "Eek~ Th-That was terrifying...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -349,8 +349,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 39,
    "jp": "やっぱり、ここは\\nちょっと危なかったな。",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah, this spot really was too risky.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -363,8 +363,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 51,
    "jp": "これ以上蜂を怒らせる前に\\nさっさとここから離れよう！",
-   "en": "",
-   "status": "todo",
+   "en": "Let's get out of here quick before\\nwe make any more bees angry!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -377,8 +377,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 12,
    "jp": "そ、そうね！",
-   "en": "",
-   "status": "todo",
+   "en": "G-Good idea!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -391,8 +391,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 37,
    "jp": "ここまで逃げたら、\\nもう大丈夫……かな",
-   "en": "",
-   "status": "todo",
+   "en": "We're probably safe now that\\nwe've run this far... right?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -405,8 +405,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 22,
    "jp": "そ、そうね……あっ！！",
-   "en": "",
-   "status": "todo",
+   "en": "Y-Yeah... Oh!!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -419,8 +419,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 10,
    "jp": "どうした？",
-   "en": "",
-   "status": "todo",
+   "en": "What's wrong?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -433,8 +433,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 55,
    "jp": "せっかく摘んだミツバ、\\n向こうにおいてきたままだった……",
-   "en": "",
-   "status": "todo",
+   "en": "We left all the mitsuba we\\npicked back over there...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -447,8 +447,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 58,
    "jp": "まあ、しょうがないよ。\\nあそこには蜂もいるんだし。\\n諦めよう",
-   "en": "",
-   "status": "todo",
+   "en": "Well, nothing we can do. There are bees\\nover there, after all. Let's just give it up.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -461,8 +461,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 20,
    "jp": "う、うん……あ、あの",
-   "en": "",
-   "status": "todo",
+   "en": "Y-Yeah... U-Um...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -475,8 +475,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 4,
    "jp": "ん？",
-   "en": "",
-   "status": "todo",
+   "en": "Hm?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -489,8 +489,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 41,
    "jp": "さっきは……蜂、\\nとってくれて……ありがと",
-   "en": "",
-   "status": "todo",
+   "en": "Earlier... thanks for\\ngetting that bee off me...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -503,8 +503,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 35,
    "jp": "え？　何？　\\nよく聞こえなかったけど",
-   "en": "",
-   "status": "todo",
+   "en": "Huh? What? I didn't quite catch that.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -517,8 +517,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 31,
    "jp": "いいの！　\\nさ、次の場所探そっ！",
-   "en": "",
-   "status": "todo",
+   "en": "Never mind! Come on, let's\\nlook for the next spot!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -531,8 +531,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 17,
    "jp": "？　\\nお、おう……",
-   "en": "",
-   "status": "todo",
+   "en": "...? S-Sure...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -545,8 +545,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 51,
    "jp": "うーん、せっかく見つけたけど、\\n蜂がいるんじゃあなあ",
-   "en": "",
-   "status": "todo",
+   "en": "Hmm, it's a shame after finding\\nit, but if there's bees around...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -559,8 +559,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 58,
    "jp": "えーっ、まだ蜂の巣まで\\n結構距離があるし、大丈夫よ、\\nきっと",
-   "en": "",
-   "status": "todo",
+   "en": "Aww, the hive's still pretty\\nfar away. I'm sure we'll be fine!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -573,8 +573,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 64,
    "jp": "そんなの、摘み始めたら夢中に\\nなって絶対近くまで\\n行っちゃうってば",
-   "en": "",
-   "status": "todo",
+   "en": "Once we start picking, we'll get\\ntotally absorbed and end up\\nright next to it, I guarantee it.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -587,8 +587,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 47,
    "jp": "大丈夫だって。\\nあそこの木のところまでにするから",
-   "en": "",
-   "status": "todo",
+   "en": "It'll be fine, I swear! We'll\\nstop at that tree over there.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -601,8 +601,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 80,
    "jp": "だーめ。ここは安全第一だ。\\nさされてからじゃ遅いんだぞ。\\n諦めて、違う場所を探そう",
-   "en": "",
-   "status": "todo",
+   "en": "No way. Safety first. It'll be too\\nlate once you get stung. Let's give\\nit up and look somewhere else.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -615,8 +615,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 70,
    "jp": "しょ、しょうがないわね……\\nそこまで言うなら……\\nここは、諦めてあげるわ",
-   "en": "",
-   "status": "todo",
+   "en": "W-Well, if you insist that much... I\\nsuppose I can let this spot go for you.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -629,8 +629,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 68,
    "jp": "うんうん。\\n……あ、ほら、あの辺とか、\\nたくさん生えてそうじゃないか？",
-   "en": "",
-   "status": "todo",
+   "en": "There we go. ...Oh, hey, doesn't it look\\nlike there's a ton growing over there?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -643,8 +643,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 58,
    "jp": "あ、本当ね。\\nそれじゃあ、あっちのほうに\\n行ってみましょうか",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, you're right! Let's\\nhead over that way, then.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -657,8 +657,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 16,
    "jp": "うん、そうしよう",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah, let's do that.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -671,8 +671,8 @@
    "speaker": "珊瑚（さんご）",
    "orig_len": 72,
    "jp": "ほら見てよ、姶良。珊瑚、\\nこんなにたくさんワサビの\\n葉っぱを採っちゃった！",
-   "en": "",
-   "status": "todo",
+   "en": "Hey, look, Aira! Sango picked this\\nhuge bunch of wasabi leaves!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -685,8 +685,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 41,
    "jp": "あたしはミツバを、\\nたくさん採ってきたわよ",
-   "en": "",
-   "status": "todo",
+   "en": "Well, I picked plenty of mitsuba myself!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -699,8 +699,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 37,
    "jp": "ふたりとも、\\nたくさん採れてよかったな",
-   "en": "",
-   "status": "todo",
+   "en": "Good thing you both got such a big haul.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -713,8 +713,8 @@
    "speaker": "珊瑚（さんご）",
    "orig_len": 6,
    "jp": "うん！",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -727,8 +727,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 22,
    "jp": "……あれ。海夢の分は？",
-   "en": "",
-   "status": "todo",
+   "en": "...Wait. Where's yours, Kaimu?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -741,8 +741,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 41,
    "jp": "あ、俺？　\\n俺は……結局採らなかったんだ。",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, me? I... didn't end up picking any.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -755,8 +755,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 43,
    "jp": "どうせみんなたくさん\\n獲ってくると思ったから",
-   "en": "",
-   "status": "todo",
+   "en": "I figured everyone else\\nwould gather plenty anyway.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -769,8 +769,8 @@
    "speaker": "珊瑚（さんご）",
    "orig_len": 22,
    "jp": "えー、せっかく来たのに",
-   "en": "",
-   "status": "todo",
+   "en": "Aww, after coming all the way out here?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -783,8 +783,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 16,
    "jp": "もったいないなー",
-   "en": "",
-   "status": "todo",
+   "en": "What a waste...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -797,8 +797,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 56,
    "jp": "いいよ。\\n二人が楽しんでる顔が見れたから、\\n俺はそれで満足",
-   "en": "",
-   "status": "todo",
+   "en": "It's fine. Seeing you two having\\nfun is more than enough for me.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -811,8 +811,8 @@
    "speaker": "珊瑚（さんご）",
    "orig_len": 17,
    "jp": "そっかあ。\\nえへへ",
-   "en": "",
-   "status": "todo",
+   "en": "Really? Ehehe.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -825,8 +825,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 6,
    "jp": "……っ",
-   "en": "",
-   "status": "todo",
+   "en": "...!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -839,8 +839,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 47,
    "jp": "さ、そろそろ戻ろうぜ。\\nみんなが待ってるだろうし",
-   "en": "",
-   "status": "todo",
+   "en": "Come on, let's head back.\\nEveryone's probably waiting.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -853,8 +853,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 6,
    "jp": "うん！",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah!",
+   "status": "done",
    "notes": ""
   }
  ]

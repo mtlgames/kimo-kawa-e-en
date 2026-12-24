@@ -14,8 +14,8 @@
    "speaker": "ドリス",
    "orig_len": 30,
    "jp": "エ、ト……ウーン、モウ少シカナ",
-   "en": "",
-   "status": "todo",
+   "en": "U-Um... Hmm, just a bit more, perhaps?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -28,8 +28,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 47,
    "jp": "ん？　ドリスはまた、\\nメンテナンスをしているのか",
-   "en": "",
-   "status": "todo",
+   "en": "Hm? Doing maintenance again, Doris?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,8 +42,8 @@
    "speaker": "ドリス",
    "orig_len": 92,
    "jp": "ハイ。オ手入レハ怠リマスト、\\nスグニ動ケナクナッテシマッタリ、\\nごむガ伸ビキッテシマイマスカラ",
-   "en": "",
-   "status": "todo",
+   "en": "Yes. If I neglect my upkeep, I soon\\nbecome unable to move, or my\\nelastic stretches completely out.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -56,8 +56,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 43,
    "jp": "ふーん。人形ってのも、\\nなかなか大変なんだな",
-   "en": "",
-   "status": "todo",
+   "en": "Huh. Being a puppet sure\\nsounds like a lot of work.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -70,8 +70,8 @@
    "speaker": "ドリス",
    "orig_len": 61,
    "jp": "ア……海夢サン、チョット手伝ッテ\\n欲シイノデスガ、イイデスカ？",
-   "en": "",
-   "status": "todo",
+   "en": "Oh... Kaimu-san, could you\\nplease lend me a quick hand?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -84,8 +84,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 35,
    "jp": "ん？　いいよ。\\n何をすればいいんだ？",
-   "en": "",
-   "status": "todo",
+   "en": "Hm? Sure. What do you need me to do?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -98,8 +98,8 @@
    "speaker": "ドリス",
    "orig_len": 57,
    "jp": "エエト、チョットマッテクダサイ。\\nイマ、後頭部開ケマスカラ",
-   "en": "",
-   "status": "todo",
+   "en": "Um, please wait just a moment. I am\\nopening the back of my head now.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -112,8 +112,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 6,
    "jp": "え！？",
-   "en": "",
-   "status": "todo",
+   "en": "Huh?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,8 +126,8 @@
    "speaker": "ドリス",
    "orig_len": 16,
    "jp": "ヨイショ……ット",
-   "en": "",
-   "status": "todo",
+   "en": "Hup... there!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -140,8 +140,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 4,
    "jp": "！！",
-   "en": "",
-   "status": "todo",
+   "en": "!!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "ドリス",
    "orig_len": 61,
    "jp": "コノ頭ノ中にごむガ入ッテマス\\nノデ、強度ヲ調整シテ欲シイノデス",
-   "en": "",
-   "status": "todo",
+   "en": "There is elastic inside my head, so I would\\nlike you to adjust the tension for me.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -168,8 +168,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 18,
    "jp": "わ……わかった……",
-   "en": "",
-   "status": "todo",
+   "en": "O-... Okay...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -182,8 +182,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 86,
    "jp": "な、なんだか、動いてる人形の\\n頭の中に手を入れるってのは、\\nなかなか凄いもんがあるな……",
-   "en": "",
-   "status": "todo",
+   "en": "M-Man, sticking your hand inside the head\\nof a moving doll is... something else...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -196,8 +196,8 @@
    "speaker": "ドリス",
    "orig_len": 16,
    "jp": "ア、ソレカラ……",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, and also...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -210,8 +210,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 10,
    "jp": "わあっ！！",
-   "en": "",
-   "status": "todo",
+   "en": "Waaagh!!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -224,8 +224,8 @@
    "speaker": "ドリス",
    "orig_len": 14,
    "jp": "ドウシマシタ？",
-   "en": "",
-   "status": "todo",
+   "en": "What is the matter?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -238,8 +238,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 26,
    "jp": "内側から……口が、動いたっ",
-   "en": "",
-   "status": "todo",
+   "en": "Your mouth... moved from the inside!!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -252,8 +252,8 @@
    "speaker": "ドリス",
    "orig_len": 66,
    "jp": "ソレガドウカシマシタ？\\n喋レバ口ガ動クノハ、\\n当タリ前カト思イマスガ",
-   "en": "",
-   "status": "todo",
+   "en": "Is something wrong with that?\\nI would think it only natural for\\nmy mouth to move when I speak.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -266,8 +266,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 70,
    "jp": "いや、確かにそうなんだが……\\n空洞のものがいきなり動くのは、\\n不気味だぞ",
-   "en": "",
-   "status": "todo",
+   "en": "Well, sure, obviously, but... seeing a hollow\\nshell suddenly move is creepy as heck!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -280,8 +280,8 @@
    "speaker": "ドリス",
    "orig_len": 12,
    "jp": "ソウデスカ？",
-   "en": "",
-   "status": "todo",
+   "en": "Is it really?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -294,8 +294,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 28,
    "jp": "ま、まあとにかく、いくぞ……",
-   "en": "",
-   "status": "todo",
+   "en": "A-Anyway, here I go...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -308,8 +308,8 @@
    "speaker": "ドリス",
    "orig_len": 6,
    "jp": "ドウゾ",
-   "en": "",
-   "status": "todo",
+   "en": "Please go right ahead.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -322,8 +322,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 28,
    "jp": "え……と、ゴムは……これだな",
-   "en": "",
-   "status": "todo",
+   "en": "U-Um, the elastic is... this part, right?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -336,8 +336,8 @@
    "speaker": "ドリス",
    "orig_len": 18,
    "jp": "クスッ……ウフフフ",
-   "en": "",
-   "status": "todo",
+   "en": "Heehee... Hehehehe.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -350,8 +350,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 12,
    "jp": "な、なんだよ",
-   "en": "",
-   "status": "todo",
+   "en": "Wh-What is it?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -364,8 +364,8 @@
    "speaker": "ドリス",
    "orig_len": 41,
    "jp": "イ、イエ……チョット、\\nクスグッタクテ……",
-   "en": "",
-   "status": "todo",
+   "en": "N-Nothing... It is just a little ticklish...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -378,8 +378,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 22,
    "jp": "不気味だから、笑うなよ",
-   "en": "",
-   "status": "todo",
+   "en": "Quit laughing, it's creepy!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -392,8 +392,8 @@
    "speaker": "ドリス",
    "orig_len": 24,
    "jp": "ス、スイマセン。デモ……",
-   "en": "",
-   "status": "todo",
+   "en": "M-My apologies. However...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -406,8 +406,8 @@
    "speaker": "ドリス",
    "orig_len": 30,
    "jp": "フフフフフ……キャハハハハハ！",
-   "en": "",
-   "status": "todo",
+   "en": "Hehehehehe... Ahahahahaha!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -420,8 +420,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 33,
    "jp": "ちょっとドリス！\\nだから笑うなって",
-   "en": "",
-   "status": "todo",
+   "en": "Hey, Doris! I told you to stop laughing!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -434,8 +434,8 @@
    "speaker": "ドリス",
    "orig_len": 47,
    "jp": "ヤ……ヤッパ、\\nガマンデキマセン……アハハハハ！",
-   "en": "",
-   "status": "todo",
+   "en": "I... I truly cannot hold it in... Ahahaha!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -448,8 +448,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 63,
    "jp": "まったくもう！　うまく調整でき\\nないじゃないか！　動くなって……",
-   "en": "",
-   "status": "todo",
+   "en": "Come on! I can't adjust it\\nproperly like this! Hold still--",
+   "status": "done",
    "notes": ""
   },
   {
@@ -462,8 +462,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 4,
    "jp": "ん？",
-   "en": "",
-   "status": "todo",
+   "en": "Hm?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -476,8 +476,8 @@
    "speaker": "ドリス",
    "orig_len": 49,
    "jp": "手動ニヨル操作ヲ受ケ付ケマシタ。\\n充填ヲ開始シマス",
-   "en": "",
-   "status": "todo",
+   "en": "Manual override accepted.\\nCommencing charge.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -490,8 +490,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 16,
    "jp": "おい、どうした？",
-   "en": "",
-   "status": "todo",
+   "en": "Hey, what's wrong?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -504,8 +504,8 @@
    "speaker": "ドリス",
    "orig_len": 28,
    "jp": "……充填完了。３、２、１……",
-   "en": "",
-   "status": "todo",
+   "en": "...Charge complete. 3, 2, 1...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -518,8 +518,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 8,
    "jp": "うわっ！",
-   "en": "",
-   "status": "todo",
+   "en": "Whoa!!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -532,8 +532,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 45,
    "jp": "なんだこれ！\\nド、ドリスの目から……ビーム！？",
-   "en": "",
-   "status": "todo",
+   "en": "What the heck?! A beam... just\\nshot out of Doris's eyes?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -546,8 +546,8 @@
    "speaker": "ドリス",
    "orig_len": 8,
    "jp": "発射終了",
-   "en": "",
-   "status": "todo",
+   "en": "Firing complete.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -560,8 +560,8 @@
    "speaker": "ドリス",
    "orig_len": 52,
    "jp": "……アレ、海夢サン\\nドウシタンデスカ\\nソンナ顔シテ……",
-   "en": "",
-   "status": "todo",
+   "en": "...Oh? Kaimu-san, what is the matter?\\nWhy are you making that face...?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -574,8 +574,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 30,
    "jp": "な、なんだったんだ、今のは……",
-   "en": "",
-   "status": "todo",
+   "en": "Wh-What on earth was that just now...?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -588,8 +588,8 @@
    "speaker": "ドリス",
    "orig_len": 4,
    "jp": "エ？",
-   "en": "",
-   "status": "todo",
+   "en": "Huh?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -602,8 +602,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 26,
    "jp": "おまえ……覚えてないのか？",
-   "en": "",
-   "status": "todo",
+   "en": "Wait... You don't remember?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -616,8 +616,8 @@
    "speaker": "ドリス",
    "orig_len": 22,
    "jp": "ナニカアッタンデスカ？",
-   "en": "",
-   "status": "todo",
+   "en": "Did something happen?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -630,8 +630,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 90,
    "jp": "何かって……今、おまえの目から\\nビームが出たんだよ。その証拠に、\\nホラ、あそこの床、見てみろ",
-   "en": "",
-   "status": "todo",
+   "en": "\"Did something happen\"?! A laser\\nbeam just shot out of your eyes! Look\\nat the floor over there for proof!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -644,8 +644,8 @@
    "speaker": "ドリス",
    "orig_len": 22,
    "jp": "ア……焦ゲテマスネ……",
-   "en": "",
-   "status": "todo",
+   "en": "Oh... It is scorched...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -658,8 +658,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 57,
    "jp": "ドリス……何でおまえに、こんな\\n物騒な機能を搭載してるんだ",
-   "en": "",
-   "status": "todo",
+   "en": "Doris... Why on earth do you have such\\na dangerous feature built into you?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -672,8 +672,8 @@
    "speaker": "ドリス",
    "orig_len": 53,
    "jp": "サア……ワタシニモ、サッパリ……\\n今、初メテ知リマシタ",
-   "en": "",
-   "status": "todo",
+   "en": "Who knows... I have not the faintest\\nidea... I just learned of it myself.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -686,8 +686,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 22,
    "jp": "え！？　そうなのか！？",
-   "en": "",
-   "status": "todo",
+   "en": "Huh?! Seriously?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -700,8 +700,8 @@
    "speaker": "ドリス",
    "orig_len": 4,
    "jp": "ハイ",
-   "en": "",
-   "status": "todo",
+   "en": "Yes.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -714,8 +714,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 28,
    "jp": "人形にも、謎は多いんだな……",
-   "en": "",
-   "status": "todo",
+   "en": "Puppets sure are full\\nof mysteries too, huh...",
+   "status": "done",
    "notes": ""
   }
  ]

@@ -12,8 +12,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 24,
    "jp": "うわっ、まずそうだな……",
-   "en": "",
-   "status": "todo",
+   "en": "Whoa, this looks bad...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -26,8 +26,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 37,
    "jp": "ほらっ、手を引いて\\nあげるから急ぐぞ！",
-   "en": "",
-   "status": "todo",
+   "en": "Come on, I'll lead you by\\nthe hand--let's hurry!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -40,8 +40,8 @@
    "speaker": "コロネ",
    "orig_len": 14,
    "jp": "は、はいですの",
-   "en": "",
-   "status": "todo",
+   "en": "Y-Yes!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -54,8 +54,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 31,
    "jp": "はぁ……はぁ……\\nつ、着いたぞ！",
-   "en": "",
-   "status": "todo",
+   "en": "Huff... puff... W-We made it!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -68,8 +68,8 @@
    "speaker": "コロネ",
    "orig_len": 64,
    "jp": "あ、ありがとうございますっ。\\nすぐにトイレに\\n行ってきますの……！",
-   "en": "",
-   "status": "todo",
+   "en": "Th-Thank you ever so much! I'll\\nrun straight to the restroom...!!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -82,8 +82,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 45,
    "jp": "ふぅ……どうやらギリギリ\\n間に合ったみたいだな",
-   "en": "",
-   "status": "todo",
+   "en": "Phew... Looks like we made\\nit just in the nick of time.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -96,8 +96,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 30,
    "jp": "まったく、冷や冷やさせるよ……",
-   "en": "",
-   "status": "todo",
+   "en": "Man, talk about a close call...",
+   "status": "done",
    "notes": ""
   }
  ]

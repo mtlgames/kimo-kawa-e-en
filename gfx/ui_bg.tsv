@@ -1,0 +1,20 @@
+stem	label	jp	en
+warning/screen/warning01	body	データを読み込めませんでした。\n電源を切ってカードを\n差し込みなおしてください。	Could not read data.\nPlease turn off the power\nand reinsert the Game Card.
+warning/screen/warning02	body	データを書き込めませんでした。\n電源を切ってカードを\n差し込みなおしてください。	Could not write data.\nPlease turn off the power\nand reinsert the Game Card.
+warning/screen/warning03	body	ゲームデータが壊れています。\n壊れたデータを削除します。\n一度電源を切ってください。	Game data is corrupted.\nThe corrupted data will be deleted.\nPlease turn off the power.
+option/screen/option_bg	back	もどる	Back
+option/screen/option_bg	volume	音量	Volume
+option/screen/option_bg	voice	ボイス	Voice
+option/screen/option_bg	text_speed	文字スピード	Text Speed
+option/screen/option_bg	help	ヘルプ	Help
+option/screen/option_bg	on	オン	ON
+option/screen/option_bg	off	オフ	OFF
+save/screen/allerace	header	* 警告 *	* Warning *
+save/screen/allerace	body	これまでのセーブデータを初期化\nします。オマケモードのデータや\n中断データ、セーブデータは全て\n消えてしまいます。\nデータを初期化しますか？	This will erase all save data.\nAll Extras Mode data, Quick-Save\ndata, and Save Data will be\npermanently deleted.\nErase all data?
+save/screen/intr_load	header	* 注意 *	* Notice *
+save/screen/intr_load	body	このデータからゲームを\n再開すると、中断データが\n消えてしまいますが\nよろしいですか？	Resuming the game from this\ndata will erase your Quick-Save\ndata. Are you sure you want\nto continue?
+save/screen/intr_save	header	* 注意 *	* Notice *
+save/screen/intr_save	body	中断セーブを行いました。\n再開時に「ニューゲーム」、\n「スロット」を選ぶと、\n中断データは消去されます。	Quick-Save completed.\nIf you select "New Game" or a\n"Slot" when resuming, your\nQuick-Save data will be erased.
+extra/screen/extra_cg_bg	back	もどる	Back
+extra/screen/extra_cg_bg	minigames	ミニゲーム	Minigames
+board/screen/brd_sts_bg00	day	日目	Day

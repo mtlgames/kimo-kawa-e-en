@@ -1,0 +1,35 @@
+stem	label	jp	en
+mg00/screen/00bal_info00	dpad_hint	←十字ボタンでせつめいページ送り→	← D-Pad: Flip How to Play pages →
+mg00/screen/00bal_info00	howto	せつめい	How to Play
+mg00/screen/00bal_info00	start	はじめる	Start
+mg00/screen/00bal_info00	press_a	Aボタンではじめるよ。	Press A to start!
+mg00/screen/00bal_info01	title_l	ダッシュ	Dash
+mg00/screen/00bal_info01	title_r	キャッチ	Catch
+mg00/screen/00bal_info01	body	ボールを使って\nコロネと遊んであげよう!!	Use the ball to\nplay with Korone!!
+mg00/screen/00bal_info02	title_l	ダッシュ	Dash
+mg00/screen/00bal_info02	title_r	キャッチ	Catch
+mg00/screen/00bal_info02	near	ちかく	Near
+mg00/screen/00bal_info02	far	とおく	Far
+mg00/screen/00bal_info02	korone_pos	コロネの位置	Korone's\nPosition
+mg00/screen/00bal_info02	ball_pos	ボールの位置	Ball Position
+mg00/screen/00bal_info02	box_1	タッチペン（Aボタン連打）で\n走るボタンを連打してスピードUP！	Use stylus (or mash A)\non Dash to speed up!
+mg00/screen/00bal_info02	box_2	ジャンプボタン（Bボタン）で\nボールをキャッチしてね！	Tap Jump (or press B)\nto catch the ball!
+mg00/screen/00bal_info02	lbl_jump	ジャンプ	Jump
+mg00/screen/00bal_info02	lbl_left	左に走る	Run Left
+mg00/screen/00bal_info02	lbl_right	右へ走る	Run Right
+mg00/screen/00bal_info02	btn_dash	ダッシュ	Dash
+mg00/screen/00bal_info02	btn_jump	ジャンプ	Jump
+mg00/screen/00bal_info03	title_l	ダッシュ	Dash
+mg00/screen/00bal_info03	title_r	キャッチ	Catch
+mg00/screen/00bal_info03	box_1	水たまりに入ると\n転んじゃうよ！\n気をつけてね！！	Step in a puddle\nand you'll trip!\nBe careful!!
+mg00/screen/00bal_info03	box_2	ボールをキャッチして\nクリア！！	Catch the ball\nto clear!!
+mg00/screen/00bal_info03	alert	これ注意!!!	Watch out!!!
+mg00/screen/00ball	title_l	ダッシュ	Dash
+mg00/screen/00ball	title_r	キャッチ	Catch
+mg00/screen/00ball	caption	水たまりをさけて\nはしらせろぉ☆	Dodge the puddles\nand make her run!
+mg00/screen/00ball	chase	追え!!	Chase it!!
+mg00/cell/00bal_uif	c00_near	ちかく	Near
+mg00/cell/00bal_uif	c00_far	とおく	Far
+mg00/cell/00bal_uif	c05_jump	ジャンプ	Jump
+mg00/cell/00bal_uif	c07_dash	ダッシュ	Dash
+mg00/cell/00bal_uif	c25_go	いくぞー！	Here we go!

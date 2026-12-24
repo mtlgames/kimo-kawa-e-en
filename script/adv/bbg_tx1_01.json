@@ -14,8 +14,8 @@
    "speaker": "珊瑚（さんご）",
    "orig_len": 35,
    "jp": "あ、海夢。\\nお客さんが来たみたいだよ",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, Kaimu. Looks like we've got company.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -28,8 +28,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 24,
    "jp": "なんだろ、宅配便とかかな",
-   "en": "",
-   "status": "todo",
+   "en": "Wonder who it is. A delivery, maybe?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,8 +42,8 @@
    "speaker": "珊瑚（さんご）",
    "orig_len": 32,
    "jp": "えっ！？　だったら、珊瑚も出る！",
-   "en": "",
-   "status": "todo",
+   "en": "Huh?! Then Sango's coming to the door too!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -56,8 +56,8 @@
    "speaker": "珊瑚（さんご）",
    "orig_len": 12,
    "jp": "あっ、姶良！",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, Aira!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -70,8 +70,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 24,
    "jp": "ああ、姶良か。どうした？",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, hey, Aira. What's up?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -84,8 +84,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 37,
    "jp": "あ、珊瑚もいたのね。\\nちょうど良かった",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, Sango's here too. Good timing.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -98,8 +98,8 @@
    "speaker": "珊瑚（さんご）",
    "orig_len": 16,
    "jp": "ん？　どしたの？",
-   "en": "",
-   "status": "todo",
+   "en": "Hm? What's going on?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -112,8 +112,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 74,
    "jp": "ほら、この間、珊瑚があたしの\\nカバンもってたときに、\\n財布がなかったじゃない",
-   "en": "",
-   "status": "todo",
+   "en": "Remember the other day, when Sango was\\ncarrying my bag and my wallet was missing?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,8 +126,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 37,
    "jp": "ああ。あれから何か\\n進展があったのか？",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah. Any updates since then?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -140,8 +140,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 80,
    "jp": "うん。さっき警察から電話が\\nかかってきてね、財布を盗んだ\\n犯人を捕まえたんだって！",
-   "en": "",
-   "status": "todo",
+   "en": "Yep! The police just called a\\nlittle while ago--they caught\\nthe thief who stole my wallet!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "珊瑚（さんご）",
    "orig_len": 12,
    "jp": "え。本当！？",
-   "en": "",
-   "status": "todo",
+   "en": "Whoa, really?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -168,8 +168,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 96,
    "jp": "それで、今まで刑務所に話を聞きに\\n行ってたんだけど、財布も戻って\\nきたし、中身も全部無事だったの！",
-   "en": "",
-   "status": "todo",
+   "en": "So I was just down at the station\\ngetting the details, and I got my wallet\\nback with everything inside untouched!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -182,8 +182,8 @@
    "speaker": "珊瑚（さんご）",
    "orig_len": 8,
    "jp": "本当！？",
-   "en": "",
-   "status": "todo",
+   "en": "For real?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -196,8 +196,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 20,
    "jp": "よかったじゃないか！",
-   "en": "",
-   "status": "todo",
+   "en": "That's great news!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -210,8 +210,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 24,
    "jp": "本当に運が良かったわ～。",
-   "en": "",
-   "status": "todo",
+   "en": "I really lucked out~",
+   "status": "done",
    "notes": ""
   },
   {
@@ -224,8 +224,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 74,
    "jp": "普通、盗ったら財布の中身だけ\\n抜き取って捨てちゃうことが多い\\nらしいんだけど",
-   "en": "",
-   "status": "todo",
+   "en": "Apparently thieves usually just empty\\nthe wallet and dump it somewhere,",
+   "status": "done",
    "notes": ""
   },
   {
@@ -238,8 +238,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 76,
    "jp": "今回たまたま、全部そのままで\\n戻ってきたことって、\\nかなり奇跡に近いんだって！",
-   "en": "",
-   "status": "todo",
+   "en": "so getting everything back completely\\nintact like this is practically a miracle!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -252,8 +252,8 @@
    "speaker": "珊瑚（さんご）",
    "orig_len": 74,
    "jp": "ん！　珊瑚がずっと\\n『見つかりますように』って、\\nお祈りしてた甲斐があったよ",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah! All that praying Sango\\ndid--wishing it'd turn up--really paid off!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -266,8 +266,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 28,
    "jp": "本当だな。祈りが通じたんだな",
-   "en": "",
-   "status": "todo",
+   "en": "Sure did. Your prayers came through.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -280,8 +280,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 35,
    "jp": "そうそう。\\nあたし、珊瑚に謝らなきゃ",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, right. I owe you an apology, Sango.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -294,8 +294,8 @@
    "speaker": "珊瑚（さんご）",
    "orig_len": 4,
    "jp": "ん？",
-   "en": "",
-   "status": "todo",
+   "en": "Hm?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -308,8 +308,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 55,
    "jp": "持ってたから、っていう理由だけで\\n疑ったりなんかして……",
-   "en": "",
-   "status": "todo",
+   "en": "For suspecting you just because\\nyou happened to be holding my bag...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -322,8 +322,8 @@
    "speaker": "珊瑚（さんご）",
    "orig_len": 47,
    "jp": "ああ、いいよいいよ。\\nそんなこと気にしてないから",
-   "en": "",
-   "status": "todo",
+   "en": "Aw, don't sweat it! No hard feelings at all.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -336,8 +336,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 8,
    "jp": "珊瑚……",
-   "en": "",
-   "status": "todo",
+   "en": "Sango...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -350,8 +350,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 30,
    "jp": "疑いが晴れて、よかったな、珊瑚",
-   "en": "",
-   "status": "todo",
+   "en": "Glad you're in the clear now, Sango.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -364,8 +364,8 @@
    "speaker": "珊瑚（さんご）",
    "orig_len": 6,
    "jp": "うん！",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah!",
+   "status": "done",
    "notes": ""
   }
  ]

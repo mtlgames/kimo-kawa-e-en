@@ -14,8 +14,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 39,
    "jp": "よし、ドリス。\\n一緒に七夕祭りに行こうよ",
-   "en": "",
-   "status": "todo",
+   "en": "Alright, Doris. Let's go to the\\nTanabata Festival together.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -28,8 +28,8 @@
    "speaker": "ドリス",
    "orig_len": 10,
    "jp": "七夕祭リ？",
-   "en": "",
-   "status": "todo",
+   "en": "The Tanabata Festival?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,8 +42,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 74,
    "jp": "うん。商店街に七夕飾りが\\nたくさん飾ってあるから、\\nそれを見ながら歩くんだ。",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah. They hang up tons of Tanabata\\ndecorations down the shopping\\nstreet, and we stroll under 'em.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -56,8 +56,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 20,
    "jp": "結構キレイで楽しいぞ",
-   "en": "",
-   "status": "todo",
+   "en": "It's really pretty and lots of fun.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -70,8 +70,8 @@
    "speaker": "ドリス",
    "orig_len": 24,
    "jp": "きれい……ろまんちっく？",
-   "en": "",
-   "status": "todo",
+   "en": "Pretty... and romantic?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -84,8 +84,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 20,
    "jp": "ああ。俺はそう思うよ",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah. I'd say so.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -98,8 +98,8 @@
    "speaker": "ドリス",
    "orig_len": 24,
    "jp": "デハ、同行サセテクダサイ",
-   "en": "",
-   "status": "todo",
+   "en": "Then please allow me to accompany you.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -112,8 +112,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 14,
    "jp": "よし、決まり！",
-   "en": "",
-   "status": "todo",
+   "en": "Alright, it's settled!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,8 +126,8 @@
    "speaker": "ドリス",
    "orig_len": 24,
    "jp": "ワア、スゴクきれいデスネ",
-   "en": "",
-   "status": "todo",
+   "en": "Oh my, it is exceedingly lovely.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -140,8 +140,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 8,
    "jp": "だろ？　",
-   "en": "",
-   "status": "todo",
+   "en": "Right?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 62,
    "jp": "七夕飾りのトンネルを\\nくぐるっていうのも、\\nなかなか悪くないだろ",
-   "en": "",
-   "status": "todo",
+   "en": "Walking through a whole tunnel of\\nTanabata decorations isn't bad at all, huh?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -168,8 +168,8 @@
    "speaker": "ドリス",
    "orig_len": 40,
    "jp": "エエ。\\n天ノ川ノ下ヲ\\nクグッテルミタイデス",
-   "en": "",
-   "status": "todo",
+   "en": "Indeed. It feels as though we are\\npassing beneath the Milky Way.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -182,8 +182,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 50,
    "jp": "紙で作られた\\n大きなキャラクター人形も\\n飾ってあるな",
-   "en": "",
-   "status": "todo",
+   "en": "They even hung up big\\npaper character dolls.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -196,8 +196,8 @@
    "speaker": "ドリス",
    "orig_len": 33,
    "jp": "エエ。\\n彼ラガ、ウラヤマシイデスワ",
-   "en": "",
-   "status": "todo",
+   "en": "Yes. I quite envy them.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -210,8 +210,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 4,
    "jp": "え？",
-   "en": "",
-   "status": "todo",
+   "en": "Huh?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -224,8 +224,8 @@
    "speaker": "ドリス",
    "orig_len": 61,
    "jp": "ワタシもアノ人形タチト一緒ニ、\\n天ノ川ヲオヨイデミタイ……！！",
-   "en": "",
-   "status": "todo",
+   "en": "I too wish to swim through the\\nMilky Way alongside those dolls...!!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -237,8 +237,8 @@
    "choice_count": 2,
    "orig_len": 46,
    "jp": "【そうか……】\\n希望をかなえてやる\\nやんわり諭す",
-   "en": "",
-   "status": "todo",
+   "en": "[I see...]\\nGrant her wish\\nGently talk her out of it",
+   "status": "done",
    "notes": ""
   },
   {
@@ -251,8 +251,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 51,
    "jp": "そうだなあ……よし！　\\n俺がその夢、かなえてやるよ！",
-   "en": "",
-   "status": "todo",
+   "en": "Well... Alright! I'll make that\\ndream come true for you!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -265,8 +265,8 @@
    "speaker": "ドリス",
    "orig_len": 12,
    "jp": "本当デスカ？",
-   "en": "",
-   "status": "todo",
+   "en": "Truly?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -279,8 +279,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 6,
    "jp": "ああ。",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -293,8 +293,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 70,
    "jp": "ただし、ばれたら大変だから、\\nしばらくの間、\\n動かない人形のフリしてろよ",
-   "en": "",
-   "status": "todo",
+   "en": "Just make sure you pretend to be a\\nmotionless doll for a bit, 'cause we're\\nin huge trouble if anyone notices.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -307,8 +307,8 @@
    "speaker": "ドリス",
    "orig_len": 12,
    "jp": "ワカリマシタ",
-   "en": "",
-   "status": "todo",
+   "en": "Understood.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -321,8 +321,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 16,
    "jp": "よいしょ……っと",
-   "en": "",
-   "status": "todo",
+   "en": "Heave-ho... there.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -335,8 +335,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 20,
    "jp": "よし、これでどうだ？",
-   "en": "",
-   "status": "todo",
+   "en": "Alright, how's that?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -349,8 +349,8 @@
    "speaker": "ドリス",
    "orig_len": 26,
    "jp": "ワア……トテモイイ気分デス",
-   "en": "",
-   "status": "todo",
+   "en": "Oh... This feels most marvelous.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -363,8 +363,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 12,
    "jp": "ならよかった",
-   "en": "",
-   "status": "todo",
+   "en": "Glad to hear it.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -377,8 +377,8 @@
    "speaker": "ドリス",
    "orig_len": 96,
    "jp": "天ノ川ト一体ニナッテ、ミナサンヲ\\n上カラ見守ルコトガデキルナンテ、\\nナンテろまんちっくナンデショウ",
-   "en": "",
-   "status": "todo",
+   "en": "Becoming one with the Milky Way\\nand watching over everyone from\\nabove... How utterly romantic.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -391,8 +391,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 60,
    "jp": "あ、あんまり動くなよ、\\n生きてるのがばれると\\n大騒ぎになるから",
-   "en": "",
-   "status": "todo",
+   "en": "H-Hey, don't move around too\\nmuch! If people realize you're\\nalive, it'll cause a huge uproar.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -405,8 +405,8 @@
    "speaker": "ドリス",
    "orig_len": 14,
    "jp": "ワカリマシタワ",
-   "en": "",
-   "status": "todo",
+   "en": "I understand.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -419,8 +419,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 41,
    "jp": "うんうん、\\nすごい気持ち良さそうな顔してる",
-   "en": "",
-   "status": "todo",
+   "en": "Heh, she looks like she's in absolute bliss.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -433,8 +433,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 59,
    "jp": "正直ばれないか冷や汗モンだけど、\\nでもあの笑顔が見れるなら、",
-   "en": "",
-   "status": "todo",
+   "en": "Honestly, I'm sweating bullets\\nhoping we don't get caught,\\nbut seeing a smile like that...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -447,8 +447,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 39,
    "jp": "それくらいのリスクは\\n背負ってもいいかな",
-   "en": "",
-   "status": "todo",
+   "en": "...makes taking a little risk like this worth it.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -461,8 +461,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 43,
    "jp": "うーん、気持ちはわからないでも\\nないけどなあ",
-   "en": "",
-   "status": "todo",
+   "en": "Hmm, I mean, I kinda get how you feel, but...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -475,8 +475,8 @@
    "speaker": "ドリス",
    "orig_len": 16,
    "jp": "ソレジャア……！",
-   "en": "",
-   "status": "todo",
+   "en": "Then does that mean...!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -489,8 +489,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 48,
    "jp": "だーめ。\\n人間は飾りとして笹に\\n登ったりしないし、",
-   "en": "",
-   "status": "todo",
+   "en": "Nope. Humans don't climb up bamboo\\npoles to act as decorations...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -503,8 +503,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 35,
    "jp": "おまえは人形だけど\\n動いてるんだから",
-   "en": "",
-   "status": "todo",
+   "en": "...and you might be a doll,\\nbut you actually move.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -517,8 +517,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 66,
    "jp": "ここで生きてる人形がいるー\\nなんて大騒ぎになったら、\\n大変じゃないか",
-   "en": "",
-   "status": "todo",
+   "en": "If people freak out yelling \"There's a living\\ndoll!\", we'd be in huge trouble, right?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -531,8 +531,8 @@
    "speaker": "ドリス",
    "orig_len": 18,
    "jp": "ソ、ソウデスネ……",
-   "en": "",
-   "status": "todo",
+   "en": "I-Indeed...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -545,8 +545,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 53,
    "jp": "だから、今回は下から眺めるので\\nガマンしててくれ。な？",
-   "en": "",
-   "status": "todo",
+   "en": "So for now, just settle for admiring\\nthem from down here, okay?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -559,8 +559,8 @@
    "speaker": "ドリス",
    "orig_len": 60,
    "jp": "ウウ……判リマシタ。\\n下カラ見上ゲルノモ、\\nマタ楽シイデスシネ",
-   "en": "",
-   "status": "todo",
+   "en": "Mmm... Very well. Looking up from below\\nis also quite enjoyable in its own right.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -573,8 +573,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 58,
    "jp": "ああ。\\n飾りにもいろんな種類があるから、\\n順番に見て回ろうよ",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah. There's all kinds of decorations, so\\nlet's stroll around and check 'em all out.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -587,8 +587,8 @@
    "speaker": "ドリス",
    "orig_len": 4,
    "jp": "ハイ",
-   "en": "",
-   "status": "todo",
+   "en": "Yes.",
+   "status": "done",
    "notes": ""
   }
  ]

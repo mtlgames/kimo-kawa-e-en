@@ -14,8 +14,8 @@
    "speaker": "コロネ",
    "orig_len": 16,
    "jp": "はぐはぐ、はぐっ",
-   "en": "",
-   "status": "todo",
+   "en": "Nom, nom, nom!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -28,8 +28,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 60,
    "jp": "あー、ほら、\\n犬食いはダメだからっ！\\nちゃんとスプーン持って！",
-   "en": "",
-   "status": "todo",
+   "en": "Hey, come on, don't eat straight from the\\nplate like a dog! Hold your spoon properly!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,8 +42,8 @@
    "speaker": "コロネ",
    "orig_len": 14,
    "jp": "あ、はいですの",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, right away!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -56,8 +56,8 @@
    "speaker": "コロネ",
    "orig_len": 24,
    "jp": "う～、うまくできませんの",
-   "en": "",
-   "status": "todo",
+   "en": "Ooh, I'm afraid I can't\\nquite get the hang of it...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -70,8 +70,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 41,
    "jp": "だからな、\\nスプーンはこうやって持って……",
-   "en": "",
-   "status": "todo",
+   "en": "Look, you hold the spoon like this...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -84,8 +84,8 @@
    "speaker": "コロネ",
    "orig_len": 29,
    "jp": "はい……\\nこうして持って……と",
-   "en": "",
-   "status": "todo",
+   "en": "Yes... hold it like this... there.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -98,8 +98,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 53,
    "jp": "それで、このスプーンの面で\\nまわすようにしてすくうんだ",
-   "en": "",
-   "status": "todo",
+   "en": "Then you scoop it up in a curving\\nmotion using the face of the spoon.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -112,8 +112,8 @@
    "speaker": "コロネ",
    "orig_len": 16,
    "jp": "こう……ですか？",
-   "en": "",
-   "status": "todo",
+   "en": "Like... this?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,8 +126,8 @@
    "speaker": "コロネ",
    "orig_len": 26,
    "jp": "やった！　できましたわっ！",
-   "en": "",
-   "status": "todo",
+   "en": "Hooray! I did it!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -140,8 +140,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 62,
    "jp": "そうそう。\\nやればできるじゃないか。\\nそうやって食べていくんだぞ",
-   "en": "",
-   "status": "todo",
+   "en": "There you go! See, you can do it when\\nyou try. Just keep eating like that.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "コロネ",
    "orig_len": 18,
    "jp": "はいっ、ですのーっ",
-   "en": "",
-   "status": "todo",
+   "en": "Why, yes indeed!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -168,8 +168,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 8,
    "jp": "…………",
-   "en": "",
-   "status": "todo",
+   "en": "...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -182,8 +182,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 58,
    "jp": "どうした姶良、\\nこっちばっかりじーっと見て。\\nおまえも食えよ",
-   "en": "",
-   "status": "todo",
+   "en": "What's wrong, Aira? You've been\\nstaring right over here. Eat up, too.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -196,8 +196,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 39,
    "jp": "せっかく姶良の分の\\nカレーもあるんだから",
-   "en": "",
-   "status": "todo",
+   "en": "I made plenty of curry for you too, Aira.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -210,8 +210,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 62,
    "jp": "コロネは良かったわよね。\\nスプーンがちゃんと\\n使えるようになって",
-   "en": "",
-   "status": "todo",
+   "en": "Good for you, Korone. Learning how\\nto use a spoon properly and all.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -224,8 +224,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 35,
    "jp": "なに、コロネに\\n突っかかってるんだよ",
-   "en": "",
-   "status": "todo",
+   "en": "Why're you picking on Korone?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -238,8 +238,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 30,
    "jp": "別に突っかかってなんかないわよ",
-   "en": "",
-   "status": "todo",
+   "en": "I'm not picking on her at all!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -252,8 +252,8 @@
    "speaker": "コロネ",
    "orig_len": 25,
    "jp": "はいっ。\\nうれしいですのっ",
-   "en": "",
-   "status": "todo",
+   "en": "Indeed! I'm ever so happy!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -266,8 +266,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 41,
    "jp": "それにコロネも、\\n全然感じてないみたいだし",
-   "en": "",
-   "status": "todo",
+   "en": "Besides, Korone doesn't seem to\\nbe picking up on it at all anyway.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -280,8 +280,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 66,
    "jp": "感じてないってことは、\\nやっぱり意図して言ってるって\\nことじゃないか",
-   "en": "",
-   "status": "todo",
+   "en": "Wait, saying she didn't pick up on it means\\nyou WERE being snarky on purpose!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -294,8 +294,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 33,
    "jp": "！\\nそ、そんなこと、ないんだからっ",
-   "en": "",
-   "status": "todo",
+   "en": "! Th-That's not true at all!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -308,8 +308,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 22,
    "jp": "さて、どうするかな……",
-   "en": "",
-   "status": "todo",
+   "en": "Now, what to do...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -321,8 +321,8 @@
    "choice_count": 2,
    "orig_len": 62,
    "jp": "【さて、どうしようか…】\\n同様に世話を焼いてやる\\n甘えるなと叱る",
-   "en": "",
-   "status": "todo",
+   "en": "[Now, what to do...]\\nFuss over her the same way\\nScold her for acting spoiled",
+   "status": "done",
    "notes": ""
   },
   {
@@ -335,8 +335,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 26,
    "jp": "仕方がないなあ。ほら、姶良",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, all right. Come here, Aira.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -349,8 +349,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 10,
    "jp": "な……何よ",
-   "en": "",
-   "status": "todo",
+   "en": "Wh... What?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -363,8 +363,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 53,
    "jp": "まだお皿にご飯粒とか\\nカレーのルーとかが残ってるだろ？",
-   "en": "",
-   "status": "todo",
+   "en": "You've still got grains of rice and\\ncurry sauce left on your plate, see?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -377,8 +377,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 39,
    "jp": "う……\\nこの辺はもうすくえないからいいの",
-   "en": "",
-   "status": "todo",
+   "en": "Ugh... I can't scoop up the\\nlast bits anyway, so it's fine.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -391,8 +391,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 62,
    "jp": "こういうのも、\\nちゃんと最後まですくうんだ。\\nこうして器を傾けて",
-   "en": "",
-   "status": "todo",
+   "en": "You've gotta scoop all of this up to the\\nvery last bite. Tilt the plate like this...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -405,8 +405,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 12,
    "jp": "こ……こう？",
-   "en": "",
-   "status": "todo",
+   "en": "L-Like this?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -419,8 +419,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 45,
    "jp": "それでこの斜めになったところを\\nすくってみろよ",
-   "en": "",
-   "status": "todo",
+   "en": "Now try scooping from\\nthe tilted edge right here.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -433,8 +433,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 20,
    "jp": "えっと、こうして……",
-   "en": "",
-   "status": "todo",
+   "en": "Um, like this...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -447,8 +447,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 35,
    "jp": "あ、本当だ……\\n案外取れるもんなのね",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, you're right... It actually\\ncomes off pretty easily.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -461,8 +461,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 62,
    "jp": "そうそう。\\n最後までちゃんと食べないと、\\n後片付けが大変だからな",
-   "en": "",
-   "status": "todo",
+   "en": "Yep, just like that. If you don't clean your\\nplate, washing up afterward is a pain.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -475,8 +475,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 41,
    "jp": "ふぅん……\\nあんたも、なかなかやるじゃない",
-   "en": "",
-   "status": "todo",
+   "en": "Hmm... You're pretty\\ngood at this, aren't you?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -489,8 +489,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 8,
    "jp": "なんだよ",
-   "en": "",
-   "status": "todo",
+   "en": "What's that supposed to mean?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -503,8 +503,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 18,
    "jp": "合格って言ってるの",
-   "en": "",
-   "status": "todo",
+   "en": "I'm saying you pass.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -517,8 +517,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 8,
    "jp": "はあ……",
-   "en": "",
-   "status": "todo",
+   "en": "Sigh...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -531,8 +531,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 84,
    "jp": "おまえなあ……子供じゃないんだし\\nコロネと同等に扱えって怒るの、\\nいい加減にやめろよな",
-   "en": "",
-   "status": "todo",
+   "en": "Listen... You're not a little kid anymore.\\nQuit getting mad and demanding\\nthe same treatment as Korone.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -545,8 +545,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 4,
    "jp": "うっ",
-   "en": "",
-   "status": "todo",
+   "en": "Urk!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -559,8 +559,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 68,
    "jp": "コロネがスプーンをちゃんと\\n持てないから、持ち方を\\n教えてるだけなんだ",
-   "en": "",
-   "status": "todo",
+   "en": "I'm only teaching Korone how to hold\\na spoon because she doesn't know how.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -573,8 +573,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 26,
    "jp": "姶良はちゃんと持てるだろ？",
-   "en": "",
-   "status": "todo",
+   "en": "You already know how\\nto hold one, right, Aira?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -587,8 +587,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 28,
    "jp": "そ、そりゃあ、そうだけど……",
-   "en": "",
-   "status": "todo",
+   "en": "W-Well, yeah, obviously, but...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -601,8 +601,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 70,
    "jp": "まったく、素直じゃないうえに\\nヤキモチ焼きなんだから、\\n困ったもんだよな",
-   "en": "",
-   "status": "todo",
+   "en": "Man, stubborn AND jealous on\\ntop of it? You're a real handful.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -615,8 +615,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 88,
    "jp": "ここはひとつ、姶良のためにも\\nコロネたちにやるようなお仕置きを\\nやってみてもいいかもな……",
-   "en": "",
-   "status": "todo",
+   "en": "Maybe for your own good, Aira, I ought\\nto give you the same kind of punishment\\nI give Korone and the others...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -629,8 +629,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 45,
    "jp": "えっ、お、お仕置き！？\\nいったい何する気なのよ",
-   "en": "",
-   "status": "todo",
+   "en": "Huh? P-Punishment?! Just\\nwhat are you planning to do?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -643,8 +643,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 62,
    "jp": "うーん、そうだなぁ。\\n悪いことをしたとき、\\nやることと言えば……",
-   "en": "",
-   "status": "todo",
+   "en": "Hmm, let's see... When someone's\\nbeen bad, the classic punishment is...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -657,8 +657,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 20,
    "jp": "おしり……ペンペン？",
-   "en": "",
-   "status": "todo",
+   "en": "A good... spanking?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -671,8 +671,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 31,
    "jp": "ちょ、ちょっと……\\nそれ、本気？",
-   "en": "",
-   "status": "todo",
+   "en": "W-Wait a second... Are you serious?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -685,8 +685,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 70,
    "jp": "うう、まさかほんとにやるなんて。\\nお父さんにも\\nぶたれたことないのに……",
-   "en": "",
-   "status": "todo",
+   "en": "Ugh, I can't believe you actually did it...\\nNot even my own dad's ever hit me...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -699,8 +699,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 45,
    "jp": "なんだか、どこかで\\n聞いたようなセリフだが……",
-   "en": "",
-   "status": "todo",
+   "en": "Feel like I've heard that\\nline somewhere before...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -713,8 +713,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 74,
    "jp": "とにかく、これに懲りたら、\\nあんまりコロネにへんなヤキモチ\\n妬いたりするなよ",
-   "en": "",
-   "status": "todo",
+   "en": "Anyway, if you've learned your lesson, quit\\ngetting weirdly jealous of Korone, okay?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -727,8 +727,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 27,
    "jp": "わ、わかってるわよ……\\nもう",
-   "en": "",
-   "status": "todo",
+   "en": "I-I get it already... Honestly!",
+   "status": "done",
    "notes": ""
   }
  ]

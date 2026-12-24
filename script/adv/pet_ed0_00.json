@@ -14,8 +14,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 8,
    "jp": "…………",
-   "en": "",
-   "status": "todo",
+   "en": "...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -28,8 +28,8 @@
    "speaker": "ドリス",
    "orig_len": 39,
    "jp": "ウーン……コレモナンダカ\\n違ウッポイ……",
-   "en": "",
-   "status": "todo",
+   "en": "Hmm... This one does not\\nseem quite right either...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,8 +42,8 @@
    "speaker": "ドリス",
    "orig_len": 16,
    "jp": "コレモ……チガウ",
-   "en": "",
-   "status": "todo",
+   "en": "Nor does... this one.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -56,8 +56,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 30,
    "jp": "ドリス……何を探しているんだ？",
-   "en": "",
-   "status": "todo",
+   "en": "Doris... What are you looking for?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -70,8 +70,8 @@
    "speaker": "ドリス",
    "orig_len": 37,
    "jp": "人間ニナレルタメノ、\\n幻ノアイテム……",
-   "en": "",
-   "status": "todo",
+   "en": "The legendary item that\\ncan turn me human...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -84,8 +84,8 @@
    "speaker": "ドリス",
    "orig_len": 61,
    "jp": "イママデ集メテキタ、ソレッポイ\\nモノヲ、調ベテイルノデスガ……",
-   "en": "",
-   "status": "todo",
+   "en": "I am examining all the likely candidates\\nI have gathered so far, however...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -98,8 +98,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 37,
    "jp": "ああ……いつの間に…\\n結構集めたんだな",
-   "en": "",
-   "status": "todo",
+   "en": "Whoa... When did you... You\\nsure collected a lot of stuff.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -112,8 +112,8 @@
    "speaker": "ドリス",
    "orig_len": 98,
    "jp": "エエ。街ジュウ調べアルイテ、赤ク\\nテ光ルモノ、ヒトトオリ集メテキマ\\nシタ。ソレト……ヒントモ、スコシ",
-   "en": "",
-   "status": "todo",
+   "en": "Yes. I searched all across town\\nand gathered everything red\\nand glowing. Also... a few clues.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,8 +126,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 28,
    "jp": "お、ヒント、手に入れたのか？",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, you found some clues?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -140,8 +140,8 @@
    "speaker": "ドリス",
    "orig_len": 49,
    "jp": "ハイ……伝説ノ本ヲ何度モ読ンデ、\\nワカッタノデスガ",
-   "en": "",
-   "status": "todo",
+   "en": "Yes... After reading the book of legends\\nover and over, I learned something.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "ドリス",
    "orig_len": 74,
    "jp": "ソノ幻ノあいてむトイウノハ、\\nドウヤラ単体デツカウモノ\\nジャナイヨウナンデス",
-   "en": "",
-   "status": "todo",
+   "en": "It appears this legendary item is\\nnot meant to be used all by itself.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -168,8 +168,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 74,
    "jp": "え？　じゃあ、関連する\\nアイテムを、いくつか集めないと\\nいけないってことか？",
-   "en": "",
-   "status": "todo",
+   "en": "Huh? So you have to collect several\\nrelated items to make it work?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -182,8 +182,8 @@
    "speaker": "ドリス",
    "orig_len": 90,
    "jp": "ソノアイテムヲ使用スルトキ、\\n対トナルモウヒトツガ反応シテ、\\nハジメテ威力ヲ発揮スルトカ……",
-   "en": "",
-   "status": "todo",
+   "en": "When the item is used, its paired\\ncounterpart reacts with it, and only\\nthen does its true power awaken...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -196,8 +196,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 49,
    "jp": "じゃあ、アイテムってのは、\\n対になってるものなのか",
-   "en": "",
-   "status": "todo",
+   "en": "So the item comes as a pair, huh?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -210,8 +210,8 @@
    "speaker": "ドリス",
    "orig_len": 37,
    "jp": "ソウナンジャナイカト、\\n推測シテイマス",
-   "en": "",
-   "status": "todo",
+   "en": "That is what I surmise, yes.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -224,8 +224,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 78,
    "jp": "しかし……それでもヒントが少な\\nすぎるな。せめて、形状とか特徴\\nとかが判れば……",
-   "en": "",
-   "status": "todo",
+   "en": "Still... that's way too little to go on. If\\nwe at least knew its shape or traits...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -238,8 +238,8 @@
    "speaker": "ドリス",
    "orig_len": 51,
    "jp": "ナンダカ、コウシテミルト、\\n情報ガアイマイ過ギマスネ",
-   "en": "",
-   "status": "todo",
+   "en": "Looking at it now, the information\\nreally is far too vague.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -252,8 +252,8 @@
    "speaker": "ドリス",
    "orig_len": 90,
    "jp": "ヤッパリ、人間ニナレルあいてむガ\\nアルトイウノハ、単ナル噂話ニ\\n過ギナカッタノデショウカ……",
-   "en": "",
-   "status": "todo",
+   "en": "Perhaps the item that turns\\npuppets human was nothing more\\nthan an idle rumor after all...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -266,8 +266,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 72,
    "jp": "いや、まだ諦めるのは早い。\\nヘルゲートが閉まるまで、\\nもう何日かあるはずだ",
-   "en": "",
-   "status": "todo",
+   "en": "No, it's too soon to give up. We still have\\na few days before the Hell Gate closes.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -280,8 +280,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 47,
    "jp": "俺も一緒に探してやるから、\\nがんばって見つけよう",
-   "en": "",
-   "status": "todo",
+   "en": "I'll help you look too, so\\nlet's do our best to find it.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -294,8 +294,8 @@
    "speaker": "ドリス",
    "orig_len": 12,
    "jp": "海夢サン……",
-   "en": "",
-   "status": "todo",
+   "en": "Kaimu-san...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -308,8 +308,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 37,
    "jp": "む、なんだか天気が\\n怪しくなってきたな",
-   "en": "",
-   "status": "todo",
+   "en": "Hm? The weather's starting\\nto look kinda sketchy.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -322,8 +322,8 @@
    "speaker": "ドリス",
    "orig_len": 14,
    "jp": "ソウデスネ……",
-   "en": "",
-   "status": "todo",
+   "en": "Indeed it is...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -336,8 +336,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 51,
    "jp": "ついさっきまで、かんかん照り\\nだったっていうのに……",
-   "en": "",
-   "status": "todo",
+   "en": "Even though the sun was\\nblazing just a minute ago...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -350,8 +350,8 @@
    "speaker": "ドリス",
    "orig_len": 22,
    "jp": "アレ……コノカンジ……",
-   "en": "",
-   "status": "todo",
+   "en": "Oh... This sensation...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -364,8 +364,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 12,
    "jp": "どうかした？",
-   "en": "",
-   "status": "todo",
+   "en": "What's wrong?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -378,8 +378,8 @@
    "speaker": "ドリス",
    "orig_len": 92,
    "jp": "海夢サン……コレハ、天気ガオカシ\\nインジャアリマセン。コ、コレ……\\n誰カ、魔界ノ強イ人ノ気……",
-   "en": "",
-   "status": "todo",
+   "en": "Kaimu-san... This is not mere strange\\nweather. Th-This is... the presence of\\nsomeone powerful from the Demon Realm...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -392,8 +392,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 14,
    "jp": "なんだって！？",
-   "en": "",
-   "status": "todo",
+   "en": "What did you say?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -406,8 +406,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 8,
    "jp": "うわっ！",
-   "en": "",
-   "status": "todo",
+   "en": "Whoa!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -420,8 +420,8 @@
    "speaker": "ドリス",
    "orig_len": 14,
    "jp": "アアッ……！！",
-   "en": "",
-   "status": "todo",
+   "en": "Aah...!!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -434,8 +434,8 @@
    "speaker": "ゴモリー",
    "orig_len": 49,
    "jp": "ごきげんよう、川浦海夢。\\nふふふ、やっと見つけたよ",
-   "en": "",
-   "status": "todo",
+   "en": "Good day, Kaimu Kawaura.\\nHeh-heh-heh, I have found you at last.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -448,8 +448,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 57,
    "jp": "！！　だ、誰だ？　あんた……\\nなんで、俺の名前を知ってる？",
-   "en": "",
-   "status": "todo",
+   "en": "!! Wh-Who are you?! How\\ndo you know my name?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -462,8 +462,8 @@
    "speaker": "ドリス",
    "orig_len": 22,
    "jp": "ゴ、ゴモリー、サマ……",
-   "en": "",
-   "status": "todo",
+   "en": "G-Gomory-sama...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -476,8 +476,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 20,
    "jp": "ドリスの知り合いか？",
-   "en": "",
-   "status": "todo",
+   "en": "Someone you know, Doris?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -490,8 +490,8 @@
    "speaker": "ドリス",
    "orig_len": 72,
    "jp": "知リ合イナンテ関係ジャナイワ。\\nダッテアノヒト、魔界ノ女王\\nサマナンダモノ",
-   "en": "",
-   "status": "todo",
+   "en": "We are hardly mere acquaintances.\\nAfter all, that woman is the\\nQueen of the Demon Realm.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -504,8 +504,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 92,
    "jp": "なんだって！？　どうしてそんな\\nボス級の奴が人間界に降りてくる\\nんだ！？　ゲートはコロネが……",
-   "en": "",
-   "status": "todo",
+   "en": "What?! Why is some final-boss\\nbigwig crossing into the Human\\nWorld?! Korone's guarding the gate--",
+   "status": "done",
    "notes": ""
   },
   {
@@ -518,8 +518,8 @@
    "speaker": "ゴモリー",
    "orig_len": 74,
    "jp": "そうだねえ……誰かさんの\\nおかげでこっちに出てくるのに\\nずいぶん苦労したけど",
-   "en": "",
-   "status": "todo",
+   "en": "Well now... Thanks to a certain\\nsomeone, getting over here\\nwas quite the hassle, I admit.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -532,8 +532,8 @@
    "speaker": "ゴモリー",
    "orig_len": 84,
    "jp": "コロネにはしばらくの間、そこで\\n寝てもらってるからね。心置きなく\\nお邪魔できるわけだよ",
-   "en": "",
-   "status": "todo",
+   "en": "But I have put Korone down for a\\nlittle nap right over there, so I am\\nfree to pay a visit at my leisure.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -546,8 +546,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 17,
    "jp": "！！　\\nコロネ！！",
-   "en": "",
-   "status": "todo",
+   "en": "!! Korone!!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -560,8 +560,8 @@
    "speaker": "コロネ",
    "orig_len": 16,
    "jp": "う……ううっ……",
-   "en": "",
-   "status": "todo",
+   "en": "Ugh... ughh...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -574,8 +574,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 18,
    "jp": "……なんてコトを！",
-   "en": "",
-   "status": "todo",
+   "en": "...How dare you!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -588,8 +588,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 90,
    "jp": "そこまでしてわざわざ下界にきた\\n理由はなんだ！？　人間界への\\n干渉は、原則禁止のはずだろ！？",
-   "en": "",
-   "status": "todo",
+   "en": "Why go to all this trouble just to cross\\nonto the surface?! Interfering with\\nthe Human World is forbidden, isn't it?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -602,8 +602,8 @@
    "speaker": "ゴモリー",
    "orig_len": 98,
    "jp": "おや。よく知ってるじゃないか。コ\\nロネの入れ知恵かい？　ま。そんな\\nことはどうでもいいんだけどね……",
-   "en": "",
-   "status": "todo",
+   "en": "Oh my, quite well-informed,\\naren't you? Korone's handiwork?\\nWell, none of that matters now...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -616,8 +616,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 14,
    "jp": "質問に答えろ！",
-   "en": "",
-   "status": "todo",
+   "en": "Answer my question!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -630,8 +630,8 @@
    "speaker": "ゴモリー",
    "orig_len": 86,
    "jp": "ふう。仕方がないねえ……私が下界\\nに下りてきた理由、それは海夢。\\nおまえを連れにきたんだ",
-   "en": "",
-   "status": "todo",
+   "en": "Hmph, very well... The reason I crossed onto\\nthe surface, Kaimu, is to take you with me.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -644,8 +644,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 6,
    "jp": "え！？",
-   "en": "",
-   "status": "todo",
+   "en": "Huh?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -658,8 +658,8 @@
    "speaker": "ドリス",
    "orig_len": 14,
    "jp": "ドウ……シテ？",
-   "en": "",
-   "status": "todo",
+   "en": "Why... would you do that?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -672,8 +672,8 @@
    "speaker": "ゴモリー",
    "orig_len": 35,
    "jp": "次期魔王として、\\n私が育てあげるのさ",
-   "en": "",
-   "status": "todo",
+   "en": "So that I may raise him\\nto be the next Demon King.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -686,8 +686,8 @@
    "speaker": "ドリス",
    "orig_len": 16,
    "jp": "次期……魔王！？",
-   "en": "",
-   "status": "todo",
+   "en": "The next... Demon King?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -700,8 +700,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 37,
    "jp": "何、突拍子もないこと\\n言ってるんだ！？",
-   "en": "",
-   "status": "todo",
+   "en": "What kind of crazy nonsense\\nare you talking about?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -714,8 +714,8 @@
    "speaker": "ゴモリー",
    "orig_len": 51,
    "jp": "海夢……おまえは普通の人間とは、\\nちょっと違うからね",
-   "en": "",
-   "status": "todo",
+   "en": "Kaimu... You are a little different\\nfrom an ordinary human, you see.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -728,8 +728,8 @@
    "speaker": "ゴモリー",
    "orig_len": 96,
    "jp": "低級の子たちとはいえ、魔界から\\n来たこいつらに言うことをきかせる\\nことができたのは、大したもんだよ",
-   "en": "",
-   "status": "todo",
+   "en": "Even if they are low-ranking, getting\\nthese girls from the Demon Realm\\nto obey you is quite impressive.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -742,8 +742,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 45,
    "jp": "そんなの、誰でも……\\nできることじゃないのか？",
-   "en": "",
-   "status": "todo",
+   "en": "Wait... Couldn't anyone do that?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -756,8 +756,8 @@
    "speaker": "ゴモリー",
    "orig_len": 57,
    "jp": "そんなわけがないだろう。\\n悪魔は上からの命令には絶対だが、",
-   "en": "",
-   "status": "todo",
+   "en": "Of course not. Demons must obey\\norders from above without question,",
+   "status": "done",
    "notes": ""
   },
   {
@@ -770,8 +770,8 @@
    "speaker": "ゴモリー",
    "orig_len": 43,
    "jp": "下の奴らの言うことなんか\\n聞きやしないからね",
-   "en": "",
-   "status": "todo",
+   "en": "yet they would never dream of\\nlistening to those beneath them.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -784,8 +784,8 @@
    "speaker": "ゴモリー",
    "orig_len": 45,
    "jp": "普通の人間にはとても\\n手に負える相手ではないさ",
-   "en": "",
-   "status": "todo",
+   "en": "They are far beyond what any\\nordinary human could ever handle.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -798,8 +798,8 @@
    "speaker": "ドリス",
    "orig_len": 74,
    "jp": "確カニ……不思議ト海夢サン\\nノ言ウ事ハ、チャント聞ケタ\\nヨウナ気ガシマス……",
-   "en": "",
-   "status": "todo",
+   "en": "Indeed... Strange as it is, I do\\nfeel I was always able to\\nobey your words, Kaimu-san...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -812,8 +812,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 53,
    "jp": "そういえば、姶良が世話しよう\\nとして、失敗してたな……",
-   "en": "",
-   "status": "todo",
+   "en": "Now that you mention it, Aira tried\\nlooking after them and totally failed...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -826,8 +826,8 @@
    "speaker": "ゴモリー",
    "orig_len": 80,
    "jp": "だから海夢。おまえはこれから、\\n私の養子となり、次期魔王としての\\n訓練を受けるのだ",
-   "en": "",
-   "status": "todo",
+   "en": "Therefore, Kaimu, from this day on\\nyou shall become my adopted son\\nand train as the next Demon King.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -840,8 +840,8 @@
    "speaker": "ドリス",
    "orig_len": 32,
    "jp": "海夢サン、ドウスルツモリデスカ？",
-   "en": "",
-   "status": "todo",
+   "en": "Kaimu-san, what do you intend to do?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -854,8 +854,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 80,
    "jp": "何、そんなの勝手に決めてるん\\nだよ。俺は魔界に行く気も、\\n魔王になる気も、全然ない",
-   "en": "",
-   "status": "todo",
+   "en": "Hey, quit deciding my life for me! I have\\nzero interest in going to the Demon\\nRealm or becoming the Demon King!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -868,8 +868,8 @@
    "speaker": "ゴモリー",
    "orig_len": 57,
    "jp": "本当にいいのか？　世界がすべて\\nおまえのものになるんだぞ？",
-   "en": "",
-   "status": "todo",
+   "en": "Are you quite certain? The entire\\nworld will be yours, you know.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -882,8 +882,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 96,
    "jp": "別に世界なんていらないし。第一、\\n干渉できない世界がある時点で、\\n世界は俺のものじゃないじゃないか",
-   "en": "",
-   "status": "todo",
+   "en": "I don't even want the world! Besides, if\\nthere's a world I can't interfere with,\\nthen the whole world isn't mine anyway!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -896,8 +896,8 @@
    "speaker": "ゴモリー",
    "orig_len": 74,
    "jp": "き、貴様……人が下手に出てれば\\n調子に乗って好き勝手\\n言ってくれちゃって……",
-   "en": "",
-   "status": "todo",
+   "en": "Y-You insolent brat... I act civil for\\nonce, and you get cocky and run\\nyour mouth however you please...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -910,8 +910,8 @@
    "speaker": "ゴモリー",
    "orig_len": 78,
    "jp": "気が変わったわ。あなたにその気が\\nないなら、仕方ないから魔界に\\n戻ることにするわ",
-   "en": "",
-   "status": "todo",
+   "en": "I have changed my mind. If you\\nhave no interest, then I suppose\\nI shall return to the Demon Realm.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -924,8 +924,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 20,
    "jp": "ああ、そうしてくれよ",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah, please do.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -938,8 +938,8 @@
    "speaker": "ドリス",
    "orig_len": 12,
    "jp": "ヨカッタ……",
-   "en": "",
-   "status": "todo",
+   "en": "Thank goodness...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -952,8 +952,8 @@
    "speaker": "ゴモリー",
    "orig_len": 39,
    "jp": "ただし、おまえを消してからね！\\n食らえ！",
-   "en": "",
-   "status": "todo",
+   "en": "Right after I erase you, that is! Take this!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -966,8 +966,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 4,
    "jp": "！！",
-   "en": "",
-   "status": "todo",
+   "en": "!!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -980,8 +980,8 @@
    "speaker": "ドリス",
    "orig_len": 10,
    "jp": "危ナイッ！",
-   "en": "",
-   "status": "todo",
+   "en": "Look out!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -994,8 +994,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 12,
    "jp": "うわああっ！",
-   "en": "",
-   "status": "todo",
+   "en": "Waaagh!!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1008,8 +1008,8 @@
    "speaker": "ドリス",
    "orig_len": 10,
    "jp": "カ……ハッ",
-   "en": "",
-   "status": "todo",
+   "en": "G-Gah...!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1022,8 +1022,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 8,
    "jp": "ドリス！",
-   "en": "",
-   "status": "todo",
+   "en": "Doris!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1036,8 +1036,8 @@
    "speaker": "ドリス",
    "orig_len": 39,
    "jp": "ヨ、ヨカッタ……\\nナントカ間ニアッテ……",
-   "en": "",
-   "status": "todo",
+   "en": "Th-Thank goodness... I\\nmanaged to make it in time...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1050,8 +1050,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 24,
    "jp": "どうして……どうして！！",
-   "en": "",
-   "status": "todo",
+   "en": "Why... Why would you--!!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1064,8 +1064,8 @@
    "speaker": "ゴモリー",
    "orig_len": 74,
    "jp": "海夢といいそこの出来損ないの\\n人形といい、どうして私の邪魔\\nばかりするんだい",
-   "en": "",
-   "status": "todo",
+   "en": "First Kaimu, and now this\\ndefective little doll... Why must\\nyou both keep getting in my way?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1078,8 +1078,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 28,
    "jp": "ドリス！　しっかりするんだ！",
-   "en": "",
-   "status": "todo",
+   "en": "Doris! Hang in there!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1092,8 +1092,8 @@
    "speaker": "ドリス",
    "orig_len": 57,
    "jp": "ダ、ダッテワタシ、海夢サンニ、\\n生キテテホシカッタカラ……",
-   "en": "",
-   "status": "todo",
+   "en": "B-Because I... wanted\\nyou to live, Kaimu-san...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1106,8 +1106,8 @@
    "speaker": "ドリス",
    "orig_len": 45,
    "jp": "私ハ平気。人形ダカラ……。\\n痛クナイカラ……。",
-   "en": "",
-   "status": "todo",
+   "en": "I am all right. Because I am\\na puppet... It does not hurt...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1120,8 +1120,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 43,
    "jp": "だからって……\\nそういう問題じゃないだろ！！",
-   "en": "",
-   "status": "todo",
+   "en": "Even so... That's not the point!!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1134,8 +1134,8 @@
    "speaker": "ゴモリー",
    "orig_len": 68,
    "jp": "ま、丁度いいわ、\\n鬱陶しいから、あんたも一緒に\\n消えてなくなるといいわ",
-   "en": "",
-   "status": "todo",
+   "en": "Well, how convenient. You are an\\neyesore anyway, so you may as\\nwell vanish right along with him.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1148,8 +1148,8 @@
    "speaker": "ドリス",
    "orig_len": 22,
    "jp": "キャァァァァァァッ！！",
-   "en": "",
-   "status": "todo",
+   "en": "Aaaaaaaaah!!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1162,8 +1162,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 30,
    "jp": "うわあっ！　スピアから火が！！",
-   "en": "",
-   "status": "todo",
+   "en": "Whoa! Fire's bursting out of the spear!!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1176,8 +1176,8 @@
    "speaker": "ゴモリー",
    "orig_len": 26,
    "jp": "ほっほっほ。燃えておしまい",
-   "en": "",
-   "status": "todo",
+   "en": "Oh-ho-ho. Burn to ashes.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1190,8 +1190,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 10,
    "jp": "この……っ",
-   "en": "",
-   "status": "todo",
+   "en": "Why, you--!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1204,8 +1204,8 @@
    "speaker": "ドリス",
    "orig_len": 37,
    "jp": "ウウッ……カ、カラダガ……\\nアツイ……",
-   "en": "",
-   "status": "todo",
+   "en": "Ugh... M-My body... is so hot...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1218,8 +1218,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 39,
    "jp": "しっかりしろ！　今、\\nスピアを抜いて……",
-   "en": "",
-   "status": "todo",
+   "en": "Hang in there! I'll pull the spear out right--",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1232,8 +1232,8 @@
    "speaker": "ドリス",
    "orig_len": 76,
    "jp": "ウウン。イイノ。ワタシハ\\n海夢サンヲ守ッテアゲラレタ。\\nソレデ、モウ満足ダカラ",
-   "en": "",
-   "status": "todo",
+   "en": "No. It is all right. I was able to protect you,\\nKaimu-san. That alone makes me content.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1246,8 +1246,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 22,
    "jp": "そんなこと、言うなよ！",
-   "en": "",
-   "status": "todo",
+   "en": "Don't talk like that!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1260,8 +1260,8 @@
    "speaker": "ドリス",
    "orig_len": 20,
    "jp": "デモ、ヒトツダケ……",
-   "en": "",
-   "status": "todo",
+   "en": "There is just one thing, though...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1274,8 +1274,8 @@
    "speaker": "ドリス",
    "orig_len": 78,
    "jp": "海夢サン……ワタシ、人間ニ\\nナッテ、アナタト一緒ニ、\\n街ヲ歩キタカッタナッテ……",
-   "en": "",
-   "status": "todo",
+   "en": "Kaimu-san... I wish I could have\\nbecome human and walked\\nthrough town together with you...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1288,8 +1288,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 70,
    "jp": "そうだよ！　人間になって、\\n一緒に町を歩こう！\\nだから、まだ諦めたら……",
-   "en": "",
-   "status": "todo",
+   "en": "That's right! You're gonna become\\nhuman, and we'll walk through town\\ntogether! So don't give up yet--",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1302,8 +1302,8 @@
    "speaker": "ドリス",
    "orig_len": 18,
    "jp": "キャアアアアアッ！",
-   "en": "",
-   "status": "todo",
+   "en": "Aaaaaaaaah!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1316,8 +1316,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 47,
    "jp": "うわあっ！　火の勢いが！\\nドリス、ドリスーッ！！",
-   "en": "",
-   "status": "todo",
+   "en": "Whoa! The flames are\\nflaring up! Doris, Doriiis!!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1330,8 +1330,8 @@
    "speaker": "ゴモリー",
    "orig_len": 37,
    "jp": "なに！？\\nあの炎から抜け出しただと！？",
-   "en": "",
-   "status": "todo",
+   "en": "What?! She broke free from my flames?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1344,8 +1344,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 35,
    "jp": "ドリスが炎から外に！\\nだ、大丈夫か？",
-   "en": "",
-   "status": "todo",
+   "en": "Doris jumped out of the\\nfire! A-Are you okay?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1358,8 +1358,8 @@
    "speaker": "ドリス",
    "orig_len": 8,
    "jp": "…………",
-   "en": "",
-   "status": "todo",
+   "en": "...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1372,8 +1372,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 12,
    "jp": "……ドリス？",
-   "en": "",
-   "status": "todo",
+   "en": "...Doris?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1386,8 +1386,8 @@
    "speaker": "ゴモリー",
    "orig_len": 66,
    "jp": "スピアまで自力で抜くとは……\\n一体、何がおきてるっ\\nていうんだい！？",
-   "en": "",
-   "status": "todo",
+   "en": "She even pulled out the spear herself...\\nJust what on earth is going on here?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1400,8 +1400,8 @@
    "speaker": "ドリス",
    "orig_len": 28,
    "jp": "最終兵器モード、始動準備開始",
-   "en": "",
-   "status": "todo",
+   "en": "Final Weapon Mode:\\ninitiating startup sequence.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1414,8 +1414,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 4,
    "jp": "え？",
-   "en": "",
-   "status": "todo",
+   "en": "Huh?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1428,8 +1428,8 @@
    "speaker": "ドリス",
    "orig_len": 28,
    "jp": "充填完了まで、あと１０秒……",
-   "en": "",
-   "status": "todo",
+   "en": "10 seconds until charge complete...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1442,8 +1442,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 33,
    "jp": "ドリス？　どうしたんだ？\\nドリス！",
-   "en": "",
-   "status": "todo",
+   "en": "Doris? What's wrong? Doris!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1456,8 +1456,8 @@
    "speaker": "ドリス",
    "orig_len": 22,
    "jp": "……充填完了。作動開始",
-   "en": "",
-   "status": "todo",
+   "en": "...Charge complete. Commencing operation.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1470,8 +1470,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 6,
    "jp": "え……",
-   "en": "",
-   "status": "todo",
+   "en": "Wait...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1484,8 +1484,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 14,
    "jp": "うわあああっ！",
-   "en": "",
-   "status": "todo",
+   "en": "Waaagh!!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1498,8 +1498,8 @@
    "speaker": "ドリス",
    "orig_len": 30,
    "jp": "標的発見。集中攻撃、開始します",
-   "en": "",
-   "status": "todo",
+   "en": "Target acquired. Commencing\\nconcentrated fire.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1512,8 +1512,8 @@
    "speaker": "ゴモリー",
    "orig_len": 32,
    "jp": "なに！？　う、うわあああああっ！",
-   "en": "",
-   "status": "todo",
+   "en": "What?! Wh-Waaaaaaagh!!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1526,8 +1526,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 30,
    "jp": "ここから先は……地獄絵図だった",
-   "en": "",
-   "status": "todo",
+   "en": "What followed... was pure hell on earth.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1540,8 +1540,8 @@
    "speaker": "ドリス",
    "orig_len": 28,
    "jp": "キャノン砲、発射準備……発射",
-   "en": "",
-   "status": "todo",
+   "en": "Cannon armed... Firing.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1554,8 +1554,8 @@
    "speaker": "ドリス",
    "orig_len": 20,
    "jp": "高温度ビーム、発射！",
-   "en": "",
-   "status": "todo",
+   "en": "High-temperature beam, firing!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1568,8 +1568,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 43,
    "jp": "あ……あ……ま、街が……\\n赤くなっていく……",
-   "en": "",
-   "status": "todo",
+   "en": "Ah... ah... Th-The whole town... is turning red...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1582,8 +1582,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 57,
    "jp": "やめろ！　ドリス！　これ以上、\\n俺の町を消さないでくれ！！",
-   "en": "",
-   "status": "todo",
+   "en": "Stop, Doris! Don't wipe\\nout any more of my town!!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1596,8 +1596,8 @@
    "speaker": "ドリス",
    "orig_len": 4,
    "jp": "……",
-   "en": "",
-   "status": "todo",
+   "en": "...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1610,8 +1610,8 @@
    "speaker": "ゴモリー",
    "orig_len": 70,
    "jp": "たかが人形一体だと思って\\nいたのに、ま、まさかこれほど\\nまでの力とは……",
-   "en": "",
-   "status": "todo",
+   "en": "I thought she was just a mere puppet, yet\\nto think she possesses this much power...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1624,8 +1624,8 @@
    "speaker": "ゴモリー",
    "orig_len": 49,
    "jp": "これは早々に撤退したほうが\\nよさそうね。また来るわ",
-   "en": "",
-   "status": "todo",
+   "en": "I had better retreat at once. I will be back!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1638,8 +1638,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 12,
    "jp": "もう来るな！",
-   "en": "",
-   "status": "todo",
+   "en": "Don't ever come back!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1652,8 +1652,8 @@
    "speaker": "ドリス",
    "orig_len": 28,
    "jp": "標的発見。充填開始……発射！",
-   "en": "",
-   "status": "todo",
+   "en": "Target acquired. Charging... Firing!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1666,8 +1666,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 16,
    "jp": "うわああああっ！",
-   "en": "",
-   "status": "todo",
+   "en": "Waaaaaaaagh!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1680,8 +1680,8 @@
    "speaker": "ゴモリー",
    "orig_len": 35,
    "jp": "きゃああああっ！\\nお、覚えてなさい！",
-   "en": "",
-   "status": "todo",
+   "en": "Aaaaaaaaah! Y-You will pay for this!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1694,8 +1694,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 70,
    "jp": "ゴモリー！！　\\nドリス！　もうやめるんだ！\\nゴモリーは魔界に逃げたんだ！",
-   "en": "",
-   "status": "todo",
+   "en": "Gomory!! Doris, stop already! Gomory\\nran back to the Demon Realm!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1708,8 +1708,8 @@
    "speaker": "ドリス",
    "orig_len": 4,
    "jp": "……",
-   "en": "",
-   "status": "todo",
+   "en": "...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1722,8 +1722,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 12,
    "jp": "ドリス……？",
-   "en": "",
-   "status": "todo",
+   "en": "Doris...?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1736,8 +1736,8 @@
    "speaker": "ドリス",
    "orig_len": 26,
    "jp": "ミサイル充填開始。残り５秒",
-   "en": "",
-   "status": "todo",
+   "en": "Charging missiles. 5 seconds remaining.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1750,8 +1750,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 49,
    "jp": "聞こえてないのか！？　ドリス！\\nおい、やめるんだ！",
-   "en": "",
-   "status": "todo",
+   "en": "Can't you hear me?! Doris! Hey, stop it!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1764,8 +1764,8 @@
    "speaker": "ドリス",
    "orig_len": 8,
    "jp": "…………",
-   "en": "",
-   "status": "todo",
+   "en": "...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1778,8 +1778,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 49,
    "jp": "ちきしょう！　俺の声は、\\nまったく届かないのか！？",
-   "en": "",
-   "status": "todo",
+   "en": "Damn it! Can't my voice reach her at all?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1792,8 +1792,8 @@
    "speaker": "ドリス",
    "orig_len": 18,
    "jp": "最終兵器、充填開始",
-   "en": "",
-   "status": "todo",
+   "en": "Final weapon: charging commenced.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1806,8 +1806,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 4,
    "jp": "へ？",
-   "en": "",
-   "status": "todo",
+   "en": "Huh?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1820,8 +1820,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 49,
    "jp": "ん！？　ドリスの体温があがって\\nきたぞ……まさか！",
-   "en": "",
-   "status": "todo",
+   "en": "Wait?! Doris's body temperature\\nis skyrocketing... Don't tell me!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1834,8 +1834,8 @@
    "speaker": "ドリス",
    "orig_len": 35,
    "jp": "最終兵器、準備完了まで、\\nあと３０秒",
-   "en": "",
-   "status": "todo",
+   "en": "30 seconds until final weapon is armed.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1848,8 +1848,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 22,
    "jp": "おい、自爆する気か！？",
-   "en": "",
-   "status": "todo",
+   "en": "Hey, are you gonna self-destruct?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1862,8 +1862,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 63,
    "jp": "俺を握る手が……強くなったぞ。\\nこれは……意思がもどったのか！？",
-   "en": "",
-   "status": "todo",
+   "en": "Her grip on my hand... just tightened.\\nWait... Did she get her mind back?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1876,8 +1876,8 @@
    "speaker": "ドリス",
    "orig_len": 26,
    "jp": "……サイゴ、イッショニ……",
-   "en": "",
-   "status": "todo",
+   "en": "...Together... at the end...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1890,8 +1890,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 6,
    "jp": "え！？",
-   "en": "",
-   "status": "todo",
+   "en": "Huh?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1904,8 +1904,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 20,
    "jp": "うわあああああああ！",
-   "en": "",
-   "status": "todo",
+   "en": "Waaaaaaaaaagh!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1918,8 +1918,8 @@
    "speaker": "ドリス",
    "orig_len": 51,
    "jp": "最終兵器始動準備完了。\\n発射まで、３、２、１……発射",
-   "en": "",
-   "status": "todo",
+   "en": "Final weapon startup sequence\\ncomplete. Firing in 3, 2, 1... Fire.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1932,8 +1932,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 26,
    "jp": "うわああああああああっ！！",
-   "en": "",
-   "status": "todo",
+   "en": "Waaaaaaaaaaagh!!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1946,8 +1946,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 35,
    "jp": "この日……風間町に、\\n赤い夜が訪れた",
-   "en": "",
-   "status": "todo",
+   "en": "That day... a crimson night\\nfell upon Kazama Town.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1960,8 +1960,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 82,
    "jp": "上空に大きなきのこ雲が出現し、\\n全国が『第二のヒロシマ、\\nナガサキか！？』と大騒ぎだ",
-   "en": "",
-   "status": "todo",
+   "en": "A massive mushroom cloud rose\\noverhead, throwing the nation into panic:\\n\"A second Hiroshima or Nagasaki?!\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1974,8 +1974,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 72,
    "jp": "俺はというと、\\nそのキノコの胞子となって、\\nドリスと一緒にばらまかれていた",
-   "en": "",
-   "status": "todo",
+   "en": "As for me, I turned into mushroom\\nspores and got scattered on\\nthe wind right alongside Doris.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1988,8 +1988,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 65,
    "jp": "もちろん、そんな大騒ぎになってい\\nたことなど、知る由もなかった……",
-   "en": "",
-   "status": "todo",
+   "en": "Naturally, I had no way of knowing\\nwhat a huge uproar it caused...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2002,8 +2002,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 4,
    "jp": "！！",
-   "en": "",
-   "status": "todo",
+   "en": "!!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2016,8 +2016,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 55,
    "jp": "こんどは……燃えている火が\\nだんだんまとまってきているぞ",
-   "en": "",
-   "status": "todo",
+   "en": "Now the flames... are\\nstarting to gather together!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2030,8 +2030,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 37,
    "jp": "なんだか、火が意思を\\n持っている……？",
-   "en": "",
-   "status": "todo",
+   "en": "It's almost like the fire\\nhas a will of its own...?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2044,8 +2044,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 43,
    "jp": "火の玉が飛んだ！？\\nしかも、向かった先は……",
-   "en": "",
-   "status": "todo",
+   "en": "A fireball just shot out?! And\\nit's headed straight for--",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2058,8 +2058,8 @@
    "speaker": "ゴモリー",
    "orig_len": 37,
    "jp": "ぎゃああああっ！\\n顔が、顔がああっ！！",
-   "en": "",
-   "status": "todo",
+   "en": "Gyaaaaah! My face, my faaace!!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2072,8 +2072,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 12,
    "jp": "ゴモリー！！",
-   "en": "",
-   "status": "todo",
+   "en": "Gomory!!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2086,8 +2086,8 @@
    "speaker": "ゴモリー",
    "orig_len": 59,
    "jp": "！！　や、やめろっ……ち、\\nこうなったら、撤退するしか……！",
-   "en": "",
-   "status": "todo",
+   "en": "!! St-Stop it... Tch, at this rate\\nI have no choice but to retreat...!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2100,8 +2100,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 49,
    "jp": "あっ、ゴモリーが逃げたぞ！\\nそれに、そっちは……！",
-   "en": "",
-   "status": "todo",
+   "en": "Hey, Gomory's running\\naway! And over there--!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2114,8 +2114,8 @@
    "speaker": "ゴモリー",
    "orig_len": 70,
    "jp": "ちっ……今回はコレで戻るけど、\\n次に来たときは、\\n覚悟しておきなさいっ！",
-   "en": "",
-   "status": "todo",
+   "en": "Tch... I shall withdraw for now, but next\\ntime I return, you had better be prepared!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2128,8 +2128,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 6,
    "jp": "あ……",
-   "en": "",
-   "status": "todo",
+   "en": "Ah...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2142,8 +2142,8 @@
    "speaker": "ドリス",
    "orig_len": 4,
    "jp": "……",
-   "en": "",
-   "status": "todo",
+   "en": "...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2156,8 +2156,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 32,
    "jp": "はっ！　ドリス！　しっかりしろ！",
-   "en": "",
-   "status": "todo",
+   "en": "Ah--! Doris! Hang in there!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2170,8 +2170,8 @@
    "speaker": "ドリス",
    "orig_len": 4,
    "jp": "……",
-   "en": "",
-   "status": "todo",
+   "en": "...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2184,8 +2184,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 76,
    "jp": "こんなに焼け焦げちゃって……\\nおい、大丈夫か！？\\nお願いだから返事してくれよ！",
-   "en": "",
-   "status": "todo",
+   "en": "You're burned all over... Hey, are\\nyou okay?! Please, answer me!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2198,8 +2198,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 18,
    "jp": "……あっ、そうだ！",
-   "en": "",
-   "status": "todo",
+   "en": "...Oh, that's right!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2212,8 +2212,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 51,
    "jp": "えっと、コレ……じゃない、\\nコッチのほうがいいか……",
-   "en": "",
-   "status": "todo",
+   "en": "Um, this piece... no, this one's a better fit...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2226,8 +2226,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 24,
    "jp": "うん、これなら合いそうだ",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah, this oughta match.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2240,8 +2240,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 84,
    "jp": "ドリス、俺が今、治してやる\\nからな！　ドリスが集めてきた、\\nいろんなパーツを使って……",
-   "en": "",
-   "status": "todo",
+   "en": "Doris, I'm gonna fix you right up!\\nUsing all the parts you collected...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2254,8 +2254,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 37,
    "jp": "だからまた、\\n俺に笑顔を見せてくれ！！",
-   "en": "",
-   "status": "todo",
+   "en": "So please, let me see your smile again!!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2268,8 +2268,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 20,
    "jp": "あれから、１ヶ月……",
-   "en": "",
-   "status": "todo",
+   "en": "One month later...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2282,8 +2282,8 @@
    "speaker": "ドリス",
    "orig_len": 22,
    "jp": "海夢サン、オ茶、ドウゾ",
-   "en": "",
-   "status": "todo",
+   "en": "Kaimu-san, please have some tea.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2296,8 +2296,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 20,
    "jp": "あ。ああ、ありがとう",
-   "en": "",
-   "status": "todo",
+   "en": "Oh. Yeah, thanks.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2310,8 +2310,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 30,
    "jp": "大分、動けるようになってきたな",
-   "en": "",
-   "status": "todo",
+   "en": "You've gotten pretty good\\nat moving around again, huh?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2324,8 +2324,8 @@
    "speaker": "ドリス",
    "orig_len": 43,
    "jp": "エエ、新シイカラダニモ、\\n大分慣レテキマシタ",
-   "en": "",
-   "status": "todo",
+   "en": "Yes. I have grown quite\\naccustomed to my new body.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2338,8 +2338,8 @@
    "speaker": "ドリス",
    "orig_len": 84,
    "jp": "モウスコシシタラ、以前ト\\n同ジヨウニ、走リ回ッタリスル\\nコトモ、可能ニナルカト思イマス",
-   "en": "",
-   "status": "todo",
+   "en": "Before long, I believe it will\\neven be possible for me to\\nrun about just as I used to.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2352,8 +2352,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 20,
    "jp": "そうか……なあドリス",
-   "en": "",
-   "status": "todo",
+   "en": "I see... Hey, Doris.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2366,8 +2366,8 @@
    "speaker": "ドリス",
    "orig_len": 20,
    "jp": "ハイ、ナンデショウ？",
-   "en": "",
-   "status": "todo",
+   "en": "Yes, what is it?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2380,8 +2380,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 37,
    "jp": "やっぱり……\\nまだ、人間になりたいか？",
-   "en": "",
-   "status": "todo",
+   "en": "Do you... still want to become human?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2394,8 +2394,8 @@
    "speaker": "ドリス",
    "orig_len": 94,
    "jp": "ウウン、ソリャア、人間ニナリタク\\nナイッテ言ッタラ嘘ニナルケド……\\nナレナクテモ、別ニ構ワナイワ",
-   "en": "",
-   "status": "todo",
+   "en": "Well, it would be a lie to say I do\\nnot want to become human... Yet\\nI truly do not mind even if I cannot.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2408,8 +2408,8 @@
    "speaker": "ドリス",
    "orig_len": 80,
    "jp": "ダッテ、イマ使ッテルコノ人形ノ\\n体ニハ、アナタノ愛情ガ、\\nタップリツマッテイルモノ",
-   "en": "",
-   "status": "todo",
+   "en": "After all, this puppet body I have now\\nis filled to the brim with your love.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2422,8 +2422,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 10,
    "jp": "ドリス……",
-   "en": "",
-   "status": "todo",
+   "en": "Doris...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2436,8 +2436,8 @@
    "speaker": "ドリス",
    "orig_len": 47,
    "jp": "ワタシ、コノ体ガ大好キヨ。\\nアリガトウ、海夢サン",
-   "en": "",
-   "status": "todo",
+   "en": "I love this body very much.\\nThank you, Kaimu-san.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2450,8 +2450,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 4,
    "jp": "！！",
-   "en": "",
-   "status": "todo",
+   "en": "!!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2464,8 +2464,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 55,
    "jp": "こんどは……燃えている火が\\nだんだんまとまってきているぞ",
-   "en": "",
-   "status": "todo",
+   "en": "Now the flames... are\\nstarting to gather together!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2478,8 +2478,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 37,
    "jp": "なんだか、火が意思を\\n持っている……？",
-   "en": "",
-   "status": "todo",
+   "en": "It's almost like the fire\\nhas a will of its own...?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2492,8 +2492,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 43,
    "jp": "火の玉が飛んだ！？\\nしかも、向かった先は……",
-   "en": "",
-   "status": "todo",
+   "en": "A fireball just shot out?! And\\nit's headed straight for--",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2506,8 +2506,8 @@
    "speaker": "ゴモリー",
    "orig_len": 37,
    "jp": "ぎゃああああっ！\\n顔が、顔がああっ！！",
-   "en": "",
-   "status": "todo",
+   "en": "Gyaaaaah! My face, my faaace!!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2520,8 +2520,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 12,
    "jp": "ゴモリー！！",
-   "en": "",
-   "status": "todo",
+   "en": "Gomory!!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2534,8 +2534,8 @@
    "speaker": "ゴモリー",
    "orig_len": 59,
    "jp": "！！　や、やめろっ……ち、\\nこうなったら、撤退するしか……！",
-   "en": "",
-   "status": "todo",
+   "en": "!! St-Stop it... Tch, at this rate\\nI have no choice but to retreat...!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2548,8 +2548,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 49,
    "jp": "あっ、ゴモリーが逃げたぞ！\\nそれに、そっちは……！",
-   "en": "",
-   "status": "todo",
+   "en": "Hey, Gomory's running\\naway! And over there--!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2562,8 +2562,8 @@
    "speaker": "ゴモリー",
    "orig_len": 70,
    "jp": "ちっ……今回はコレで戻るけど、\\n次に来たときは、\\n覚悟しておきなさいっ！",
-   "en": "",
-   "status": "todo",
+   "en": "Tch... I shall withdraw for now, but next\\ntime I return, you had better be prepared!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2576,8 +2576,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 6,
    "jp": "あ……",
-   "en": "",
-   "status": "todo",
+   "en": "Ah...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2590,8 +2590,8 @@
    "speaker": "ドリス",
    "orig_len": 4,
    "jp": "……",
-   "en": "",
-   "status": "todo",
+   "en": "...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2604,8 +2604,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 32,
    "jp": "はっ！　ドリス！　しっかりしろ！",
-   "en": "",
-   "status": "todo",
+   "en": "Ah--! Doris! Hang in there!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2618,8 +2618,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 12,
    "jp": "……あ、れ？",
-   "en": "",
-   "status": "todo",
+   "en": "...Huh?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2632,8 +2632,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 84,
    "jp": "この火……熱くないぞ！　何だか\\nむしろ暖かいというか……\\nいったい、どうなってるんだ？",
-   "en": "",
-   "status": "todo",
+   "en": "This fire... isn't hot at all! If\\nanything, it feels gentle and\\nwarm... What's going on here?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2646,8 +2646,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 28,
    "jp": "火の奥に、影が……ああっ！！",
-   "en": "",
-   "status": "todo",
+   "en": "There's a silhouette inside the flames... Ah!!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2660,8 +2660,8 @@
    "speaker": "ドリス",
    "orig_len": 12,
    "jp": "海夢さん……",
-   "en": "",
-   "status": "todo",
+   "en": "Kaimu-san...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2674,8 +2674,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 8,
    "jp": "ドリス！",
-   "en": "",
-   "status": "todo",
+   "en": "Doris!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2688,8 +2688,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 43,
    "jp": "だ、大丈夫なのか！？\\n怪我とか、やけどとか！",
-   "en": "",
-   "status": "todo",
+   "en": "A-Are you okay?! Any injuries or burns?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2702,8 +2702,8 @@
    "speaker": "ドリス",
    "orig_len": 57,
    "jp": "はい。大丈夫です。不思議と……\\n痛くも熱くも、ないんですよ",
-   "en": "",
-   "status": "todo",
+   "en": "Yes, I'm fine. Strangely enough...\\nit doesn't hurt or feel hot at all.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2716,8 +2716,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 20,
    "jp": "なら……よかった……",
-   "en": "",
-   "status": "todo",
+   "en": "Then... thank goodness...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2730,8 +2730,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 57,
    "jp": "あれ、ドリス……その腕！\\nドリス！　球体がなくなってるぞ！",
-   "en": "",
-   "status": "todo",
+   "en": "Wait, Doris... your arm! Doris!\\nYour ball joints are gone!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2744,8 +2744,8 @@
    "speaker": "ドリス",
    "orig_len": 10,
    "jp": "……え！？",
-   "en": "",
-   "status": "todo",
+   "en": "...Huh?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2758,8 +2758,8 @@
    "speaker": "ドリス",
    "orig_len": 55,
    "jp": "あ……本当だ……肩にも、\\n肘にも、足の付け根にもないわ！",
-   "en": "",
-   "status": "todo",
+   "en": "Oh... You're right... Not on my shoulders,\\nmy elbows, or my hips either!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2772,8 +2772,8 @@
    "speaker": "ドリス",
    "orig_len": 18,
    "jp": "も、もしかして……",
-   "en": "",
-   "status": "todo",
+   "en": "C-Could it be...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2786,8 +2786,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 10,
    "jp": "人間に……",
-   "en": "",
-   "status": "todo",
+   "en": "Human...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2800,8 +2800,8 @@
    "speaker": "ドリス",
    "orig_len": 16,
    "jp": "なれたんですわ！",
-   "en": "",
-   "status": "todo",
+   "en": "I've become human!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2814,8 +2814,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 96,
    "jp": "理由は、よくわからなかった。ずい\\nぶんあとになって、魔界で言われて\\nいた『幻のアイテム』というのが",
-   "en": "",
-   "status": "todo",
+   "en": "I didn't really understand why.\\nOnly much later did I learn that\\nthe Demon Realm's \"legendary item\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2828,8 +2828,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 74,
    "jp": "『人を大切に思う心』と\\n『人形を大切に思う心』だという\\nことだったのを知った",
-   "en": "",
-   "status": "todo",
+   "en": "was actually \"a heart that\\ncherishes a human\" and \"a\\nheart that cherishes a puppet.\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2842,8 +2842,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 68,
    "jp": "その二つの強い気持ちが\\n神様に通じて、神様が力を\\n貸してくれたのだろう",
-   "en": "",
-   "status": "todo",
+   "en": "Those two strong feelings must've reached\\nGod, who decided to lend us a hand.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2856,8 +2856,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 66,
    "jp": "それはまさしく『どこにでも\\nあって、どこにも存在しない』\\nモノだった",
-   "en": "",
-   "status": "todo",
+   "en": "It truly was something that \"exists\\neverywhere, yet exists nowhere at all.\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2870,8 +2870,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 32,
    "jp": "それでも一応、抜け殻は出るんだな",
-   "en": "",
-   "status": "todo",
+   "en": "Still, you left behind an\\nempty shell anyway, huh?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2884,8 +2884,8 @@
    "speaker": "ドリス",
    "orig_len": 61,
    "jp": "みたいですね。空気を入れたら\\nまた人形になるんじゃないですか？",
-   "en": "",
-   "status": "todo",
+   "en": "Looks like it. If we pump air into it,\\nmaybe it'll turn into a puppet again?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2898,8 +2898,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 61,
    "jp": "ドリスがもう一人、できるわけか。\\nまた一からしつけのし直しかな",
-   "en": "",
-   "status": "todo",
+   "en": "Wait, then there'd be a second\\nDoris! Guess I'd have to start\\nyour discipline all over again.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2912,8 +2912,8 @@
    "speaker": "ドリス",
    "orig_len": 35,
    "jp": "もう、勘弁してくださいよ。\\nフフフッ",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, give me a break! Hehehe.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2926,8 +2926,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 43,
    "jp": "来たばかりの頃は、\\nなかなか大変だったんだぞ",
-   "en": "",
-   "status": "todo",
+   "en": "You were quite a handful when\\nyou first got here, you know.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2940,8 +2940,8 @@
    "speaker": "ドリス",
    "orig_len": 72,
    "jp": "そうでしょうね。人間界のルールも\\n知らなかったし、性格もきっと……\\nうふふ",
-   "en": "",
-   "status": "todo",
+   "en": "I'm sure I was. I didn't know\\nany Human World rules, and my\\npersonality must've been... Hehe.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2954,8 +2954,8 @@
    "speaker": "ドリス",
    "orig_len": 61,
    "jp": "人形だった頃のワタシって、なんて\\nこっけいだったのでしょうね？",
-   "en": "",
-   "status": "todo",
+   "en": "How silly I must've seemed\\nback when I was a puppet, huh?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2968,8 +2968,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 55,
    "jp": "ははっ、そうだな。でもこれで\\n晴れて人間になれたわけだし",
-   "en": "",
-   "status": "todo",
+   "en": "Haha, yeah. Still, now you're\\nofficially human and all.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2982,8 +2982,8 @@
    "speaker": "ドリス",
    "orig_len": 16,
    "jp": "それもそうですね",
-   "en": "",
-   "status": "todo",
+   "en": "That's true, isn't it?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2996,8 +2996,8 @@
    "speaker": "ドリス",
    "orig_len": 82,
    "jp": "今では、こうして海夢さんの手を、\\n温もりを、しっかりと肌に感じる\\nことができます……",
-   "en": "",
-   "status": "todo",
+   "en": "Now I can hold your hand like\\nthis, Kaimu-san, and truly feel\\nyour warmth against my skin...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3010,8 +3010,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 10,
    "jp": "……ドリス",
-   "en": "",
-   "status": "todo",
+   "en": "...Doris.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3024,8 +3024,8 @@
    "speaker": "ドリス",
    "orig_len": 74,
    "jp": "これからは、人間として……\\n恋人として、よろしく\\nお願いしますね、海夢さん♪",
-   "en": "",
-   "status": "todo",
+   "en": "From now on, as a human... and\\nas your girlfriend, please take\\ngood care of me, Kaimu-san♪",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3038,8 +3038,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 30,
    "jp": "こちらこそ、よろしくな、ドリス",
-   "en": "",
-   "status": "todo",
+   "en": "Likewise, Doris.",
+   "status": "done",
    "notes": ""
   }
  ]

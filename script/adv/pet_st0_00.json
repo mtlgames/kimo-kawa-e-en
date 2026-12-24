@@ -14,8 +14,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 39,
    "jp": "な、なんだ！？\\nこの、ガラクタの塊は……",
-   "en": "",
-   "status": "todo",
+   "en": "Wh-What the heck?! What\\nis this pile of junk...?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -28,8 +28,8 @@
    "speaker": "ドリス",
    "orig_len": 18,
    "jp": "カ……海夢……サン",
-   "en": "",
-   "status": "todo",
+   "en": "K... Kaimu... san...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,8 +42,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 41,
    "jp": "ん？　今、ドリスの声が\\nしたような気が……",
-   "en": "",
-   "status": "todo",
+   "en": "Huh? I thought I just heard Doris's voice...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -56,8 +56,8 @@
    "speaker": "ドリス",
    "orig_len": 33,
    "jp": "海夢、サン……\\nココデス、ココデス",
-   "en": "",
-   "status": "todo",
+   "en": "Kaimu-san... I am here, right here.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -70,8 +70,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 26,
    "jp": "ドリス？　どこにいるんだ？",
-   "en": "",
-   "status": "todo",
+   "en": "Doris? Where are you?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -84,8 +84,8 @@
    "speaker": "ドリス",
    "orig_len": 32,
    "jp": "ココ……海夢サンノ、目ノ前ニ……",
-   "en": "",
-   "status": "todo",
+   "en": "Here... Right in front of you, Kaimu-san...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -98,8 +98,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 49,
    "jp": "え！？　も、もしかして……\\nこのガラクタの中か！？",
-   "en": "",
-   "status": "todo",
+   "en": "Huh?! D-Don't tell me... you're\\ninside this pile of junk?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -112,8 +112,8 @@
    "speaker": "ドリス",
    "orig_len": 66,
    "jp": "がらくたナンカジャ……\\nミンナ、ワタシノ集メタ、\\nカラダノぱーつデス",
-   "en": "",
-   "status": "todo",
+   "en": "It is not junk... These are all\\nbody parts that I collected.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,8 +126,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 39,
    "jp": "ってことは、\\n全部くっつけたってことか？",
-   "en": "",
-   "status": "todo",
+   "en": "Wait, so you attached all of them at once?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -140,8 +140,8 @@
    "speaker": "ドリス",
    "orig_len": 47,
    "jp": "エエ……ソウシタラ、\\n動ケナクナッテシマッテ……",
-   "en": "",
-   "status": "todo",
+   "en": "Yes... And as a result, I can no longer move...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -153,8 +153,8 @@
    "choice_count": 2,
    "orig_len": 62,
    "jp": "【さて、どうしようか…】\\n自業自得と放置する\\nパーツを外してやる",
-   "en": "",
-   "status": "todo",
+   "en": "[Now, what to do...]\\nLeave her be--she asked for it\\nRemove the parts for her",
+   "status": "done",
    "notes": ""
   },
   {
@@ -167,8 +167,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 63,
    "jp": "まあ、自分でくっつけて動けなく\\nなったんだから、自業自得だよなあ",
-   "en": "",
-   "status": "todo",
+   "en": "Well, you stuck them all on yourself and\\ngot stuck, so you brought this on yourself.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -181,8 +181,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 70,
    "jp": "いろいろ付けたい気持ちは\\nわかるけど、欲張りすぎるから\\nそうなるんだぞ？",
-   "en": "",
-   "status": "todo",
+   "en": "I get wanting to attach all\\nkinds of stuff, but this is what\\nhappens when you get too greedy.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -195,8 +195,8 @@
    "speaker": "ドリス",
    "orig_len": 10,
    "jp": "アウウ……",
-   "en": "",
-   "status": "todo",
+   "en": "Uuu...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -209,8 +209,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 94,
    "jp": "ちゃんと自分の体は自分で管理しな\\nきゃな……なんとか頑張って、自力\\nでパーツを外していってみなよ",
-   "en": "",
-   "status": "todo",
+   "en": "You have to manage your own\\nbody properly... Try your best to\\ntake those parts off by yourself.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -223,8 +223,8 @@
    "speaker": "ドリス",
    "orig_len": 14,
    "jp": "ソ、ソンナ……",
-   "en": "",
-   "status": "todo",
+   "en": "Th-That cannot be...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -237,8 +237,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 86,
    "jp": "厳しいこと言うようだけど、自分で\\n起こしてしまったことは、自分で\\n片づけて、反省してみる",
-   "en": "",
-   "status": "todo",
+   "en": "I know it sounds harsh, but when\\nyou cause a mess yourself, you\\nclean it up and reflect on it.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -251,8 +251,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 92,
    "jp": "こういうのは、キチンと身を持って\\n体験した方が、身に付くだろう\\nしな。俺が手伝っちゃ意味ないよ",
-   "en": "",
-   "status": "todo",
+   "en": "You'll learn the lesson better\\nif you experience it firsthand.\\nIt defeats the point if I help.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -265,8 +265,8 @@
    "speaker": "ドリス",
    "orig_len": 18,
    "jp": "ソ、ソウデスネ……",
-   "en": "",
-   "status": "todo",
+   "en": "Y-You are right...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -279,8 +279,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 94,
    "jp": "当たり前だろ。欲張りすぎだよ。\\nっていうか人間にそんなたくさん\\nくっつける場所はないんだけど……",
-   "en": "",
-   "status": "todo",
+   "en": "Well, of course! You got way too\\ngreedy. Besides, humans don't have\\nroom to attach that many parts...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -293,8 +293,8 @@
    "speaker": "ドリス",
    "orig_len": 59,
    "jp": "ソ、ソウデスヨネ。ワタシッタラ、\\nツイ夢中ニナッチャッテ……",
-   "en": "",
-   "status": "todo",
+   "en": "Y-Yes, quite right. I suppose\\nI simply got carried away...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -307,8 +307,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 57,
    "jp": "ほら、順番に不要なパーツを外して\\nってやるから、じっとして",
-   "en": "",
-   "status": "todo",
+   "en": "Come on, hold still. I'll take off\\nthe extra parts one by one.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -321,8 +321,8 @@
    "speaker": "ドリス",
    "orig_len": 14,
    "jp": "スイマセン……",
-   "en": "",
-   "status": "todo",
+   "en": "I am terribly sorry...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -335,8 +335,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 26,
    "jp": "ええと、これと、これと……",
-   "en": "",
-   "status": "todo",
+   "en": "Let's see, this one, and this one...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -349,8 +349,8 @@
    "speaker": "ドリス",
    "orig_len": 39,
    "jp": "ア……ダンダン、\\n体ガ軽クナッテキマシタ",
-   "en": "",
-   "status": "todo",
+   "en": "Ah... My body is gradually feeling lighter.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -363,8 +363,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 49,
    "jp": "それで、これと、これ……\\nよし、これで全部取れたぞ",
-   "en": "",
-   "status": "todo",
+   "en": "And this one, and this one...\\nAll right, that's all of them.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -377,8 +377,8 @@
    "speaker": "ドリス",
    "orig_len": 37,
    "jp": "ワア。海夢サン、\\nアリガトウゴザイマス",
-   "en": "",
-   "status": "todo",
+   "en": "Oh my. Thank you very much, Kaimu-san.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -391,8 +391,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 47,
    "jp": "もう、むやみやたらにパーツを\\nつけるんじゃないぞ",
-   "en": "",
-   "status": "todo",
+   "en": "Don't go slapping parts on yourself\\nrecklessly anymore, okay?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -405,8 +405,8 @@
    "speaker": "ドリス",
    "orig_len": 16,
    "jp": "気ヲツケマス……",
-   "en": "",
-   "status": "todo",
+   "en": "I shall be careful...",
+   "status": "done",
    "notes": ""
   }
  ]

@@ -14,8 +14,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 74,
    "jp": "わーっ、なにモタモタしてるのよ！\\n早く行かないと、\\n電車いっちゃうじゃない！",
-   "en": "",
-   "status": "todo",
+   "en": "Whoa, what are you dawdling for?!\\nHurry up, or we're gonna miss the train!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -28,8 +28,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 28,
    "jp": "おいおい、そんなに急かすなよ",
-   "en": "",
-   "status": "todo",
+   "en": "Hey, hey, don't rush me so much!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,8 +42,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 72,
    "jp": "今日は先着順で、\\nいるかのオデコを触らせてもらえる\\nイベントやってるのよ！",
-   "en": "",
-   "status": "todo",
+   "en": "Today's the first-come,\\nfirst-served event where they\\nlet you pet a dolphin's forehead!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -56,8 +56,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 37,
    "jp": "早く行かないと\\nいい場所取られちゃう！",
-   "en": "",
-   "status": "todo",
+   "en": "If we don't hurry, all the\\ngood spots will be taken!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -70,8 +70,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 66,
    "jp": "わかったわかった。\\nそれにしてもおまえは、\\n本当にいるか好きだよなあ",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah, yeah, I got it. Man, you\\nreally do love dolphins, huh?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -84,8 +84,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 74,
    "jp": "うるさいわね！　いいじゃない。\\n可愛いんだから、\\nどれだけ見てても飽きないし",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, hush! What's wrong with that?\\nThey're adorable, so I never\\nget tired of watching them!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -98,8 +98,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 37,
    "jp": "まあ、いるかが可愛いのは\\n認めるけどな",
-   "en": "",
-   "status": "todo",
+   "en": "Well, I'll admit dolphins are pretty cute.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -112,8 +112,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 33,
    "jp": "あっ、電車きちゃう！\\n早く早くっ！",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, the train's coming! Hurry, hurry!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,8 +126,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 30,
    "jp": "あーっ、もうあんなに並んでる！",
-   "en": "",
-   "status": "todo",
+   "en": "Aww, look how many\\npeople are already in line!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -140,8 +140,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 33,
    "jp": "さすが夏休みだな……\\n人出も多いし",
-   "en": "",
-   "status": "todo",
+   "en": "Summer vacation for you...\\nWhat a huge turnout.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 43,
    "jp": "この調子だと、\\n整理券もすぐにはけちゃうわよ",
-   "en": "",
-   "status": "todo",
+   "en": "At this rate, the numbered tickets\\nare gonna run out in no time!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -168,8 +168,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 45,
    "jp": "でも、この人ごみじゃ、\\n前に進むのも一苦労だな",
-   "en": "",
-   "status": "todo",
+   "en": "Even moving forward through\\nthis crowd is gonna be a real pain.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -182,8 +182,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 86,
    "jp": "うーっ、わざわざ電車に乗って\\n来たっていうのに……絶対、\\nいるかのオデコ、触りたいのに…",
-   "en": "",
-   "status": "todo",
+   "en": "Ugh, we came all the way out here\\nby train... I really, really wanted\\nto pet a dolphin's forehead...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -195,8 +195,8 @@
    "choice_count": 2,
    "orig_len": 60,
    "jp": "【さて、どうしようか…】\\n少し強引に前に進む\\n人の流れに任せる",
-   "en": "",
-   "status": "todo",
+   "en": "[Now, what to do...]\\nPush ahead a bit forcefully\\nGo with the flow of the crowd",
+   "status": "done",
    "notes": ""
   },
   {
@@ -209,8 +209,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 35,
    "jp": "よし姶良、\\nちょっと俺の荷物もってろ",
-   "en": "",
-   "status": "todo",
+   "en": "All right, Aira, hold my bag for a sec.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -223,8 +223,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 22,
    "jp": "ちょっと、いきなり何よ",
-   "en": "",
-   "status": "todo",
+   "en": "Hey, what's this all of a sudden?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -237,8 +237,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 60,
    "jp": "俺、ちょっと先に進んで、\\n整理券取れるかどうか\\n行ってみるから",
-   "en": "",
-   "status": "todo",
+   "en": "I'm gonna squeeze ahead and see\\nif I can snag us some tickets.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -251,8 +251,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 14,
    "jp": "わ、わかったわ",
-   "en": "",
-   "status": "todo",
+   "en": "O-Okay!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -265,8 +265,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 35,
    "jp": "すいませーん、\\nここ、通してください",
-   "en": "",
-   "status": "todo",
+   "en": "Excuse me! Coming through, please!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -279,8 +279,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 58,
    "jp": "う……\\nさすがにちょっときついかな。\\nでももう少し、先に……",
-   "en": "",
-   "status": "todo",
+   "en": "Ugh... Okay, this really is a tight\\nsqueeze. Just a little further...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -293,8 +293,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 12,
    "jp": "おーい、姶良",
-   "en": "",
-   "status": "todo",
+   "en": "Hey, Aira!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -307,8 +307,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 20,
    "jp": "海夢！　どうだった？",
-   "en": "",
-   "status": "todo",
+   "en": "Kaimu! How'd it go?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -321,8 +321,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 39,
    "jp": "ふっふっふ……\\nチケット、無事取れたぞ！",
-   "en": "",
-   "status": "todo",
+   "en": "Heh-heh-heh... Got the\\ntickets, safe and sound!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -335,8 +335,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 41,
    "jp": "やったわね！　\\nさっそく、列に並びましょ！",
-   "en": "",
-   "status": "todo",
+   "en": "Awesome! Let's get in line right away!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -349,8 +349,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 4,
    "jp": "ああ",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -363,8 +363,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 33,
    "jp": "いるかの整理券、\\n取れてよかったな",
-   "en": "",
-   "status": "todo",
+   "en": "Good thing we managed to get\\nthose dolphin tickets, huh?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -377,8 +377,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 37,
    "jp": "当然よ。\\nこのために急いできたんだから",
-   "en": "",
-   "status": "todo",
+   "en": "Of course! That's the whole\\nreason we rushed over here!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -391,8 +391,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 43,
    "jp": "おっ、俺たちの順番が\\nまわってきたみたいだぞ",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, looks like it's our turn next.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -405,8 +405,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 57,
    "jp": "そうね。さあ、いるかちゃん、\\nあなたのオデコ、触らせてねっ",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah! Come here, little dolphin,\\nlet me pet your forehead!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -419,8 +419,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 39,
    "jp": "わっ、いるかのオデコ、\\nツルツルしてる♪",
-   "en": "",
-   "status": "todo",
+   "en": "Whoa, its forehead is so smooth♪",
+   "status": "done",
    "notes": ""
   },
   {
@@ -433,8 +433,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 50,
    "jp": "ほんとだな……\\n普通は水槽越しに\\n見るしかないもんな",
-   "en": "",
-   "status": "todo",
+   "en": "No kidding... Normally you only get\\nto see them through the glass.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -447,8 +447,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 84,
    "jp": "こうして直に触れて、いるかと\\nコミュニケーション取れるなんて、\\n本当に貴重な体験だよな",
-   "en": "",
-   "status": "todo",
+   "en": "Getting to actually touch and bond with a\\ndolphin like this really is a rare experience.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -461,8 +461,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 76,
    "jp": "うん。あ、気持ちよさそうに\\nまばたきしてる……ふふっ、\\nかわいい～♪　なでなで",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah! Oh, it's blinking like it feels\\ngood... Hehe, so cute~♪ Pat, pat...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -475,8 +475,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 64,
    "jp": "って、おいおい、姶良。\\n床、滑りやすくなってるから\\n気をつけろよ？",
-   "en": "",
-   "status": "todo",
+   "en": "Whoa, hey, Aira. The floor's pretty\\nslippery here, so watch your step, okay?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -489,8 +489,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 58,
    "jp": "おまえのことだから、\\n調子に乗ってると、\\nいるかに夢中で……",
-   "en": "",
-   "status": "todo",
+   "en": "Knowing you, if you get carried\\naway fawning over the dolphin...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -503,8 +503,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 54,
    "jp": "あっ、待って。\\nもっとなでなでしてあげ……って、\\nわっ！",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, wait! Let me pet you some mo-- whoa!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -517,8 +517,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 26,
    "jp": "あ、姶良っ、あぶな……！！",
-   "en": "",
-   "status": "todo",
+   "en": "A-Aira, look out--!!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -531,8 +531,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 56,
    "jp": "いやあ、貴重な体験が\\nできたなあ……\\nいるかと混浴だなんて",
-   "en": "",
-   "status": "todo",
+   "en": "Well, that sure was a rare experience...\\nSharing a bath with a dolphin, huh.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -545,8 +545,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 64,
    "jp": "う、うるさいわねっ！　\\nこっちは、すっごく\\n恥ずかしかったんだから",
-   "en": "",
-   "status": "todo",
+   "en": "Sh-Shut up! That was super\\nembarrassing for me, you know!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -559,8 +559,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 49,
    "jp": "一緒にいた俺も、\\nすっごく恥ずかしかったんだが……",
-   "en": "",
-   "status": "todo",
+   "en": "It was super embarrassing for me\\ntoo, being right there with you...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -573,8 +573,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 86,
    "jp": "しょ、しょうがないでしょっ、\\n海夢があたしの分のいるかタッチの\\n整理券とってきたんだから",
-   "en": "",
-   "status": "todo",
+   "en": "W-Well, it couldn't be helped! You're the one\\nwho got my dolphin-petting ticket, Kaimu!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -587,8 +587,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 16,
    "jp": "俺のせいかよ……",
-   "en": "",
-   "status": "todo",
+   "en": "Wait, it's MY fault?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -601,8 +601,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 41,
    "jp": "で、でも……いい思い出だよね、\\nこれも……",
-   "en": "",
-   "status": "todo",
+   "en": "B-But... I guess this is a pretty\\ngood memory too, right...?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -615,8 +615,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 4,
    "jp": "うん",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -629,8 +629,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 56,
    "jp": "いい海夢！　\\n今日のことは、絶対誰にも\\n言わないでよね！！",
-   "en": "",
-   "status": "todo",
+   "en": "Listen up, Kaimu! Don't you\\nEVER tell a soul about today!!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -643,8 +643,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 8,
    "jp": "はいはい",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah, yeah.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -657,8 +657,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 31,
    "jp": "二人だけの、\\n秘密なんだから……",
-   "en": "",
-   "status": "todo",
+   "en": "It's a secret... just between the two of us...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -671,8 +671,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 62,
    "jp": "とは言ってもなあ、\\n強引に前に進んでいくわけにも\\nいかないし……",
-   "en": "",
-   "status": "todo",
+   "en": "Even so, we can't exactly go\\nshoving our way to the front...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -685,8 +685,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 6,
    "jp": "ううっ",
-   "en": "",
-   "status": "todo",
+   "en": "Ugh...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -699,8 +699,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 58,
    "jp": "このままゆっくり、\\n前に進むのを\\n待つしかないんじゃないか？",
-   "en": "",
-   "status": "todo",
+   "en": "Guess we've got no choice but to\\nwait and move forward slowly, huh?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -713,8 +713,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 43,
    "jp": "そ、そうね……\\n強引に行くのはルール違反だわ",
-   "en": "",
-   "status": "todo",
+   "en": "Y-Yeah... Pushing ahead\\nwould be breaking the rules.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -727,8 +727,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 37,
    "jp": "うーん、\\nやっぱり、取れなかったか……",
-   "en": "",
-   "status": "todo",
+   "en": "Man... Didn't make it in time after all, huh?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -741,8 +741,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 41,
    "jp": "悔しいわね。\\nせっかくここまで来たのに……",
-   "en": "",
-   "status": "todo",
+   "en": "That's so frustrating! After\\ncoming all this way, too...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -755,8 +755,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 47,
    "jp": "もう一本くらい、\\n早い電車でこればよかったかもな",
-   "en": "",
-   "status": "todo",
+   "en": "Maybe we should've\\ncaught one train earlier.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -769,8 +769,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 35,
    "jp": "そうよ。\\n駅でもたもたしてたから……",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah! If you hadn't dawdled at the station...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -783,8 +783,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 62,
    "jp": "そういう問題でもないと\\n思うけどな。\\n当初の予定通りに来たんだし",
-   "en": "",
-   "status": "todo",
+   "en": "I don't think that was the issue.\\nWe got here right on schedule.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -797,8 +797,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 49,
    "jp": "でも、本当に触りたかったのよ、\\nいるかのオデコ……",
-   "en": "",
-   "status": "todo",
+   "en": "I really wanted to pet a\\ndolphin's forehead, though...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -811,8 +811,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 68,
    "jp": "まあイベントは毎日\\nやってるわけだし、また次の\\n機会にリベンジしようぜ",
-   "en": "",
-   "status": "todo",
+   "en": "Well, they hold the event every day, so\\nlet's come back for a rematch next time.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -825,8 +825,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 52,
    "jp": "そうね……ようし、\\n次こそは整理券、\\nゲットするわよ！",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah... All right, next time we're\\ndefinitely snagging those tickets!",
+   "status": "done",
    "notes": ""
   }
  ]

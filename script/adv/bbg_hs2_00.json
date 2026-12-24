@@ -14,8 +14,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 12,
    "jp": "あれ、誰だろ",
-   "en": "",
-   "status": "todo",
+   "en": "Huh, wonder who that is.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -28,8 +28,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 22,
    "jp": "はーい、今行きますーっ",
-   "en": "",
-   "status": "todo",
+   "en": "Coming, just a sec!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,8 +42,8 @@
    "speaker": "珊瑚（さんご）",
    "orig_len": 8,
    "jp": "よ、よお",
-   "en": "",
-   "status": "todo",
+   "en": "H-Hey.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -56,8 +56,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 14,
    "jp": "珊瑚じゃないか",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, it's you, Sango.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -70,8 +70,8 @@
    "speaker": "珊瑚（さんご）",
    "orig_len": 39,
    "jp": "あ、あの、\\nちょっと話があるんだけど……",
-   "en": "",
-   "status": "todo",
+   "en": "U-Um, there's something I\\nwanted to talk to you about...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -84,8 +84,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 31,
    "jp": "どうした？\\n改まったりなんかして",
-   "en": "",
-   "status": "todo",
+   "en": "What's up? You're acting awfully formal.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -98,8 +98,8 @@
    "speaker": "珊瑚（さんご）",
    "orig_len": 14,
    "jp": "あの、これ……",
-   "en": "",
-   "status": "todo",
+   "en": "Um, here...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -112,8 +112,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 12,
    "jp": "……アメ玉？",
-   "en": "",
-   "status": "todo",
+   "en": "...A hard candy?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,8 +126,8 @@
    "speaker": "珊瑚（さんご）",
    "orig_len": 12,
    "jp": "海夢にあげる",
-   "en": "",
-   "status": "todo",
+   "en": "It's for you, Kaimu.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -140,8 +140,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 37,
    "jp": "えっ！？\\nどういう風の吹き回しなんだ？",
-   "en": "",
-   "status": "todo",
+   "en": "Whoa!? What brought this on?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "珊瑚（さんご）",
    "orig_len": 10,
    "jp": "いけない？",
-   "en": "",
-   "status": "todo",
+   "en": "Is that not okay?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -168,8 +168,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 50,
    "jp": "あ、いや、\\nそういうわけじゃなくて……\\n珍しいなって",
-   "en": "",
-   "status": "todo",
+   "en": "N-No, it's not that... It's\\njust rare for you, that's all.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -182,8 +182,8 @@
    "speaker": "珊瑚（さんご）",
    "orig_len": 66,
    "jp": "この間珊瑚がおなか痛かった\\nときに看病してくれたから、\\nそのお礼だよ",
-   "en": "",
-   "status": "todo",
+   "en": "It's a thank-you for taking\\ncare of Sango when she had\\na stomachache the other day.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -196,8 +196,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 52,
    "jp": "ああ、そのことか。\\nそんな気にしなくても\\nよかったのに",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, that. You really didn't\\nhave to worry about it.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -210,8 +210,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 66,
    "jp": "でも、その気持ちは嬉しいから、\\nありがたくもらっておくよ。\\nサンキュ",
-   "en": "",
-   "status": "todo",
+   "en": "Still, I really appreciate the thought,\\nso I'll gladly take it. Thanks.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -224,8 +224,8 @@
    "speaker": "珊瑚（さんご）",
    "orig_len": 37,
    "jp": "うん！　用はそんだけ！\\nじゃ、またね！",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah! That's all I came for! See ya later!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -238,8 +238,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 18,
    "jp": "あ……行っちゃった",
-   "en": "",
-   "status": "todo",
+   "en": "Oh... She took off.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -252,8 +252,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 41,
    "jp": "それにしても、\\nよっぽど嬉しかったんだな。",
-   "en": "",
-   "status": "todo",
+   "en": "Still, she must've really\\nbeen happy about it.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -266,8 +266,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 57,
    "jp": "あんなにケチな珊瑚が、わざわざ\\nプレゼントをくれるだなんて",
-   "en": "",
-   "status": "todo",
+   "en": "For someone as stingy as Sango to go\\nout of her way to give me a present...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -280,8 +280,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 58,
    "jp": "せっかくの好意だから、\\nさっそくなめさせて\\nもらおうかな……",
-   "en": "",
-   "status": "todo",
+   "en": "Since she went through the trouble,\\nguess I'll go ahead and enjoy it...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -294,8 +294,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 46,
    "jp": "そういえば、\\nアメなんてなめるの\\n何年ぶりだろ。",
-   "en": "",
-   "status": "todo",
+   "en": "Come to think of it, how many years has\\nit been since I last had a hard candy?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -308,8 +308,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 53,
    "jp": "昔はよく駄菓子やさんとかで、\\nよく買ったもんだけど……",
-   "en": "",
-   "status": "todo",
+   "en": "I used to buy them at the cheap\\ncandy shop all the time as a kid...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -322,8 +322,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 43,
    "jp": "ぱくっ。……コーラ味か。\\nなんだか懐かしいな",
-   "en": "",
-   "status": "todo",
+   "en": "Pop. ...Cola flavor, huh?\\nFeels kinda nostalgic.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -336,8 +336,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 86,
    "jp": "珊瑚のやつ……これ、どこで手に\\n入れたんだろう。なけなしの\\n小遣い、はたいて買ったのかな",
-   "en": "",
-   "status": "todo",
+   "en": "Wonder where Sango even got\\nthis. Did she spend the very\\nlast of her pocket money on it?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -350,8 +350,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 16,
    "jp": "あー、うまい……",
-   "en": "",
-   "status": "todo",
+   "en": "Ahh, this is good...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -364,8 +364,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 61,
    "jp": "……ん？　これ……パッケージが\\n妙に、アメ玉に張り付いてて……",
-   "en": "",
-   "status": "todo",
+   "en": "...Hm? The wrapper's weirdly\\nstuck to the candy...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -378,8 +378,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 16,
    "jp": "やっととれた……",
-   "en": "",
-   "status": "todo",
+   "en": "There, finally got it off...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -392,8 +392,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 68,
    "jp": "ん？　なんだか、パッケージに\\n対して、アメ玉の大きさ、\\n小さくないか？",
-   "en": "",
-   "status": "todo",
+   "en": "Wait... Doesn't this candy seem kinda\\nsmall for the size of its wrapper?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -406,8 +406,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 92,
    "jp": "さっきのアメ玉の張り付き具合\\nといい、この大きさといい……これ\\nもしかしてなめかけなんじゃ……",
-   "en": "",
-   "status": "todo",
+   "en": "Between how sticky the wrapper was and\\nhow small it is... Wait, is this half-licked...?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -420,8 +420,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 76,
    "jp": "まあ、珊瑚はもともとゴミ漁り\\nしてるやつだし、小遣いなんて\\nのもないだろうから",
-   "en": "",
-   "status": "todo",
+   "en": "Well, Sango's always digging through\\nthe trash, and she probably doesn't\\neven have pocket money, so...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -434,8 +434,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 52,
    "jp": "彼女なりに、\\n頑張って選んできたんだろうな……\\nははっ",
-   "en": "",
-   "status": "todo",
+   "en": "...she probably tried her best to pick\\na good one in her own way. Haha...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -448,8 +448,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 68,
    "jp": "さすがに、誰だかわからんやつが\\n舐めた後のアメなんて、\\n食えないよなあ",
-   "en": "",
-   "status": "todo",
+   "en": "Still, there's no way I can eat a candy after\\nsome random stranger already licked it.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -462,8 +462,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 66,
    "jp": "でも……もし珊瑚が舐めていた\\nとしたら、『間接キス』って\\nことに……",
-   "en": "",
-   "status": "todo",
+   "en": "Though... if Sango was the one who licked it,\\nwouldn't that make it an \"indirect kiss\"...?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -476,8 +476,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 51,
    "jp": "って、ああ、いやいや。\\nなに考えているんだ、俺は……",
-   "en": "",
-   "status": "todo",
+   "en": "Wait, whoa, no, no! What\\nthe heck am I thinking?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -490,8 +490,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 47,
    "jp": "と、とにかく、これを舐める\\nわけにはいかないな！",
-   "en": "",
-   "status": "todo",
+   "en": "A-Anyway, I definitely can't eat this!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -504,8 +504,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 74,
    "jp": "でも、せっかく珊瑚がくれたものを、\\nそう簡単に捨てるわけにも\\nいかないし……",
-   "en": "",
-   "status": "todo",
+   "en": "Still, Sango went out of her way to give it\\nto me, so I can't just toss it out either...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -518,8 +518,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 58,
    "jp": "仕方がない、元に戻して、\\n机の引き出しにでも\\nしまっておくか",
-   "en": "",
-   "status": "todo",
+   "en": "Guess I've got no choice. I'll wrap it back up\\nand tuck it in my desk drawer or something.",
+   "status": "done",
    "notes": ""
   }
  ]

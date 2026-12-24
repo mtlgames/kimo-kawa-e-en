@@ -14,8 +14,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 30,
    "jp": "お、今夜はキャンプファイアーか",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, tonight's the campfire, huh?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -28,8 +28,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 16,
    "jp": "わあ、いいわねぇ",
-   "en": "",
-   "status": "todo",
+   "en": "Ooh, how nice!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,8 +42,8 @@
    "speaker": "珊瑚（さんご）",
    "orig_len": 35,
    "jp": "キャンプファイアーって、\\n何するの？",
-   "en": "",
-   "status": "todo",
+   "en": "What do you even do at a campfire?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -56,8 +56,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 94,
    "jp": "うーんとね、おっきな薪を炊いて、\\nそこに囲んで座って、みんなで\\n歌を歌ったりゲームをしたりするの",
-   "en": "",
-   "status": "todo",
+   "en": "Well, you light a huge stack of\\nfirewood, sit around it, and everyone\\nsings songs and plays games.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -70,8 +70,8 @@
    "speaker": "珊瑚（さんご）",
    "orig_len": 6,
    "jp": "ふーん",
-   "en": "",
-   "status": "todo",
+   "en": "Huh.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -84,8 +84,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 72,
    "jp": "そうやって聞くと、\\nなんてことないと思うだろうけど、\\n結構おもしろいんだぞ",
-   "en": "",
-   "status": "todo",
+   "en": "Sounds pretty plain when you put it like\\nthat, I know, but it's actually a lot of fun.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -98,8 +98,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 35,
    "jp": "そうそう。\\nみんなで楽しみましょう！",
-   "en": "",
-   "status": "todo",
+   "en": "That's right! Let's all have fun together!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -112,8 +112,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 32,
    "jp": "おっ、なんかクジがまわってきたぞ",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, looks like they're passing\\naround sticks to draw.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,8 +126,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 30,
    "jp": "班決めをするみたいね……えいっ",
-   "en": "",
-   "status": "todo",
+   "en": "Must be to pick our teams... Here goes!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -140,8 +140,8 @@
    "speaker": "珊瑚（さんご）",
    "orig_len": 26,
    "jp": "それじゃあ珊瑚は……こっち",
-   "en": "",
-   "status": "todo",
+   "en": "Then Sango'll pick... this one!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 14,
    "jp": "あ。私、赤だわ",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, I got Red.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -168,8 +168,8 @@
    "speaker": "珊瑚（さんご）",
    "orig_len": 12,
    "jp": "珊瑚は白だよ",
-   "en": "",
-   "status": "todo",
+   "en": "Sango got White!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -182,8 +182,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 56,
    "jp": "それじゃあ俺は……\\nこの手前の２本の\\nどっちかでいいか……",
-   "en": "",
-   "status": "todo",
+   "en": "Okay, my turn... Guess either of\\nthese two sticks in front'll do...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -195,8 +195,8 @@
    "choice_count": 2,
    "orig_len": 52,
    "jp": "【２本のどっちかでいいか……】\\n右側をとる\\n左側をとる",
-   "en": "",
-   "status": "todo",
+   "en": "[Either of these two will do...]\\nTake the right one\\nTake the left one",
+   "status": "done",
    "notes": ""
   }
  ]

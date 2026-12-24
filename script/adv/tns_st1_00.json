@@ -14,8 +14,8 @@
    "speaker": "サリエル",
    "orig_len": 14,
    "jp": "いたたたた……",
-   "en": "",
-   "status": "todo",
+   "en": "Ow, ow, ow, ow...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -28,8 +28,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 24,
    "jp": "なんだ、また怪我したのか",
-   "en": "",
-   "status": "todo",
+   "en": "What, did you hurt yourself again?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,8 +42,8 @@
    "speaker": "サリエル",
    "orig_len": 45,
    "jp": "ああ……最近どうも、\\n体の調子がおかしくて……",
-   "en": "",
-   "status": "todo",
+   "en": "Ugh... Lately, my body just\\nhasn't been working right...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -56,8 +56,8 @@
    "speaker": "サリエル",
    "orig_len": 12,
    "jp": "あいたあっ！",
-   "en": "",
-   "status": "todo",
+   "en": "Ouch!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -70,8 +70,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 18,
    "jp": "おいおい、大丈夫か",
-   "en": "",
-   "status": "todo",
+   "en": "Whoa, hey, are you okay?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -84,8 +84,8 @@
    "speaker": "サリエル",
    "orig_len": 41,
    "jp": "ううっ……\\n体が、思うように動かないんです",
-   "en": "",
-   "status": "todo",
+   "en": "Ugh... My body just won't\\nmove the way I want it to.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -98,8 +98,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 45,
    "jp": "やっぱり、体の中に\\n何かしらの変化があるんだな",
-   "en": "",
-   "status": "todo",
+   "en": "So something really is changing\\ninside your body, huh?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -112,8 +112,8 @@
    "speaker": "サリエル",
    "orig_len": 39,
    "jp": "いえ……\\nそれはもう収まっているんです。",
-   "en": "",
-   "status": "todo",
+   "en": "No... that has already subsided.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,8 +126,8 @@
    "speaker": "サリエル",
    "orig_len": 57,
    "jp": "恐らくは堕落したことによって、\\n神の加護から離れたので……",
-   "en": "",
-   "status": "todo",
+   "en": "Most likely, because I fell into\\ncorruption, I lost God's divine protection...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -140,8 +140,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 26,
    "jp": "天から見放されたってことか",
-   "en": "",
-   "status": "todo",
+   "en": "So Heaven abandoned you, basically?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "サリエル",
    "orig_len": 68,
    "jp": "ええ。これまで私が受ける\\nはずだった怪我を、\\n受けているのだと思います",
-   "en": "",
-   "status": "todo",
+   "en": "Indeed. I believe I am now suffering all the\\ninjuries I was meant to receive up until now.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -168,8 +168,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 62,
    "jp": "そんな\\n『お前だけ怪我してなくてずるい』\\nみたいな理論があるのか",
-   "en": "",
-   "status": "todo",
+   "en": "Is there really some cosmic rule like,\\n\"Hey, no fair you never got hurt\"?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -182,8 +182,8 @@
    "speaker": "サリエル",
    "orig_len": 49,
    "jp": "本来、人が受けるはずの幸運、\\n不運は同等なんです。",
-   "en": "",
-   "status": "todo",
+   "en": "By nature, the good and bad luck a\\nperson receives are meant to be equal.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -196,8 +196,8 @@
    "speaker": "サリエル",
    "orig_len": 49,
    "jp": "運命はそのバランスを\\n均等に保とうとする力があって",
-   "en": "",
-   "status": "todo",
+   "en": "Fate possesses a force that\\nstrives to keep that balance even.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -210,8 +210,8 @@
    "speaker": "サリエル",
    "orig_len": 84,
    "jp": "私の場合、神の加護を受けていた\\n影響で、幸運のほうに大きく\\nバランスが崩れていたんです",
-   "en": "",
-   "status": "todo",
+   "en": "In my case, thanks to God's\\nprotection, the scales were heavily\\ntipped toward good fortune.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -224,8 +224,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 76,
    "jp": "そのバランスを取るために、\\n今たくさん怪我をして\\nつじつまあわせをしてるわけだ",
-   "en": "",
-   "status": "todo",
+   "en": "So to even the scales back\\nout, you're getting hurt a ton\\nright now to make up for it.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -238,8 +238,8 @@
    "speaker": "サリエル",
    "orig_len": 39,
    "jp": "そういうことに、なります。\\nいたたた……",
-   "en": "",
-   "status": "todo",
+   "en": "That would be the gist of it. Ow, ow, ow...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -252,8 +252,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 74,
    "jp": "ある意味、ちょうどいいん\\nじゃないか。お前、結構\\nそっちの気があるみたいだし",
-   "en": "",
-   "status": "todo",
+   "en": "In a way, doesn't that work out nicely? You\\nseem pretty into that sort of thing anyway.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -266,8 +266,8 @@
    "speaker": "サリエル",
    "orig_len": 57,
    "jp": "そ、それは否定できませんが……\\nで、でも怪我はちょっと……",
-   "en": "",
-   "status": "todo",
+   "en": "I-I cannot deny that, b-but\\nactual injuries are a bit much...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -279,8 +279,8 @@
    "choice_count": 2,
    "orig_len": 70,
    "jp": "【さて、どうしようか…】\\n運命なら仕方ないよな\\nともかく怪我は治さないと",
-   "en": "",
-   "status": "todo",
+   "en": "[Now, what to do...]\\nIf it's fate, nothing to do\\nWe've gotta treat those injuries",
+   "status": "done",
    "notes": ""
   },
   {
@@ -293,8 +293,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 88,
    "jp": "まあ、それが運命だっていうなら、\\n仕方ないよな。諦めて受け入れて\\nいくしかないんじゃないか",
-   "en": "",
-   "status": "todo",
+   "en": "Well, if that's fate, there's no\\nhelping it. Guess you've just got\\nto accept it and deal with it.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -307,8 +307,8 @@
    "speaker": "サリエル",
    "orig_len": 12,
    "jp": "え、ええ……",
-   "en": "",
-   "status": "todo",
+   "en": "Y-Yes...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -321,8 +321,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 76,
    "jp": "まあ、怪我ぐらいですむなら\\nよかったもんだよ。命にかかわる\\nものじゃないんなら",
-   "en": "",
-   "status": "todo",
+   "en": "Still, you're lucky if it's just minor injuries.\\nAs long as it's not life-threatening.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -335,8 +335,8 @@
    "speaker": "サリエル",
    "orig_len": 41,
    "jp": "そうですね……\\nしばらくは、忍耐の日々です",
-   "en": "",
-   "status": "todo",
+   "en": "True enough... For a while, it\\nwill be days of endurance.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -349,8 +349,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 56,
    "jp": "まあ、ともかく怪我は\\n治さないとな。\\nほら、傷口見せてみろ",
-   "en": "",
-   "status": "todo",
+   "en": "Anyway, we still have to treat those cuts.\\nCome on, show me where you're hurt.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -363,8 +363,8 @@
    "speaker": "サリエル",
    "orig_len": 4,
    "jp": "え？",
-   "en": "",
-   "status": "todo",
+   "en": "Huh?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -377,8 +377,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 88,
    "jp": "俺が薬塗ってやるよ。俺はおまえを\\nいじるのは好きだが、怪我をして\\n欲しいわけじゃないからな",
-   "en": "",
-   "status": "todo",
+   "en": "I'll put some medicine on it. Sure,\\nI like teasing you, but I don't\\nactually want you getting hurt.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -391,8 +391,8 @@
    "speaker": "サリエル",
    "orig_len": 32,
    "jp": "あ……はい。よろしくお願いします",
-   "en": "",
-   "status": "todo",
+   "en": "Ah... Yes. Thank you very much.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -405,8 +405,8 @@
    "speaker": "サリエル",
    "orig_len": 10,
    "jp": "あつっ！！",
-   "en": "",
-   "status": "todo",
+   "en": "Ow, it burns!!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -419,8 +419,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 16,
    "jp": "傷口、染みるのか",
-   "en": "",
-   "status": "todo",
+   "en": "Does it sting?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -433,8 +433,8 @@
    "speaker": "サリエル",
    "orig_len": 82,
    "jp": "え、ええ、少し……で、でも、\\n海夢が塗ってくれてると思うと、\\nなんだかゾクゾクします",
-   "en": "",
-   "status": "todo",
+   "en": "Y-Yes, a little... B-But knowing\\nyou're the one applying it,\\nKaimu, gives me a strange thrill...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -447,8 +447,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 45,
    "jp": "そうか、それじゃあもっと\\n気持ちよくしてやるよ",
-   "en": "",
-   "status": "todo",
+   "en": "Oh yeah? Then let me make\\nit feel even better for you.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -461,8 +461,8 @@
    "speaker": "サリエル",
    "orig_len": 8,
    "jp": "ええっ！",
-   "en": "",
-   "status": "todo",
+   "en": "Wha--?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -475,8 +475,8 @@
    "speaker": "サリエル",
    "orig_len": 35,
    "jp": "ひゃうっ！　い、痛いっ！\\n染みるっ！",
-   "en": "",
-   "status": "todo",
+   "en": "Eek! I-It hurts! It stings!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -489,8 +489,8 @@
    "speaker": "サリエル",
    "orig_len": 32,
    "jp": "い、痛い……けど、し、幸せ……！",
-   "en": "",
-   "status": "todo",
+   "en": "I-It hurts... yet I'm s-so happy...!",
+   "status": "done",
    "notes": ""
   }
  ]

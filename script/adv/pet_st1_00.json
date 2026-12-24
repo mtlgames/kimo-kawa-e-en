@@ -14,8 +14,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 61,
    "jp": "またいろいろ部屋を散らかして……\\n今度は何をするつもりなんだ？",
-   "en": "",
-   "status": "todo",
+   "en": "You've made a mess of the room\\nagain... What are you up to this time?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -28,8 +28,8 @@
    "speaker": "ドリス",
    "orig_len": 24,
    "jp": "オ顔ヲ整エナオスンデスヨ",
-   "en": "",
-   "status": "todo",
+   "en": "I am going to redo my face.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,8 +42,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 16,
    "jp": "整えなおすって？",
-   "en": "",
-   "status": "todo",
+   "en": "Redo it?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -56,8 +56,8 @@
    "speaker": "ドリス",
    "orig_len": 45,
    "jp": "今ノ顔ヲヌリツブシテ、\\n新シクめいくスルンデス",
-   "en": "",
-   "status": "todo",
+   "en": "I am going to paint over my current\\nface and apply fresh makeup.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -70,8 +70,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 63,
    "jp": "なんだ、お化粧か。それにしては、\\nずいぶんと道具が工作っぽいなあ",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, makeup. Though your supplies\\nlook a lot more like arts and crafts...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -84,8 +84,8 @@
    "speaker": "ドリス",
    "orig_len": 39,
    "jp": "人形ノオ化粧道具ハ、\\n専用塗料デスカラネ",
-   "en": "",
-   "status": "todo",
+   "en": "A doll's cosmetics are\\nspecialized paints, after all.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -98,8 +98,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 55,
    "jp": "へえ、なんだかプラモデルに\\n着色するみたいで面白そうだな",
-   "en": "",
-   "status": "todo",
+   "en": "Huh, sounds kinda fun, like\\npainting a plastic model kit.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -112,8 +112,8 @@
    "speaker": "ドリス",
    "orig_len": 30,
    "jp": "……海夢サン、ヤッテミマスカ？",
-   "en": "",
-   "status": "todo",
+   "en": "...Would you like to try, Kaimu-san?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -125,8 +125,8 @@
    "choice_count": 2,
    "orig_len": 50,
    "jp": "【さて、どうしようか…】\\nやってみたい\\n遠慮しておく",
-   "en": "",
-   "status": "todo",
+   "en": "[Now, what to do...]\\nGive it a try\\nPolitely decline",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,8 +139,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 72,
    "jp": "え。いいのか？\\nでも顔なんて、見た目に大きく\\n左右するような場所だけど……",
-   "en": "",
-   "status": "todo",
+   "en": "Wait, are you sure? Your face is kind\\nof a huge deal for how you look...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -153,8 +153,8 @@
    "speaker": "ドリス",
    "orig_len": 90,
    "jp": "大丈夫デス。がいどダケツケテオ\\nクノデ、ソノ上ヲナゾッテイタダ\\nケレバ、ウマクイクト思イマス",
-   "en": "",
-   "status": "todo",
+   "en": "It is quite all right. I shall draw\\nguidelines first, so if you simply trace\\nover them, it should turn out well.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -167,8 +167,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 45,
    "jp": "ああ、なるほど。\\nそれなら俺も安心して塗れるな",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, gotcha. Then I can paint\\nwithout worrying too much.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -181,8 +181,8 @@
    "speaker": "ドリス",
    "orig_len": 55,
    "jp": "ソレジャ、チョットマッテ\\n下サイネ。マズ地ヲ作リマスノデ",
-   "en": "",
-   "status": "todo",
+   "en": "Then please wait just a moment.\\nFirst, I must prepare the base.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -195,8 +195,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 35,
    "jp": "ん？　この臭いって、\\nもしかして……",
-   "en": "",
-   "status": "todo",
+   "en": "Hm? Wait, this smell... Is that...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -209,8 +209,8 @@
    "speaker": "ドリス",
    "orig_len": 39,
    "jp": "薄メ液デスヨ。\\nコレデ化粧ヲオトスンデス",
-   "en": "",
-   "status": "todo",
+   "en": "It is paint reducer. I use\\nit to remove my makeup.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -223,8 +223,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 24,
    "jp": "薄め液って、要するに……",
-   "en": "",
-   "status": "todo",
+   "en": "Paint reducer... Wait,\\nyou mean paint thinner...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -237,8 +237,8 @@
    "speaker": "ドリス",
    "orig_len": 20,
    "jp": "アア、キモチイイ……",
-   "en": "",
-   "status": "todo",
+   "en": "Ahh, that feels so nice...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -251,8 +251,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 70,
    "jp": "おいおい、それはちょっと\\nヤバイよ！　いくらおまえが\\n人形だからって……",
-   "en": "",
-   "status": "todo",
+   "en": "Whoa, hey, that's seriously\\ndangerous! Even if you are a doll...!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -265,8 +265,8 @@
    "speaker": "ドリス",
    "orig_len": 32,
    "jp": "……コレデ、大体落チタト思イマス",
-   "en": "",
-   "status": "todo",
+   "en": "...There, I believe most of it has come off.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -279,8 +279,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 35,
    "jp": "わっ！\\n判ってても不気味なもんだなあ",
-   "en": "",
-   "status": "todo",
+   "en": "Gah! Even knowing what's\\ncoming, that's still creepy!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -293,8 +293,8 @@
    "speaker": "ドリス",
    "orig_len": 35,
    "jp": "アトハ、\\n鉛筆デがいどヲツケテ……ト",
-   "en": "",
-   "status": "todo",
+   "en": "Now I simply sketch the\\nguidelines in pencil... and done.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -307,8 +307,8 @@
    "speaker": "ドリス",
    "orig_len": 12,
    "jp": "ハイ、ドウゾ",
-   "en": "",
-   "status": "todo",
+   "en": "Here you are. Please go ahead.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -321,8 +321,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 76,
    "jp": "よ、よし……そのまま、\\nじっとしてろよ。はみ出さない\\nように、気をつけないとな",
-   "en": "",
-   "status": "todo",
+   "en": "O-Okay... Hold real still now. Gotta\\nmake sure I don't go outside the lines.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -335,8 +335,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 35,
    "jp": "よっ……と。\\nこんな感じで、どうだ？",
-   "en": "",
-   "status": "todo",
+   "en": "And... there. How's that look?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -349,8 +349,8 @@
    "speaker": "ドリス",
    "orig_len": 45,
    "jp": "エエ。イイカンジデス。\\nワタシ、気ニ入リマシタ",
-   "en": "",
-   "status": "todo",
+   "en": "Yes. It turned out lovely.\\nI am quite pleased with it.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -363,8 +363,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 26,
    "jp": "そうか？　それならよかった",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah? Well, I'm glad.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -377,8 +377,8 @@
    "speaker": "ドリス",
    "orig_len": 20,
    "jp": "アリガトウゴザイマス",
-   "en": "",
-   "status": "todo",
+   "en": "Thank you very much.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -391,8 +391,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 61,
    "jp": "いや、こっちもなかなか貴重な\\n体験させてもらったよ。サンキュな",
-   "en": "",
-   "status": "todo",
+   "en": "Nah, that was actually a pretty\\nrare experience for me too. Thanks.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -405,8 +405,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 76,
    "jp": "いや、遠慮しておくよ。顔なんて\\n重大なパーツ、俺のミスで台無し\\nにしたくないし",
-   "en": "",
-   "status": "todo",
+   "en": "Nah, I'll pass. Your face is a pretty\\nmajor part, and I don't wanna\\nruin it with my clumsy hands.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -419,8 +419,8 @@
    "speaker": "ドリス",
    "orig_len": 82,
    "jp": "ソウデスカ？　失敗シテモスグ\\n修正ガキキマスカラ、アマリ心配\\nシナクテモ大丈夫デスガ",
-   "en": "",
-   "status": "todo",
+   "en": "Is that so? Even if you make a mistake, it is\\neasily fixed, so there is no need to worry...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -433,8 +433,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 84,
    "jp": "うん。俺あんまり手先も器用\\nじゃないしな。人の顔であそぶ\\nのは、あんまりよくないだろう",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah, I'm not great with my hands\\nanyway. Plus, messing around\\nwith someone's face feels wrong.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -447,8 +447,8 @@
    "speaker": "ドリス",
    "orig_len": 12,
    "jp": "ワカリマシタ",
-   "en": "",
-   "status": "todo",
+   "en": "I understand.",
+   "status": "done",
    "notes": ""
   }
  ]

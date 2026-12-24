@@ -14,8 +14,8 @@
    "speaker": "コロネ",
    "orig_len": 27,
    "jp": "ふ～んふ～ん\\nふふんふ～ん♪",
-   "en": "",
-   "status": "todo",
+   "en": "Hmm-hmmm, hmm-hm-hmmm~♪",
+   "status": "done",
    "notes": ""
   },
   {
@@ -28,8 +28,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 8,
    "jp": "…………",
-   "en": "",
-   "status": "todo",
+   "en": "...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,8 +42,8 @@
    "speaker": "コロネ",
    "orig_len": 31,
    "jp": "あ、海夢さん。\\nお出かけですか？",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, Kaimu-san. Are you heading out?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -56,8 +56,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 57,
    "jp": "あ、いや、庭にコロネがいたから、\\n何してんのかなって思って",
-   "en": "",
-   "status": "todo",
+   "en": "Uh, no, I just saw you out in the yard,\\nKorone, so I wondered what you were up to.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -70,8 +70,8 @@
    "speaker": "コロネ",
    "orig_len": 74,
    "jp": "風に飛ばされてちりなどが\\n落ちておりましたので、\\n掃き掃除をしているんですの",
-   "en": "",
-   "status": "todo",
+   "en": "The wind blew in quite a bit of dust\\nand debris, so I'm sweeping up.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -84,8 +84,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 39,
    "jp": "あ、いや、それは\\n見てわかるんだけど……",
-   "en": "",
-   "status": "todo",
+   "en": "Uh, yeah, I can see that much, but...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -98,8 +98,8 @@
    "speaker": "コロネ",
    "orig_len": 26,
    "jp": "何か問題でもございました？",
-   "en": "",
-   "status": "todo",
+   "en": "Is there something the matter?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -112,8 +112,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 39,
    "jp": "おまえ、どっちに向かって\\n掃いてるんだ？",
-   "en": "",
-   "status": "todo",
+   "en": "Which direction are you sweeping toward?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,8 +126,8 @@
    "speaker": "コロネ",
    "orig_len": 28,
    "jp": "どちら……と言われますと……",
-   "en": "",
-   "status": "todo",
+   "en": "Which... direction, you ask...?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -140,8 +140,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 70,
    "jp": "さっきから見てたんだが、\\nゴミを掃いてるんだか、\\n散らかしてるんだか……",
-   "en": "",
-   "status": "todo",
+   "en": "I've been watching for a while, and\\nI can't tell if you're sweeping up\\ntrash or scattering it everywhere...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 76,
    "jp": "掃くんだったら、方向を決めて\\n掃いていかないと、いつまで\\nたっても集まらないぞ",
-   "en": "",
-   "status": "todo",
+   "en": "When you sweep, you gotta pick\\none direction and sweep toward\\nit, or you'll never gather it up.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -168,8 +168,8 @@
    "speaker": "コロネ",
    "orig_len": 45,
    "jp": "あ、なるほど……\\nそうですわね。気をつけますね",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, I see... Quite right! I shall be careful.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -182,8 +182,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 4,
    "jp": "うん",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -196,8 +196,8 @@
    "speaker": "コロネ",
    "orig_len": 29,
    "jp": "ふ～んふ～ん、\\nふふんふ～ん♪",
-   "en": "",
-   "status": "todo",
+   "en": "Hmm-hmmm, hmm-hm-hmmm~♪",
+   "status": "done",
    "notes": ""
   },
   {
@@ -210,8 +210,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 20,
    "jp": "全然変わってない……",
-   "en": "",
-   "status": "todo",
+   "en": "Nothing changed at all...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -223,8 +223,8 @@
    "choice_count": 2,
    "orig_len": 56,
    "jp": "【さて、どうしようか…】\\nフォローする\\n好きにさせてあげる",
-   "en": "",
-   "status": "todo",
+   "en": "[Now, what to do...]\\nHelp her out\\nLet her do it her way",
+   "status": "done",
    "notes": ""
   }
  ]

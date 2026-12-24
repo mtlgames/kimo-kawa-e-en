@@ -12,8 +12,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 43,
    "jp": "気になるな……ちょっと、\\nついて行ってみるか",
-   "en": "",
-   "status": "todo",
+   "en": "I've got a bad feeling...\\nGuess I'll follow her and see.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -26,8 +26,8 @@
    "speaker": "まろん",
    "orig_len": 35,
    "jp": "だりもいない……\\nうふふ……せーのっ",
-   "en": "",
-   "status": "todo",
+   "en": "Nobody'sh around... Hee-hee... Heave-ho!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -40,8 +40,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 68,
    "jp": "あっ！　まろん！　\\nこんなところでスコップ持ち出して\\n何やってるんだ！",
-   "en": "",
-   "status": "todo",
+   "en": "Hey! Maron! What are you\\ndoing out here with a shovel?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -54,8 +54,8 @@
    "speaker": "まろん",
    "orig_len": 30,
    "jp": "か、海夢！　早く掘やなくちゃ！",
-   "en": "",
-   "status": "todo",
+   "en": "K-Kaimu! I gotta dig fashter!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -68,8 +68,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 16,
    "jp": "そうはさせるか！",
-   "en": "",
-   "status": "todo",
+   "en": "Like heck I'm letting you!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -82,8 +82,8 @@
    "speaker": "まろん",
    "orig_len": 43,
    "jp": "んちょ、んちょ……\\nあっ、ぬ、ぬけない……！",
-   "en": "",
-   "status": "todo",
+   "en": "Hmph, hmph... Ack, i-it'sh shtuck...!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -96,8 +96,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 14,
    "jp": "今だ、とりゃ！",
-   "en": "",
-   "status": "todo",
+   "en": "Now's my chance--gotcha!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "まろん",
    "orig_len": 22,
    "jp": "あっ……は、はなちぇ！",
-   "en": "",
-   "status": "todo",
+   "en": "Ack... L-Let me gooo!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -124,8 +124,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 74,
    "jp": "ダーメ。離した途端、墓を掘り返す\\nだろうし。とりあえず\\nこのスコップは没収ね",
-   "en": "",
-   "status": "todo",
+   "en": "No way! The second I let go, you'll\\ndig up a grave. For starters,\\nthis shovel's confiscated.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -138,8 +138,8 @@
    "speaker": "まろん",
    "orig_len": 30,
    "jp": "うぅぅー……ちっぱいちたー……",
-   "en": "",
-   "status": "todo",
+   "en": "Uuu~... I failed...",
+   "status": "done",
    "notes": ""
   }
  ]

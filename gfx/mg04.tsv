@@ -1,0 +1,20 @@
+stem	label	jp	en
+mg04/screen/04ten_info00	top_hint	←十字ボタンでせつめいページ送り→	Use D-Pad to flip pages
+mg04/screen/04ten_info00	btn_info	せつめい	How to Play
+mg04/screen/04ten_info00	btn_start	はじめる	Start
+mg04/screen/04ten_info00	bot_hint	Aボタンではじめるよ。	Press the A Button to start.
+mg04/screen/04ten_info01	title	治療は迅速に!	Quick Treatment!
+mg04/screen/04ten_info01	intro	ケガをしているサリエルを\n治療してあげよう☆	Let's patch up\ninjured Sariel
+mg04/screen/04ten_info02	title	治療は迅速に!	Quick Treatment!
+mg04/screen/04ten_info02	cut	切りきず	Cut
+mg04/screen/04ten_info02	bruise	打ち身	Bruise
+mg04/screen/04ten_info02	stamina	体力ゲージ	Stamina Gauge
+mg04/screen/04ten_info02	desc	キズグスリは二種類あります。\nタッチペンでクスリを選んで治しましょう。	There are two kinds of medicine.\nPick one with the stylus to heal her.
+mg04/screen/04ten_info03	title	治療は迅速に!	Quick Treatment!
+mg04/screen/04ten_info03	top_desc	時間内に\nきちんと回復出来たらクリア！	Heal her fully\nbefore time runs out to clear!
+mg04/screen/04ten_info03	touch_desc	キズが見えている時に\nタイミング良くタッチ！！	Tap cleanly when\na wound appears!!
+mg04/screen/04ten_info03	penalty_desc	違う場所や間違ったクスリをつけると\nＨＰが減ってしまいます。	Wrong spot or wrong medicine\nwill reduce her HP.
+mg04/screen/04ten	title	治療は迅速に!	Quick Treatment!
+mg04/screen/04ten	cut	切りきず	Cut
+mg04/screen/04ten	bruise	打ち身	Bruise
+mg04/cell/04ten_uif	c10	秒	sec

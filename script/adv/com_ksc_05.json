@@ -14,8 +14,8 @@
    "speaker": "サリエル",
    "orig_len": 16,
    "jp": "いっせーのーせ！",
-   "en": "",
-   "status": "todo",
+   "en": "Ready, set, go!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -28,8 +28,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 4,
    "jp": "お？",
-   "en": "",
-   "status": "todo",
+   "en": "Oh?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,8 +42,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 45,
    "jp": "二人とも、何をして……って、\\nああ。スピードか",
-   "en": "",
-   "status": "todo",
+   "en": "What are you two up to...?\\nOh, you're playing Speed.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -56,8 +56,8 @@
    "speaker": "サリエル",
    "orig_len": 33,
    "jp": "ええと、３か５……\\n９かＪでも……",
-   "en": "",
-   "status": "todo",
+   "en": "Let's see, a 3 or a 5... Or a 9 or a Jack...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -70,8 +70,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 59,
    "jp": "向こうが３を出してくれれば、\\nあたしの２が出せるんだけど……",
-   "en": "",
-   "status": "todo",
+   "en": "If she'd just play a 3,\\nI could drop my 2, but...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -84,8 +84,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 35,
    "jp": "うーん、\\n状況は均衡してるみたいだな",
-   "en": "",
-   "status": "todo",
+   "en": "Hmm, looks like it's dead even right now.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -98,8 +98,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 20,
    "jp": "さて、どうしようかな",
-   "en": "",
-   "status": "todo",
+   "en": "Now, what should I do?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -111,8 +111,8 @@
    "choice_count": 3,
    "orig_len": 75,
    "jp": "【さて、どうしようかな】\\nサリエルを応援する\\n姶良を応援する\\nどちらも応援する",
-   "en": "",
-   "status": "todo",
+   "en": "[Now, what should I do?]\\nCheer for Sariel\\nCheer for Aira\\nCheer for both",
+   "status": "done",
    "notes": ""
   },
   {
@@ -125,8 +125,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 41,
    "jp": "サリエル、手もとのカードに\\n空きがあるぞ！",
-   "en": "",
-   "status": "todo",
+   "en": "Sariel, you've got an empty\\ncard slot in front of you!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,8 +139,8 @@
    "speaker": "サリエル",
    "orig_len": 49,
    "jp": "わあ、置き忘れてました。\\nそしたらこのカードが……",
-   "en": "",
-   "status": "todo",
+   "en": "Oh my, I forgot to refill it!\\nIn that case, this card...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -153,8 +153,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 43,
    "jp": "きゃっ！　\\nなんで気づかなかったのかしら！？",
-   "en": "",
-   "status": "todo",
+   "en": "Eek! How did I miss that?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -167,8 +167,8 @@
    "speaker": "サリエル",
    "orig_len": 20,
    "jp": "この調子でいきます！",
-   "en": "",
-   "status": "todo",
+   "en": "I shall keep up this momentum!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -181,8 +181,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 24,
    "jp": "お、情勢が動き始めたぞ！",
-   "en": "",
-   "status": "todo",
+   "en": "Whoa, the tide's starting to turn!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -195,8 +195,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 18,
    "jp": "わわっ、早い早い！",
-   "en": "",
-   "status": "todo",
+   "en": "Wh-Whoa, too fast, too fast!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -209,8 +209,8 @@
    "speaker": "サリエル",
    "orig_len": 18,
    "jp": "これで終わりです！",
-   "en": "",
-   "status": "todo",
+   "en": "And that finishes it!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -223,8 +223,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 35,
    "jp": "あーあ、負けちゃった。\\n惜しかったわ",
-   "en": "",
-   "status": "todo",
+   "en": "Aww, I lost. And I was so close, too!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -237,8 +237,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 20,
    "jp": "決着ついたみたいだな",
-   "en": "",
-   "status": "todo",
+   "en": "Looks like we've got a winner.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -251,8 +251,8 @@
    "speaker": "サリエル",
    "orig_len": 45,
    "jp": "海夢の助言がなかったら、\\n今頃私は……感謝です",
-   "en": "",
-   "status": "todo",
+   "en": "Without your counsel, Kaimu, I\\nshudder to think what would have\\nhappened... My sincerest thanks!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -265,8 +265,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 64,
    "jp": "ふ、ふん。\\n所詮お遊びなんだから、\\n負けたって悔しくないんだからっ",
-   "en": "",
-   "status": "todo",
+   "en": "H-Hmph! It's just a silly game anyway! It's\\nnot like I'm sore about losing or anything!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -279,8 +279,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 62,
    "jp": "まあしょうがないさ、\\n次は勝てるように\\n頑張ればいいんだから、な",
-   "en": "",
-   "status": "todo",
+   "en": "Hey, can't win 'em all. Just give it your\\nbest and aim for a win next time, okay?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -293,8 +293,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 24,
    "jp": "ほら姶良、左手のカード！",
-   "en": "",
-   "status": "todo",
+   "en": "Look, Aira, the card in your left hand!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -307,8 +307,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 18,
    "jp": "あっ！　ホントだ！",
-   "en": "",
-   "status": "todo",
+   "en": "Oh! You're right!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -321,8 +321,8 @@
    "speaker": "サリエル",
    "orig_len": 31,
    "jp": "しまった！　\\nそれがあったんだ！",
-   "en": "",
-   "status": "todo",
+   "en": "Oh no! You had that one!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -335,8 +335,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 28,
    "jp": "よしよし、ツキが回ってきた！",
-   "en": "",
-   "status": "todo",
+   "en": "Yes, yes! My luck's turning around!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -349,8 +349,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 24,
    "jp": "お、情勢が動き始めたぞ！",
-   "en": "",
-   "status": "todo",
+   "en": "Whoa, the tide's starting to turn!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -363,8 +363,8 @@
    "speaker": "サリエル",
    "orig_len": 22,
    "jp": "ううっ、追いつけない！",
-   "en": "",
-   "status": "todo",
+   "en": "Ugh, I can't keep up!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -377,8 +377,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 14,
    "jp": "あーがりっと♪",
-   "en": "",
-   "status": "todo",
+   "en": "And I'm ouuut♪",
+   "status": "done",
    "notes": ""
   },
   {
@@ -391,8 +391,8 @@
    "speaker": "サリエル",
    "orig_len": 22,
    "jp": "ああ、非常に悔しいです",
-   "en": "",
-   "status": "todo",
+   "en": "Ahh, how terribly frustrating!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -405,8 +405,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 20,
    "jp": "決着ついたみたいだな",
-   "en": "",
-   "status": "todo",
+   "en": "Looks like we've got a winner.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -419,8 +419,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 56,
    "jp": "よかったー。\\n海夢が助言してくれたから、\\nなんとか勝てたわ",
-   "en": "",
-   "status": "todo",
+   "en": "Phew, what a relief! I managed to pull\\noff a win thanks to your tip, Kaimu.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -433,8 +433,8 @@
    "speaker": "サリエル",
    "orig_len": 37,
    "jp": "負けてしまうとは……\\nなんとも無念です",
-   "en": "",
-   "status": "todo",
+   "en": "To suffer defeat like this...\\nHow utterly mortifying.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -447,8 +447,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 62,
    "jp": "まあしょうがないさ、\\n次は勝てるように\\n頑張ればいいんだから、な",
-   "en": "",
-   "status": "todo",
+   "en": "Hey, can't win 'em all. Just give it your\\nbest and aim for a win next time, okay?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -461,8 +461,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 20,
    "jp": "どっちも、頑張れーっ",
-   "en": "",
-   "status": "todo",
+   "en": "Go get 'em, both of you!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -475,8 +475,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 47,
    "jp": "あれ、本当にこれ、\\nどっちもカード出せないのか？",
-   "en": "",
-   "status": "todo",
+   "en": "Wait, can neither of you\\nreally play a card right now?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -489,8 +489,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 43,
    "jp": "あっ、あそこに出せるカードが\\nまだ残ってるぞ",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, hey, there's still a playable\\ncard right over there!",
+   "status": "done",
    "notes": ""
   }
  ]

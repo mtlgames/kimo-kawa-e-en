@@ -14,8 +14,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 82,
    "jp": "そうだ、コロネ、一緒に行こうぜ。\\nどうせコロネも大会に参加しなきゃ\\nいけないだろうし",
-   "en": "",
-   "status": "todo",
+   "en": "Hey, Korone, let's go together. You have\\nto attend the meet too anyway, right?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -28,8 +28,8 @@
    "speaker": "コロネ",
    "orig_len": 18,
    "jp": "水泳大会、ですの？",
-   "en": "",
-   "status": "todo",
+   "en": "The swimming meet, you say?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,8 +42,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 26,
    "jp": "ああ。学校の行事だからな。",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah. It's a school event.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -56,8 +56,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 68,
    "jp": "交換留学生として、\\n出場とまではいかなくても、\\n参加する必要はあるだろ",
-   "en": "",
-   "status": "todo",
+   "en": "As an exchange student, you don't\\nhave to compete or anything,\\nbut you still need to attend.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -70,8 +70,8 @@
    "speaker": "コロネ",
    "orig_len": 39,
    "jp": "そうですわね。\\nでは一緒に行きましょうか",
-   "en": "",
-   "status": "todo",
+   "en": "Indeed. Shall we go together, then?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -84,8 +84,8 @@
    "speaker": "生徒Ａ",
    "orig_len": 42,
    "jp": "えー。\\n大会の種目に関する\\nルールですが……",
-   "en": "",
-   "status": "todo",
+   "en": "Ahem. Regarding the rules\\nfor the meet's events...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -98,8 +98,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 43,
    "jp": "開会式って、\\nなんでこう無駄に長いんだろ……",
-   "en": "",
-   "status": "todo",
+   "en": "Why do opening ceremonies always\\nhave to drag on so needlessly...?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -112,8 +112,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 45,
    "jp": "ルールの説明なんて、\\n各自読んでおけばいいのに",
-   "en": "",
-   "status": "todo",
+   "en": "Everyone could just read\\nthe rules on their own.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,8 +126,8 @@
    "speaker": "コロネ",
    "orig_len": 45,
    "jp": "仕方ありませんわ。\\nルールの確認は重要ですもの",
-   "en": "",
-   "status": "todo",
+   "en": "It can't be helped. Reviewing the\\nrules is ever so important, after all.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -140,8 +140,8 @@
    "speaker": "生徒Ａ",
    "orig_len": 32,
    "jp": "これで、ルールの説明を終わります",
-   "en": "",
-   "status": "todo",
+   "en": "That concludes the\\nexplanation of the rules.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "コロネ",
    "orig_len": 41,
    "jp": "それでわたしは、\\n何をすれば良いんですの？",
-   "en": "",
-   "status": "todo",
+   "en": "So then, what is it that I should be doing?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -168,8 +168,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 86,
    "jp": "まあ、基本的には見学だよね。\\n出場選手は決まってるから、\\n適当に応援してればいいと思うよ",
-   "en": "",
-   "status": "todo",
+   "en": "Well, mostly just watching. The\\ncompetitors are already set, so\\njust cheer 'em on or whatever.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -182,8 +182,8 @@
    "speaker": "生徒Ｂ",
    "orig_len": 64,
    "jp": "それでは、選手宣誓を、\\n交換留学生の芽衣戸さんに\\nしていただきます",
-   "en": "",
-   "status": "todo",
+   "en": "Next, our exchange student, Meido-san,\\nwill deliver the athletes' oath.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -196,8 +196,8 @@
    "speaker": "コロネ",
    "orig_len": 6,
    "jp": "え！？",
-   "en": "",
-   "status": "todo",
+   "en": "Oh my!?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -210,8 +210,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 39,
    "jp": "ああ、そっちに参加する\\n必要があったのか",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, THAT's how you had to participate.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -224,8 +224,8 @@
    "speaker": "コロネ",
    "orig_len": 49,
    "jp": "海夢さん、こういう場合は\\nどうしたらいいんですの？",
-   "en": "",
-   "status": "todo",
+   "en": "Kaimu-san, what am I supposed\\nto do in a situation like this?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -238,8 +238,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 72,
    "jp": "正々堂々と戦うことを誓いつつ、\\n生徒たちを励ましたら\\nいいんじゃないのか？",
-   "en": "",
-   "status": "todo",
+   "en": "Just pledge to compete fairly and give\\nthe students a little pep talk, I guess?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -252,8 +252,8 @@
    "speaker": "コロネ",
    "orig_len": 23,
    "jp": "そうですわね。\\nでは……",
-   "en": "",
-   "status": "todo",
+   "en": "Why, yes. Very well, then...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -266,8 +266,8 @@
    "speaker": "コロネ",
    "orig_len": 84,
    "jp": "宣誓！われわれ選手一同は　\\nスポーツマン精神にのっとり、\\n正々堂々と戦うことを誓います",
-   "en": "",
-   "status": "todo",
+   "en": "We hereby swear! In the spirit of true\\nsportsmanship, we athletes pledge\\nto compete fairly and honorably!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -280,8 +280,8 @@
    "speaker": "コロネ",
    "orig_len": 56,
    "jp": "それではみなさん、\\n優勝目指して頑張ってください、\\nですの",
-   "en": "",
-   "status": "todo",
+   "en": "Now then, everyone, please do your\\nutmost and aim for victory, if you please!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -294,8 +294,8 @@
    "speaker": "生徒Ａ",
    "orig_len": 43,
    "jp": "わー、コロネちゃんの声援、\\nうけちゃったよ！",
-   "en": "",
-   "status": "todo",
+   "en": "Whoa, we just got cheered\\non by Korone-chan!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -308,8 +308,8 @@
    "speaker": "生徒Ｂ",
    "orig_len": 55,
    "jp": "俺、がぜん頑張っちゃう！　\\nコロネちゃん、応援よろしく！",
-   "en": "",
-   "status": "todo",
+   "en": "I'm totally pumped now!\\nCheer for me, Korone-chan!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -322,8 +322,8 @@
    "speaker": "生徒Ｃ",
    "orig_len": 52,
    "jp": "コロネちゃーん、\\nもう一回、俺たちに声援、\\n送ってよー",
-   "en": "",
-   "status": "todo",
+   "en": "Korone-chaaan, give us one more cheer!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -336,8 +336,8 @@
    "speaker": "生徒Ｄ",
    "orig_len": 26,
    "jp": "アンコール！　アンコール！",
-   "en": "",
-   "status": "todo",
+   "en": "Encore! Encore!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -350,8 +350,8 @@
    "speaker": "生徒Ａ",
    "orig_len": 26,
    "jp": "アンコール！　アンコール！",
-   "en": "",
-   "status": "todo",
+   "en": "Encore! Encore!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -364,8 +364,8 @@
    "speaker": "コロネ",
    "orig_len": 19,
    "jp": "え？　\\nあ、あの……",
-   "en": "",
-   "status": "todo",
+   "en": "Oh my? U-Um...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -378,8 +378,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 45,
    "jp": "すごい盛り上がりだな……\\nさすが交換留学生……",
-   "en": "",
-   "status": "todo",
+   "en": "What a wild crowd... Exchange\\nstudent power is no joke...",
+   "status": "done",
    "notes": ""
   }
  ]

@@ -14,8 +14,8 @@
    "speaker": "コロネ",
    "orig_len": 10,
    "jp": "う～………",
-   "en": "",
-   "status": "todo",
+   "en": "Grrr...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -28,8 +28,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 60,
    "jp": "あれ、コロネだ……\\nあんなに険しい顔して、\\n何を見ているんだ？",
-   "en": "",
-   "status": "todo",
+   "en": "Huh, that's Korone... What's\\nshe glaring so fiercely at?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,8 +42,8 @@
    "speaker": "ねこ",
    "orig_len": 10,
    "jp": "ふーっ……",
-   "en": "",
-   "status": "todo",
+   "en": "Hssss...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -56,8 +56,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 49,
    "jp": "猫？　しかも毛を逆立てて、\\nなんだか怒ってる感じだ",
-   "en": "",
-   "status": "todo",
+   "en": "A cat? And its fur's all\\nbristled up--looks pretty mad.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -70,8 +70,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 45,
    "jp": "もしかして……コロネ、\\n猫とケンカしてるのか？",
-   "en": "",
-   "status": "todo",
+   "en": "Wait... is Korone picking a fight with a cat?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -84,8 +84,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 18,
    "jp": "どうしようかな……",
-   "en": "",
-   "status": "todo",
+   "en": "What should I do...?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -97,8 +97,8 @@
    "choice_count": 2,
    "orig_len": 52,
    "jp": "【さて、どうしようか…】\\nケンカを止める\\nほうっておく",
-   "en": "",
-   "status": "todo",
+   "en": "[Now, what to do...]\\nBreak up the fight\\nLeave them alone",
+   "status": "done",
    "notes": ""
   }
  ]

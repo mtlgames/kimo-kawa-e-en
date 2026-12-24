@@ -14,8 +14,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 28,
    "jp": "うーん、全然わっかんないなー",
-   "en": "",
-   "status": "todo",
+   "en": "Ugh, I don't get this at all...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -28,8 +28,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 53,
    "jp": "久しぶりにやる気を出して宿題に\\nかかったのはいいけど、",
-   "en": "",
-   "status": "todo",
+   "en": "I finally got motivated to tackle\\nmy homework for once, sure, but...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,8 +42,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 43,
    "jp": "こうも解けない問題が多いと、\\n心が折れるなあ",
-   "en": "",
-   "status": "todo",
+   "en": "When there are THIS many problems\\nI can't solve, it totally crushes my spirit.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -56,8 +56,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 47,
    "jp": "問題が解ける前に、\\n自分の脳みそが溶けそうだ……",
-   "en": "",
-   "status": "todo",
+   "en": "My brain's gonna melt before\\nI crack a single one of these...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -70,8 +70,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 8,
    "jp": "どうぞー",
-   "en": "",
-   "status": "todo",
+   "en": "Come on in!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -84,8 +84,8 @@
    "speaker": "コロネ",
    "orig_len": 20,
    "jp": "お茶をお持ちしました",
-   "en": "",
-   "status": "todo",
+   "en": "I've brought you some tea.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -98,8 +98,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 55,
    "jp": "ああ、サンキュ。頭まわんないし、\\nちょっと休憩しようかな",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, thanks. My brain's fried anyway,\\nso maybe I'll take a short break.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -112,8 +112,8 @@
    "speaker": "コロネ",
    "orig_len": 42,
    "jp": "ああ！\\nでしたら、ガム、\\nお噛みになります？",
-   "en": "",
-   "status": "todo",
+   "en": "Oh! In that case, would you\\ncare to chew some gum?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,8 +126,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 6,
    "jp": "ガム？",
-   "en": "",
-   "status": "todo",
+   "en": "Gum?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -140,8 +140,8 @@
    "speaker": "コロネ",
    "orig_len": 68,
    "jp": "ええ。ガムを噛むことによって\\n口が動き、脳に刺激を\\n与えることによって",
-   "en": "",
-   "status": "todo",
+   "en": "Indeed. Chewing gum moves your\\njaw, which stimulates the brain,",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "コロネ",
    "orig_len": 51,
    "jp": "脳のリラックス効果が得られて、\\n集中力が増すんですの",
-   "en": "",
-   "status": "todo",
+   "en": "helping your mind relax and\\nboosting your concentration!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -168,8 +168,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 72,
    "jp": "なるほどなあ。確かに、\\n集中力が増せば、多少は\\n問題が解けるようになるか？",
-   "en": "",
-   "status": "todo",
+   "en": "Huh, makes sense. Sure, if it\\nboosts my focus, maybe I can\\nactually solve a few of these?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -182,8 +182,8 @@
    "speaker": "コロネ",
    "orig_len": 55,
    "jp": "わたし、常備しておりますので、\\nよろしかったら一枚どうぞ",
-   "en": "",
-   "status": "todo",
+   "en": "I always keep some on hand, so\\nplease feel free to have a stick.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -196,8 +196,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 22,
    "jp": "ああ、サンキュ……ん？",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, thanks... Hm?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -210,8 +210,8 @@
    "speaker": "コロネ",
    "orig_len": 14,
    "jp": "どうしました？",
-   "en": "",
-   "status": "todo",
+   "en": "Is something the matter?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -224,8 +224,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 80,
    "jp": "このガム、なんだか見た目、\\n普通のガムより細長い気が\\nするんだけど……気のせいか？",
-   "en": "",
-   "status": "todo",
+   "en": "Does this gum look kinda longer and\\nskinnier than normal gum... or is it just me?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -237,8 +237,8 @@
    "choice_count": 2,
    "orig_len": 42,
    "jp": "【さて、どうしようか…】\\nもらってみる\\n断る",
-   "en": "",
-   "status": "todo",
+   "en": "[Now, what to do...]\\nTake a piece\\nTurn it down",
+   "status": "done",
    "notes": ""
   }
  ]

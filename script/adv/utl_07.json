@@ -11,8 +11,8 @@
    "choice_count": 3,
    "orig_len": 89,
    "jp": "【まろんの必須フラグセット】\\n必須イベントを１進行\\nマップパート３をセット\\nその他のフラグへ",
-   "en": "",
-   "status": "todo",
+   "en": "[Maron Required Flag Setup]\\nAdvance required event by 1\\nSet Map Part 3\\nTo other flags",
+   "status": "done",
    "notes": "debug utility script (unreachable)"
   },
   {
@@ -25,8 +25,8 @@
    "speaker": "",
    "orig_len": 30,
    "jp": "必須イベントを１進行させました",
-   "en": "",
-   "status": "todo",
+   "en": "Advanced required event by 1.",
+   "status": "done",
    "notes": "debug utility script (unreachable)"
   },
   {
@@ -39,8 +39,8 @@
    "speaker": "",
    "orig_len": 22,
    "jp": "マップパート３をセット",
-   "en": "",
-   "status": "todo",
+   "en": "Set Map Part 3.",
+   "status": "done",
    "notes": "debug utility script (unreachable)"
   },
   {
@@ -53,8 +53,8 @@
    "speaker": "",
    "orig_len": 30,
    "jp": "テキスト２読んだフラグセットへ",
-   "en": "",
-   "status": "todo",
+   "en": "Going to Text 2 Read flag setup.",
+   "status": "done",
    "notes": "debug utility script (unreachable)"
   },
   {
@@ -66,8 +66,8 @@
    "choice_count": 3,
    "orig_len": 87,
    "jp": "【まろんのテキストフラグセット】\\nテキスト２を読んだ\\nテキスト２読んだをリセット\\nその他へ",
-   "en": "",
-   "status": "todo",
+   "en": "[Maron Text Flag Setup]\\nRead Text 2\\nReset Text 2 Read\\nTo other",
+   "status": "done",
    "notes": "debug utility script (unreachable)"
   },
   {
@@ -80,8 +80,8 @@
    "speaker": "",
    "orig_len": 18,
    "jp": "テキスト２を読んだ",
-   "en": "",
-   "status": "todo",
+   "en": "Read Text 2.",
+   "status": "done",
    "notes": "debug utility script (unreachable)"
   },
   {
@@ -94,8 +94,8 @@
    "speaker": "",
    "orig_len": 28,
    "jp": "テキスト２を読んだをリセット",
-   "en": "",
-   "status": "todo",
+   "en": "Reset Text 2 Read.",
+   "status": "done",
    "notes": "debug utility script (unreachable)"
   },
   {
@@ -108,8 +108,8 @@
    "speaker": "",
    "orig_len": 24,
    "jp": "テキスト２で信じた？？へ",
-   "en": "",
-   "status": "todo",
+   "en": "Going to \"Believed in Text 2??\"",
+   "status": "done",
    "notes": "debug utility script (unreachable)"
   },
   {
@@ -121,8 +121,8 @@
    "choice_count": 3,
    "orig_len": 59,
    "jp": "【ｔｘ２でまろんを信じた？？】\\n信じた\\n信じなかった\\nその他へ",
-   "en": "",
-   "status": "todo",
+   "en": "[Believed Maron in tx2??]\\nBelieved\\nDid not believe\\nTo other",
+   "status": "done",
    "notes": "debug utility script (unreachable)"
   },
   {
@@ -135,8 +135,8 @@
    "speaker": "",
    "orig_len": 14,
    "jp": "信じたをセット",
-   "en": "",
-   "status": "todo",
+   "en": "Set \"Believed.\"",
+   "status": "done",
    "notes": "debug utility script (unreachable)"
   },
   {
@@ -149,8 +149,8 @@
    "speaker": "",
    "orig_len": 16,
    "jp": "信じたをリセット",
-   "en": "",
-   "status": "todo",
+   "en": "Reset \"Believed.\"",
+   "status": "done",
    "notes": "debug utility script (unreachable)"
   },
   {
@@ -163,8 +163,8 @@
    "speaker": "",
    "orig_len": 22,
    "jp": "ｔｘ２－ａ読んだ？？へ",
-   "en": "",
-   "status": "todo",
+   "en": "Going to \"Read tx2-a??\"",
+   "status": "done",
    "notes": "debug utility script (unreachable)"
   },
   {
@@ -176,8 +176,8 @@
    "choice_count": 3,
    "orig_len": 53,
    "jp": "【ｔｘ２－ａを読んだ？】\\n読んだ\\n読んでない\\n最初へ戻る",
-   "en": "",
-   "status": "todo",
+   "en": "[Read tx2-a?]\\nRead\\nNot read\\nReturn to start",
+   "status": "done",
    "notes": "debug utility script (unreachable)"
   },
   {
@@ -190,8 +190,8 @@
    "speaker": "",
    "orig_len": 6,
    "jp": "読んだ",
-   "en": "",
-   "status": "todo",
+   "en": "Read.",
+   "status": "done",
    "notes": "debug utility script (unreachable)"
   },
   {
@@ -204,8 +204,8 @@
    "speaker": "",
    "orig_len": 10,
    "jp": "読んでない",
-   "en": "",
-   "status": "todo",
+   "en": "Not read.",
+   "status": "done",
    "notes": "debug utility script (unreachable)"
   }
  ]

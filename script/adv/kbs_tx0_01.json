@@ -12,8 +12,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 66,
    "jp": "ちょっと、このままだと本当に\\n取っ組み合いのケンカに\\nなりかねないな",
-   "en": "",
-   "status": "todo",
+   "en": "Whoa, at this rate they're actually\\ngonna turn this into a full-blown brawl.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -26,8 +26,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 6,
    "jp": "よーし",
-   "en": "",
-   "status": "todo",
+   "en": "All right!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -40,8 +40,8 @@
    "speaker": "コロネ",
    "orig_len": 6,
    "jp": "あっ！",
-   "en": "",
-   "status": "todo",
+   "en": "Oh!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -54,8 +54,8 @@
    "speaker": "ねこ",
    "orig_len": 4,
    "jp": "！！",
-   "en": "",
-   "status": "todo",
+   "en": "!!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -68,8 +68,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 14,
    "jp": "よし、逃げたな",
-   "en": "",
-   "status": "todo",
+   "en": "Nice, it ran off.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -82,8 +82,8 @@
    "speaker": "コロネ",
    "orig_len": 10,
    "jp": "海夢さん！",
-   "en": "",
-   "status": "todo",
+   "en": "Kaimu-san!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -96,8 +96,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 22,
    "jp": "大丈夫か？　怪我とかは",
-   "en": "",
-   "status": "todo",
+   "en": "You okay? Not hurt anywhere?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "コロネ",
    "orig_len": 22,
    "jp": "あ、いえ。大丈夫ですの",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, no, I'm quite all right.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -124,8 +124,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 37,
    "jp": "いったい、何を猫と\\nケンカしてたんだ？",
-   "en": "",
-   "status": "todo",
+   "en": "What on earth were\\nyou fighting a cat over?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -138,8 +138,8 @@
    "speaker": "コロネ",
    "orig_len": 72,
    "jp": "わたし……だめなんですの、\\nにゃんこさん……生理的に\\n受け付けないというか",
-   "en": "",
-   "status": "todo",
+   "en": "I... simply cannot abide kitties...\\nSomething about them just rubs me\\nthe wrong way on an instinctive level.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -152,8 +152,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 35,
    "jp": "だったら、\\n構わなきゃいいじゃないか",
-   "en": "",
-   "status": "todo",
+   "en": "Then why not just leave them alone?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -166,8 +166,8 @@
    "speaker": "コロネ",
    "orig_len": 90,
    "jp": "それが不思議と、にゃんこさん\\nたちも、わたしを見るとどうにも\\nちょっかいをかけたくなるようで",
-   "en": "",
-   "status": "todo",
+   "en": "Strange as it is, whenever kitties\\nlay eyes on me, they seem\\ndetermined to provoke me too!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -180,8 +180,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 35,
    "jp": "向こうがちょっかいを\\nかけてくるのか",
-   "en": "",
-   "status": "todo",
+   "en": "So THEY'RE the ones\\npicking fights with you?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -194,8 +194,8 @@
    "speaker": "コロネ",
    "orig_len": 90,
    "jp": "ええ。最初は気にしないように\\nしてるのですが、何度もされると\\nどうしてもカッとなってしまって",
-   "en": "",
-   "status": "todo",
+   "en": "Indeed. I try to ignore them\\nat first, but when they keep\\nat it, I simply lose my temper.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -208,8 +208,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 14,
    "jp": "難しい問題だな",
-   "en": "",
-   "status": "todo",
+   "en": "That's a tough problem.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -222,8 +222,8 @@
    "speaker": "コロネ",
    "orig_len": 8,
    "jp": "はい……",
-   "en": "",
-   "status": "todo",
+   "en": "Yes...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -236,8 +236,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 63,
    "jp": "ま、今日のところは、家に帰ろう。\\n猫もびっくりして逃げたことだし",
-   "en": "",
-   "status": "todo",
+   "en": "Well, let's head home for today. The\\ncat got spooked and ran off anyway.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -250,8 +250,8 @@
    "speaker": "コロネ",
    "orig_len": 55,
    "jp": "ええ。追い払ってくださって\\nありがとうございます、ですの",
-   "en": "",
-   "status": "todo",
+   "en": "Yes. Thank you ever so\\nmuch for shooing it away!",
+   "status": "done",
    "notes": ""
   }
  ]

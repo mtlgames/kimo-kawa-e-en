@@ -57,8 +57,8 @@
    "box": "speaker",
    "orig_len": 6,
    "jp": "コロネ",
-   "en": "",
-   "status": "todo",
+   "en": "Korone",
+   "status": "done",
    "notes": ""
   },
   {
@@ -67,8 +67,8 @@
    "box": "speaker",
    "orig_len": 6,
    "jp": "まろん",
-   "en": "",
-   "status": "todo",
+   "en": "Maron",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "box": "speaker",
    "orig_len": 14,
    "jp": "珊瑚（さんご）",
-   "en": "",
-   "status": "todo",
+   "en": "Sango",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,8 +87,8 @@
    "box": "speaker",
    "orig_len": 6,
    "jp": "ドリス",
-   "en": "",
-   "status": "todo",
+   "en": "Doris",
+   "status": "done",
    "notes": ""
   },
   {
@@ -97,8 +97,8 @@
    "box": "speaker",
    "orig_len": 8,
    "jp": "サリエル",
-   "en": "",
-   "status": "todo",
+   "en": "Sariel",
+   "status": "done",
    "notes": ""
   },
   {
@@ -107,8 +107,8 @@
    "box": "speaker",
    "orig_len": 14,
    "jp": "姶良（あいら）",
-   "en": "",
-   "status": "todo",
+   "en": "Aira",
+   "status": "done",
    "notes": ""
   },
   {
@@ -117,8 +117,8 @@
    "box": "speaker",
    "orig_len": 14,
    "jp": "海夢（かいむ）",
-   "en": "",
-   "status": "todo",
+   "en": "Kaimu",
+   "status": "done",
    "notes": ""
   },
   {
@@ -127,8 +127,8 @@
    "box": "speaker",
    "orig_len": 14,
    "jp": "聖羅（せいら）",
-   "en": "",
-   "status": "todo",
+   "en": "Seira",
+   "status": "done",
    "notes": ""
   },
   {
@@ -137,8 +137,8 @@
    "box": "speaker",
    "orig_len": 10,
    "jp": "サタナキア",
-   "en": "",
-   "status": "todo",
+   "en": "Satanachia",
+   "status": "done",
    "notes": ""
   },
   {
@@ -147,8 +147,8 @@
    "box": "speaker",
    "orig_len": 8,
    "jp": "ゴモリー",
-   "en": "",
-   "status": "todo",
+   "en": "Gomory",
+   "status": "done",
    "notes": ""
   },
   {
@@ -157,8 +157,8 @@
    "box": "speaker",
    "orig_len": 8,
    "jp": "テバサキ",
-   "en": "",
-   "status": "todo",
+   "en": "Tebasaki",
+   "status": "done",
    "notes": ""
   },
   {
@@ -167,8 +167,8 @@
    "box": "speaker",
    "orig_len": 8,
    "jp": "ゴーレム",
-   "en": "",
-   "status": "todo",
+   "en": "Golem",
+   "status": "done",
    "notes": ""
   },
   {
@@ -177,8 +177,8 @@
    "box": "speaker",
    "orig_len": 12,
    "jp": "アナウンサー",
-   "en": "",
-   "status": "todo",
+   "en": "Announcer",
+   "status": "done",
    "notes": ""
   },
   {
@@ -187,8 +187,8 @@
    "box": "speaker",
    "orig_len": 4,
    "jp": "生徒",
-   "en": "",
-   "status": "todo",
+   "en": "Student",
+   "status": "done",
    "notes": ""
   },
   {
@@ -197,8 +197,8 @@
    "box": "speaker",
    "orig_len": 6,
    "jp": "男の子",
-   "en": "",
-   "status": "todo",
+   "en": "Boy",
+   "status": "done",
    "notes": ""
   },
   {
@@ -207,8 +207,8 @@
    "box": "speaker",
    "orig_len": 6,
    "jp": "女の子",
-   "en": "",
-   "status": "todo",
+   "en": "Girl",
+   "status": "done",
    "notes": ""
   },
   {
@@ -217,8 +217,8 @@
    "box": "speaker",
    "orig_len": 2,
    "jp": "男",
-   "en": "",
-   "status": "todo",
+   "en": "Man",
+   "status": "done",
    "notes": ""
   },
   {
@@ -227,8 +227,8 @@
    "box": "speaker",
    "orig_len": 2,
    "jp": "女",
-   "en": "",
-   "status": "todo",
+   "en": "Woman",
+   "status": "done",
    "notes": ""
   },
   {
@@ -237,8 +237,8 @@
    "box": "speaker",
    "orig_len": 6,
    "jp": "ふたり",
-   "en": "",
-   "status": "todo",
+   "en": "Both",
+   "status": "done",
    "notes": ""
   },
   {
@@ -247,8 +247,8 @@
    "box": "speaker",
    "orig_len": 6,
    "jp": "みんな",
-   "en": "",
-   "status": "todo",
+   "en": "Everyone",
+   "status": "done",
    "notes": ""
   },
   {
@@ -257,8 +257,8 @@
    "box": "speaker",
    "orig_len": 8,
    "jp": "お地蔵様",
-   "en": "",
-   "status": "todo",
+   "en": "Jizo Statue",
+   "status": "done",
    "notes": ""
   },
   {
@@ -267,8 +267,8 @@
    "box": "speaker",
    "orig_len": 10,
    "jp": "アナウンス",
-   "en": "",
-   "status": "todo",
+   "en": "Announcement",
+   "status": "done",
    "notes": ""
   },
   {
@@ -277,8 +277,8 @@
    "box": "speaker",
    "orig_len": 4,
    "jp": "担任",
-   "en": "",
-   "status": "todo",
+   "en": "Homeroom Teacher",
+   "status": "done",
    "notes": ""
   },
   {
@@ -287,8 +287,8 @@
    "box": "speaker",
    "orig_len": 4,
    "jp": "生徒",
-   "en": "",
-   "status": "todo",
+   "en": "Student",
+   "status": "done",
    "notes": "unused in script/*.bin"
   },
   {
@@ -297,8 +297,8 @@
    "box": "speaker",
    "orig_len": 6,
    "jp": "生徒Ａ",
-   "en": "",
-   "status": "todo",
+   "en": "Student A",
+   "status": "done",
    "notes": ""
   },
   {
@@ -307,8 +307,8 @@
    "box": "speaker",
    "orig_len": 6,
    "jp": "生徒Ｂ",
-   "en": "",
-   "status": "todo",
+   "en": "Student B",
+   "status": "done",
    "notes": ""
   },
   {
@@ -317,8 +317,8 @@
    "box": "speaker",
    "orig_len": 6,
    "jp": "生徒Ｃ",
-   "en": "",
-   "status": "todo",
+   "en": "Student C",
+   "status": "done",
    "notes": ""
   },
   {
@@ -327,8 +327,8 @@
    "box": "speaker",
    "orig_len": 6,
    "jp": "生徒Ｄ",
-   "en": "",
-   "status": "todo",
+   "en": "Student D",
+   "status": "done",
    "notes": ""
   },
   {
@@ -337,8 +337,8 @@
    "box": "speaker",
    "orig_len": 6,
    "jp": "生徒Ｅ",
-   "en": "",
-   "status": "todo",
+   "en": "Student E",
+   "status": "done",
    "notes": "unused in script/*.bin"
   },
   {
@@ -347,8 +347,8 @@
    "box": "speaker",
    "orig_len": 6,
    "jp": "生徒Ｆ",
-   "en": "",
-   "status": "todo",
+   "en": "Student F",
+   "status": "done",
    "notes": "unused in script/*.bin"
   },
   {
@@ -357,8 +357,8 @@
    "box": "speaker",
    "orig_len": 10,
    "jp": "女子生徒Ａ",
-   "en": "",
-   "status": "todo",
+   "en": "Female Student A",
+   "status": "done",
    "notes": ""
   },
   {
@@ -367,8 +367,8 @@
    "box": "speaker",
    "orig_len": 8,
    "jp": "幼稚園児",
-   "en": "",
-   "status": "todo",
+   "en": "Kindergartner",
+   "status": "done",
    "notes": ""
   },
   {
@@ -377,8 +377,8 @@
    "box": "speaker",
    "orig_len": 10,
    "jp": "幼稚園児Ａ",
-   "en": "",
-   "status": "todo",
+   "en": "Kindergartner A",
+   "status": "done",
    "notes": ""
   },
   {
@@ -387,8 +387,8 @@
    "box": "speaker",
    "orig_len": 10,
    "jp": "幼稚園児Ｂ",
-   "en": "",
-   "status": "todo",
+   "en": "Kindergartner B",
+   "status": "done",
    "notes": ""
   },
   {
@@ -397,8 +397,8 @@
    "box": "speaker",
    "orig_len": 6,
    "jp": "ウサギ",
-   "en": "",
-   "status": "todo",
+   "en": "Rabbit",
+   "status": "done",
    "notes": ""
   },
   {
@@ -407,8 +407,8 @@
    "box": "speaker",
    "orig_len": 4,
    "jp": "くま",
-   "en": "",
-   "status": "todo",
+   "en": "Bear",
+   "status": "done",
    "notes": ""
   },
   {
@@ -417,8 +417,8 @@
    "box": "speaker",
    "orig_len": 4,
    "jp": "いぬ",
-   "en": "",
-   "status": "todo",
+   "en": "Dog",
+   "status": "done",
    "notes": ""
   },
   {
@@ -427,8 +427,8 @@
    "box": "speaker",
    "orig_len": 6,
    "jp": "ねずみ",
-   "en": "",
-   "status": "todo",
+   "en": "Mouse",
+   "status": "done",
    "notes": ""
   },
   {
@@ -437,8 +437,8 @@
    "box": "speaker",
    "orig_len": 4,
    "jp": "りす",
-   "en": "",
-   "status": "todo",
+   "en": "Squirrel",
+   "status": "done",
    "notes": ""
   },
   {
@@ -447,8 +447,8 @@
    "box": "speaker",
    "orig_len": 6,
    "jp": "あひる",
-   "en": "",
-   "status": "todo",
+   "en": "Duck",
+   "status": "done",
    "notes": ""
   },
   {
@@ -457,8 +457,8 @@
    "box": "speaker",
    "orig_len": 4,
    "jp": "ねこ",
-   "en": "",
-   "status": "todo",
+   "en": "Cat",
+   "status": "done",
    "notes": ""
   },
   {
@@ -467,8 +467,8 @@
    "box": "speaker",
    "orig_len": 12,
    "jp": "フランス人形",
-   "en": "",
-   "status": "todo",
+   "en": "French Doll",
+   "status": "done",
    "notes": ""
   },
   {
@@ -477,8 +477,8 @@
    "box": "speaker",
    "orig_len": 2,
    "jp": "？",
-   "en": "",
-   "status": "todo",
+   "en": "?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -487,8 +487,8 @@
    "box": "speaker",
    "orig_len": 2,
    "jp": "！",
-   "en": "",
-   "status": "todo",
+   "en": "!",
+   "status": "done",
    "notes": "unused in script/*.bin"
   },
   {

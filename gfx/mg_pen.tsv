@@ -1,0 +1,19 @@
+stem	label	jp	en
+mg10/screen/10pen_info01	title	お尻ペンペン!	Spanking!
+mg10/screen/10pen_info01	headline	お尻を叩いて\nしつけちゃおゥ!	Spank her bottom\nto discipline her!
+mg10/screen/10pen_info02	bubble_top	この範囲に止める	Stop in this zone
+mg10/screen/10pen_info02	bubble_mid	タイミングを合わせて	Time your tap!
+mg10/screen/10pen_info02	power	つよさ	Power
+mg10/screen/10pen_info02	bottom	叩くボタンでパワーゲージ量を\n決定＆反省ゲージが溜まるよ。	Tap the button to set Power\nand fill the Remorse Gauge.
+mg10/screen/10pen_info03	bubble_top	ここをキープ!!	Keep it here!!
+mg10/screen/10pen_info03	bubble_mid	強さに気をつけて	Watch your power
+mg10/screen/10pen_info03	power	つよさ	Power
+mg10/screen/10pen_info03	bottom	３回やって反省エリアに止まれば\nしつけ成功！	Stop in the Remorse Zone after\n3 hits for Discipline Success!
+mg10/screen/10pen_bg_up	title	お尻ペンペン!	Spanking!
+mg10/screen/10pen_bg_up	bubble_top	てきとうな所で	At a good spot
+mg10/screen/10pen_bg_up	bubble_bot	３回やって\nここで止めるべし	Hit 3 times and\nstop right here!
+mg10/cell/10pen_tx	c00	ゲームスタート!	Game Start!
+mg10/cell/10pen_tx	c01	しつけ成功!	Discipline\nSuccess!
+mg10/cell/10pen_tx	c02	しつけ失敗!	Discipline\nFailed!
+mg10/cell/10pen_gg	c10	あと / 回	Left:
+mg10/cell/10pen_gg	c17_24	つよさ	Power

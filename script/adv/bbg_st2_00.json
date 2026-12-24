@@ -14,8 +14,8 @@
    "speaker": "珊瑚（さんご）",
    "orig_len": 26,
    "jp": "ぴょん、ぴょん、ぴょんっ！",
-   "en": "",
-   "status": "todo",
+   "en": "Boing, boing, boing!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -28,8 +28,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 84,
    "jp": "おいおい、ベッドはトランポリン\\nじゃないんだから、そんなに\\nポンポン跳ねたらダメだろう",
-   "en": "",
-   "status": "todo",
+   "en": "Hey, hey, my bed isn't a\\ntrampoline! You can't go bouncing\\nup and down on it like that!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,8 +42,8 @@
    "speaker": "珊瑚（さんご）",
    "orig_len": 22,
    "jp": "だって、楽しいんだもん",
-   "en": "",
-   "status": "todo",
+   "en": "But it's so much fun!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -56,8 +56,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 14,
    "jp": "だーめ。降りて",
-   "en": "",
-   "status": "todo",
+   "en": "Nooo way. Get down.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -70,8 +70,8 @@
    "speaker": "珊瑚（さんご）",
    "orig_len": 6,
    "jp": "ちぇー",
-   "en": "",
-   "status": "todo",
+   "en": "Aww, man...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -84,8 +84,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 8,
    "jp": "ところで",
-   "en": "",
-   "status": "todo",
+   "en": "By the way,",
+   "status": "done",
    "notes": ""
   },
   {
@@ -98,8 +98,8 @@
    "speaker": "珊瑚（さんご）",
    "orig_len": 6,
    "jp": "なに？",
-   "en": "",
-   "status": "todo",
+   "en": "What?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -112,8 +112,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 72,
    "jp": "なんなんだ、この汚さは……\\nほんの３０分くらい、\\n部屋から離れてる間に……",
-   "en": "",
-   "status": "todo",
+   "en": "What on earth is this mess...? I only\\nleft the room for like thirty minutes...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,8 +126,8 @@
    "speaker": "珊瑚（さんご）",
    "orig_len": 50,
    "jp": "そうかなあ。\\nそんなに汚れてないと\\n思うんだけど……",
-   "en": "",
-   "status": "todo",
+   "en": "You think so? Doesn't look\\nall that messy to me...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -140,8 +140,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 41,
    "jp": "ぽてち袋のゴミだって、\\nそのまんまだし……",
-   "en": "",
-   "status": "todo",
+   "en": "You even left an empty\\nchip bag lying right here...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "珊瑚（さんご）",
    "orig_len": 41,
    "jp": "あっ、それまだ食べるの！　\\n捨てちゃダメ！",
-   "en": "",
-   "status": "todo",
+   "en": "Hey, I'm still gonna eat\\nthat! Don't throw it away!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -168,8 +168,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 31,
    "jp": "え？　\\nだってこれ、空じゃないか",
-   "en": "",
-   "status": "todo",
+   "en": "Huh? But it's totally empty!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -182,8 +182,8 @@
    "speaker": "珊瑚（さんご）",
    "orig_len": 62,
    "jp": "まだ底のほうに小さいのが\\n残ってるから！　\\nそれは捨てちゃだめ！",
-   "en": "",
-   "status": "todo",
+   "en": "There're still little crumbs left at\\nthe bottom! You can't throw that out!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -195,8 +195,8 @@
    "choice_count": 2,
    "orig_len": 64,
    "jp": "【さて、どうしようか…】\\n珊瑚の意見を尊重する\\n無視して掃除させる",
-   "en": "",
-   "status": "todo",
+   "en": "[Now, what to do...]\\nRespect Sango's opinion\\nIgnore her and make her clean",
+   "status": "done",
    "notes": ""
   },
   {
@@ -209,8 +209,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 41,
    "jp": "そうなんだ……\\nじゃあこのペットボトルは？",
-   "en": "",
-   "status": "todo",
+   "en": "Really...? Then what\\nabout this plastic bottle?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -223,8 +223,8 @@
    "speaker": "珊瑚（さんご）",
    "orig_len": 39,
    "jp": "それもまだちょこっと\\n残ってるじゃんか！",
-   "en": "",
-   "status": "todo",
+   "en": "There's still a tiny bit left in that one too!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -237,8 +237,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 14,
    "jp": "この紙くずは？",
-   "en": "",
-   "status": "todo",
+   "en": "And this scrap paper?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -251,8 +251,8 @@
    "speaker": "珊瑚（さんご）",
    "orig_len": 49,
    "jp": "それ、フチのほうがまだ\\nメモ帳として使えるじゃない",
-   "en": "",
-   "status": "todo",
+   "en": "You can still use the margins on\\nthat as a notepad, can't you?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -265,8 +265,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 57,
    "jp": "……やれやれ、なるほどな。\\n珊瑚的にはまだまだ使えるんだな",
-   "en": "",
-   "status": "todo",
+   "en": "...Good grief, I get it now. In your book,\\nSango, this stuff's still good to use, huh?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -279,8 +279,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 76,
    "jp": "あ、そう……うーん、根本的に\\n感覚が全然ちがうんだな……\\nま、それはともかく！",
-   "en": "",
-   "status": "todo",
+   "en": "Uh, right... Man, we're just on\\ntotally different wavelengths\\nhere... Well, never mind that!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -293,8 +293,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 16,
    "jp": "さ、片付けするぞ",
-   "en": "",
-   "status": "todo",
+   "en": "Come on, time to tidy up.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -307,8 +307,8 @@
    "speaker": "珊瑚（さんご）",
    "orig_len": 4,
    "jp": "えー",
-   "en": "",
-   "status": "todo",
+   "en": "Aww...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -321,8 +321,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 56,
    "jp": "俺も手伝ってやるから。\\n使ったものは元の場所へ\\n戻すんだよ",
-   "en": "",
-   "status": "todo",
+   "en": "I'll help you out too. When you finish using\\nsomething, you put it back where it belongs.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -335,8 +335,8 @@
    "speaker": "珊瑚（さんご）",
    "orig_len": 6,
    "jp": "はーい",
-   "en": "",
-   "status": "todo",
+   "en": "Okaaay.",
+   "status": "done",
    "notes": ""
   }
  ]

@@ -12,8 +12,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 59,
    "jp": "どうも火事みたいなんだ！　\\n煙に巻き込まれないうちに、早く！",
-   "en": "",
-   "status": "todo",
+   "en": "Looks like there's a fire! Hurry,\\nbefore we get caught in the smoke!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -26,8 +26,8 @@
    "speaker": "まろん",
    "orig_len": 39,
    "jp": "もうちゅぐ、ステーキ焼けるから、\\nやだ！",
-   "en": "",
-   "status": "todo",
+   "en": "No way! My steak'sh almosht done cooking!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -40,8 +40,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 53,
    "jp": "そんなのんきなこと言ってないで！\\n……って、ステーキ？",
-   "en": "",
-   "status": "todo",
+   "en": "This is no time to be carefree! ...Wait, steak?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -54,8 +54,8 @@
    "speaker": "まろん",
    "orig_len": 24,
    "jp": "いい死肉、手に入っちゃの",
-   "en": "",
-   "status": "todo",
+   "en": "I got shome really good dead meat!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -68,8 +68,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 41,
    "jp": "ってことは、この煙は\\nお前の仕業なんだな？",
-   "en": "",
-   "status": "todo",
+   "en": "Wait, so all this smoke is YOUR doing?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -82,8 +82,8 @@
    "speaker": "まろん",
    "orig_len": 24,
    "jp": "いいニオイ、ちゅるでちょ",
-   "en": "",
-   "status": "todo",
+   "en": "Smellsh super good, right?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -96,8 +96,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 64,
    "jp": "どうりですごい臭いが\\nするはずだ……。近所迷惑\\nだからやめなさい！",
-   "en": "",
-   "status": "todo",
+   "en": "No wonder it reeks to high heaven... You're\\nbothering the neighbors, so knock it off!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "まろん",
    "orig_len": 35,
    "jp": "えーっ、脂のってて\\nおいちぃのに……",
-   "en": "",
-   "status": "todo",
+   "en": "Aww, but it's all fatty and yummyy...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -124,8 +124,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 43,
    "jp": "とにかく、まずはこの煙を\\nなんとかしないと！",
-   "en": "",
-   "status": "todo",
+   "en": "Anyway, first I've gotta do\\nsomething about all this smoke!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -138,8 +138,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 43,
    "jp": "煙を全部、このビニール袋に\\n閉じ込めてやる！",
-   "en": "",
-   "status": "todo",
+   "en": "I'll trap all this smoke\\ninside this plastic bag!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -152,8 +152,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 16,
    "jp": "えいっ、えいっ！",
-   "en": "",
-   "status": "todo",
+   "en": "Hyah! Hyah!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -166,8 +166,8 @@
    "speaker": "まろん",
    "orig_len": 24,
    "jp": "あーっ、いいニオイが……",
-   "en": "",
-   "status": "todo",
+   "en": "Aww, the yummy smell's going away...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -180,8 +180,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 43,
    "jp": "はぁ……はぁ……\\nビニール袋の口をしめてっと",
-   "en": "",
-   "status": "todo",
+   "en": "Huff... huff... Now tie the plastic bag shut...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -194,8 +194,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 55,
    "jp": "ふぅ、だいぶマシになったな。\\n一時はどうなることかと……",
-   "en": "",
-   "status": "todo",
+   "en": "Phew, that's a lot better. I didn't know\\nwhat we were gonna do for a minute there...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -208,8 +208,8 @@
    "speaker": "まろん",
    "orig_len": 24,
    "jp": "ちゅてーき、ちゅてーき♪",
-   "en": "",
-   "status": "todo",
+   "en": "Shteak, shteak♪",
+   "status": "done",
    "notes": ""
   },
   {
@@ -222,8 +222,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 8,
    "jp": "…………",
-   "en": "",
-   "status": "todo",
+   "en": "...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -236,8 +236,8 @@
    "speaker": "まろん",
    "orig_len": 22,
    "jp": "あーっ、なにちゅるー！",
-   "en": "",
-   "status": "todo",
+   "en": "Heyyy, whatcha doing?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -250,8 +250,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 74,
    "jp": "こんな騒ぎを起こしたんだから、\\n当然没収だ。少しは\\n近所迷惑のことも考えろ！",
-   "en": "",
-   "status": "todo",
+   "en": "After causing a commotion like\\nthis, of course it's confiscated!\\nThink about the neighbors for once!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -264,8 +264,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 60,
    "jp": "人間はこんなもの食べたり\\nしないし、匂いも\\n臭いだけなんだぞ？",
-   "en": "",
-   "status": "todo",
+   "en": "Humans don't eat stuff like this,\\nand to us it just stinks, okay?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -278,8 +278,8 @@
    "speaker": "まろん",
    "orig_len": 51,
    "jp": "はううん……ちぇ、ちぇっかく、\\n焼いちゃのにぃー……",
-   "en": "",
-   "status": "todo",
+   "en": "Awwww... And I cooked it sho nicely tooo...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -292,8 +292,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 49,
    "jp": "まったく……後々説明して回るの、\\n大変そうだな……",
-   "en": "",
-   "status": "todo",
+   "en": "Good grief... Explaining this to the\\nneighbors later is gonna be a nightmare...",
+   "status": "done",
    "notes": ""
   }
  ]

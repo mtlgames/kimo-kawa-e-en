@@ -14,8 +14,8 @@
    "speaker": "ドリス",
    "orig_len": 45,
    "jp": "アノ……コレ、\\nワタシカラの誕生日ノオ祝イ……",
-   "en": "",
-   "status": "todo",
+   "en": "Um... This is a birthday gift from me...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -28,8 +28,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 47,
    "jp": "わあ、なんだかわざわざ悪いな、\\nサンキュ、ドリス",
-   "en": "",
-   "status": "todo",
+   "en": "Whoa, you didn't have to go\\nto the trouble! Thanks, Doris.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,8 +42,8 @@
    "speaker": "ドリス",
    "orig_len": 8,
    "jp": "イエイエ",
-   "en": "",
-   "status": "todo",
+   "en": "Not at all.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -56,8 +56,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 24,
    "jp": "何が入ってるんだろう……",
-   "en": "",
-   "status": "todo",
+   "en": "Wonder what's inside...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -70,8 +70,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 4,
    "jp": "！！",
-   "en": "",
-   "status": "todo",
+   "en": "!!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -84,8 +84,8 @@
    "speaker": "ドリス",
    "orig_len": 26,
    "jp": "気ニ入ッテイタダケマシタ？",
-   "en": "",
-   "status": "todo",
+   "en": "Is it to your liking?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -98,8 +98,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 25,
    "jp": "あ……ああ。\\nサンキュ……",
-   "en": "",
-   "status": "todo",
+   "en": "Y-Yeah... Thanks...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -112,8 +112,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 64,
    "jp": "あー、びっくりした。\\n腕のパーツを\\nリボンつきでもらってもなあ……",
-   "en": "",
-   "status": "todo",
+   "en": "Man, that scared the daylights out\\nof me. What am I supposed to do with\\na spare arm part wrapped in a ribbon...",
+   "status": "done",
    "notes": ""
   }
  ]

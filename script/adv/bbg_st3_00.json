@@ -14,8 +14,8 @@
    "speaker": "珊瑚（さんご）",
    "orig_len": 72,
    "jp": "お、あるある。今の時期はみんな\\n熱心にお参りする人が多いから、\\n助かるなあ",
-   "en": "",
-   "status": "todo",
+   "en": "Ooh, jackpot! So many people come to\\npray this time of year--what a lifesaver!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -28,8 +28,8 @@
    "speaker": "珊瑚（さんご）",
    "orig_len": 36,
    "jp": "それじゃあ、いただきま～す。あ～……",
-   "en": "",
-   "status": "todo",
+   "en": "Well then, time to dig in~ Ahh...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,8 +42,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 6,
    "jp": "こら！",
-   "en": "",
-   "status": "todo",
+   "en": "Hey!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -56,8 +56,8 @@
    "speaker": "珊瑚（さんご）",
    "orig_len": 10,
    "jp": "うわあっ！",
-   "en": "",
-   "status": "todo",
+   "en": "Waaah!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -70,8 +70,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 43,
    "jp": "だめじゃないか、\\nお供え物勝手に食べちゃ……",
-   "en": "",
-   "status": "todo",
+   "en": "You can't just eat\\nofferings without asking...!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -84,8 +84,8 @@
    "speaker": "珊瑚（さんご）",
    "orig_len": 60,
    "jp": "だって、結局お供えって、\\nそのまま放置して\\n捨てちゃうじゃんか",
-   "en": "",
-   "status": "todo",
+   "en": "Come on, offerings just get left\\nsitting there and thrown out anyway!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -98,8 +98,8 @@
    "speaker": "珊瑚（さんご）",
    "orig_len": 96,
    "jp": "食べたほうがお供えも無駄になら\\nないし、珊瑚のおなかも膨れるし、\\nどっちにとってもオッケーじゃんか",
-   "en": "",
-   "status": "todo",
+   "en": "If I eat 'em, they don't go\\nto waste AND Sango's tummy\\ngets full! It's a win-win, isn't it?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -111,8 +111,8 @@
    "choice_count": 2,
    "orig_len": 68,
    "jp": "【さて、どうしようか…】\\n珊瑚の言うことに同意する\\nとにかくやめさせる",
-   "en": "",
-   "status": "todo",
+   "en": "[Now, what to do...]\\nAgree with Sango\\nStop her anyway",
+   "status": "done",
    "notes": ""
   },
   {
@@ -125,8 +125,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 68,
    "jp": "まあなあ。確かにお供えモンって、\\n最終的には捨てちゃうことが\\n多いよな",
-   "en": "",
-   "status": "todo",
+   "en": "Well, fair enough. Offerings really do end\\nup getting thrown away most of the time.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,8 +139,8 @@
    "speaker": "珊瑚（さんご）",
    "orig_len": 37,
    "jp": "でしょ？　\\n珊瑚、もったいなくってさあ",
-   "en": "",
-   "status": "todo",
+   "en": "Right? Sango just hates\\nseeing it go to waste!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -153,8 +153,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 58,
    "jp": "そうだよなあ。\\n仕方ない、せっかくだから\\n活用させてもらうか",
-   "en": "",
-   "status": "todo",
+   "en": "True... Guess we might as well put\\nthem to good use while we're here.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -167,8 +167,8 @@
    "speaker": "珊瑚（さんご）",
    "orig_len": 8,
    "jp": "やった！",
-   "en": "",
-   "status": "todo",
+   "en": "Score!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -181,8 +181,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 47,
    "jp": "でも、持って行く前にちゃんと\\nお参りするんだぞ？",
-   "en": "",
-   "status": "todo",
+   "en": "Make sure you say a proper prayer\\nbefore taking anything, okay?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -195,8 +195,8 @@
    "speaker": "珊瑚（さんご）",
    "orig_len": 14,
    "jp": "うん、わかった",
-   "en": "",
-   "status": "todo",
+   "en": "Okay, got it!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -209,8 +209,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 74,
    "jp": "だからって、いつから真夏の\\n炎天下に放置してあるのか\\n判らないものを食うなよ",
-   "en": "",
-   "status": "todo",
+   "en": "Even so, don't eat stuff when you\\nhave no idea how long it's been\\nbaking in the blazing summer sun!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -223,8 +223,8 @@
    "speaker": "珊瑚（さんご）",
    "orig_len": 14,
    "jp": "だってさー……",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah, but...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -237,8 +237,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 52,
    "jp": "おなか壊したー、\\nじゃすまなくなることも\\nあるんだぞ？",
-   "en": "",
-   "status": "todo",
+   "en": "You could end up way worse off than\\njust an upset stomach, you know!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -251,8 +251,8 @@
    "speaker": "珊瑚（さんご）",
    "orig_len": 22,
    "jp": "うっ……そ、それはやだ",
-   "en": "",
-   "status": "todo",
+   "en": "Urk... Th-That doesn't sound good.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -265,8 +265,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 39,
    "jp": "ごはんならうちで、\\nなんか作ってやるから",
-   "en": "",
-   "status": "todo",
+   "en": "If you want food, I'll make you\\nsomething back at my place.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -279,8 +279,8 @@
    "speaker": "珊瑚（さんご）",
    "orig_len": 49,
    "jp": "でも……おなか空きすぎて、\\n家まで耐えられないよ～",
-   "en": "",
-   "status": "todo",
+   "en": "But... I'm so hungry I can't make\\nit all the way to your house~",
+   "status": "done",
    "notes": ""
   },
   {
@@ -293,8 +293,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 56,
    "jp": "頑張れ、珊瑚。\\nうちまでそんなに遠くないから。\\nさ、行こう",
-   "en": "",
-   "status": "todo",
+   "en": "Hang in there, Sango. My place\\nisn't that far. Come on, let's go.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -307,8 +307,8 @@
    "speaker": "珊瑚（さんご）",
    "orig_len": 8,
    "jp": "う、うん",
-   "en": "",
-   "status": "todo",
+   "en": "O-Okay.",
+   "status": "done",
    "notes": ""
   }
  ]

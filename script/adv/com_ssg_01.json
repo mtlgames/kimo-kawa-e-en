@@ -14,8 +14,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 30,
    "jp": "それじゃあ、珊瑚についていくよ",
-   "en": "",
-   "status": "todo",
+   "en": "Alright then, I'll go with Sango.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -28,8 +28,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 14,
    "jp": "ぐ、ぐぐっ……",
-   "en": "",
-   "status": "todo",
+   "en": "G-Grr...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,8 +42,8 @@
    "speaker": "珊瑚（さんご）",
    "orig_len": 26,
    "jp": "うん、それじゃ行こう、海夢",
-   "en": "",
-   "status": "todo",
+   "en": "Awesome, let's go, Kaimu!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -56,8 +56,8 @@
    "speaker": "珊瑚（さんご）",
    "orig_len": 50,
    "jp": "見てみて！　\\nあそこにワサビの葉が\\nたくさんあるよ！",
-   "en": "",
-   "status": "todo",
+   "en": "Look, look! There's tons of\\nwasabi leaves over there!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -70,8 +70,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 12,
    "jp": "おお、本当だ",
-   "en": "",
-   "status": "todo",
+   "en": "Whoa, you're right.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -84,8 +84,8 @@
    "speaker": "珊瑚（さんご）",
    "orig_len": 19,
    "jp": "やったね。\\n早速……",
-   "en": "",
-   "status": "todo",
+   "en": "Sweet! Let's get right to...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -98,8 +98,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 37,
    "jp": "あっ、珊瑚のやつ、\\n見境なく採ってるぞ",
-   "en": "",
-   "status": "todo",
+   "en": "Whoa, Sango's just picking\\neverything in sight!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -111,8 +111,8 @@
    "choice_count": 2,
    "orig_len": 40,
    "jp": "【見境なく獲ってるぞ】\\n叱る\\nフォローする",
-   "en": "",
-   "status": "todo",
+   "en": "[She's picking everything in sight]\\nScold her\\nQuietly help her out",
+   "status": "done",
    "notes": ""
   },
   {
@@ -125,8 +125,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 62,
    "jp": "あっ、こら、珊瑚！　\\nそんなに見境なく葉を\\nむしっちゃダメだろ！",
-   "en": "",
-   "status": "todo",
+   "en": "H-Hey, Sango! You can't just\\nrip off every leaf in sight!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,8 +139,8 @@
    "speaker": "珊瑚（さんご）",
    "orig_len": 4,
    "jp": "え？",
-   "en": "",
-   "status": "todo",
+   "en": "Huh?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -153,8 +153,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 39,
    "jp": "適当にむしり採ったら、\\n枯れちゃうだろ。",
-   "en": "",
-   "status": "todo",
+   "en": "If you just tear 'em off\\ncarelessly, the plant'll die.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -167,8 +167,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 51,
    "jp": "そこは獲る葉と採らない葉を\\nちゃんと決めていかないと",
-   "en": "",
-   "status": "todo",
+   "en": "You've gotta carefully decide which\\nleaves to pick and which ones to leave.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -181,8 +181,8 @@
    "speaker": "珊瑚（さんご）",
    "orig_len": 26,
    "jp": "ふ、ふーん。そうなんだ……",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, r-really? Didn't know that...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -195,8 +195,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 68,
    "jp": "ワサビの場合、採る葉も、\\nまた生えてくるように\\n根っこは残しておくんだ",
-   "en": "",
-   "status": "todo",
+   "en": "With wasabi, you're supposed to leave\\nthe roots behind so the leaves grow back.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -209,8 +209,8 @@
    "speaker": "珊瑚（さんご）",
    "orig_len": 20,
    "jp": "わあ、海夢詳しいねえ",
-   "en": "",
-   "status": "todo",
+   "en": "Whoa, you know your stuff, Kaimu!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -223,8 +223,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 56,
    "jp": "さっき先生がそうやって\\n話してたじゃないか。\\nまったく……",
-   "en": "",
-   "status": "todo",
+   "en": "The teacher literally just explained\\nthat a minute ago. Good grief...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -237,8 +237,8 @@
    "speaker": "珊瑚（さんご）",
    "orig_len": 6,
    "jp": "てへへ",
-   "en": "",
-   "status": "todo",
+   "en": "Tehehe!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -251,8 +251,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 76,
    "jp": "まあ、よっぽど楽しみに\\nしてたんだし、ここで注意して\\n水をさすのもなんだしなあ",
-   "en": "",
-   "status": "todo",
+   "en": "Well, she was really looking\\nforward to this, and I'd hate to\\nspoil her fun by lecturing her now.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -265,8 +265,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 49,
    "jp": "ここはうまいこと、\\nフォローしながら採っていくかな",
-   "en": "",
-   "status": "todo",
+   "en": "Guess I'll just quietly clean\\nup after her as we pick.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -279,8 +279,8 @@
    "speaker": "珊瑚（さんご）",
    "orig_len": 49,
    "jp": "わあい！　見て、海夢！　\\n珊瑚、こんなに採れたよ！",
-   "en": "",
-   "status": "todo",
+   "en": "Yay! Look, Kaimu! Look\\nhow much Sango picked!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -293,8 +293,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 22,
    "jp": "おお、たくさん採れたな",
-   "en": "",
-   "status": "todo",
+   "en": "Whoa, that's a huge haul.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -307,8 +307,8 @@
    "speaker": "珊瑚（さんご）",
    "orig_len": 41,
    "jp": "あれ、海夢は？　\\nほとんど採ってないじゃん",
-   "en": "",
-   "status": "todo",
+   "en": "Wait, what about you, Kaimu?\\nYou barely picked any!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -321,8 +321,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 72,
    "jp": "ま、まあな。\\nあはははは……でも、珊瑚が\\nいっぱい採ってるから、別にいいよ",
-   "en": "",
-   "status": "todo",
+   "en": "W-Well, yeah. Ahahaha... You picked\\nplenty anyway, Sango, so it's fine.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -335,8 +335,8 @@
    "speaker": "珊瑚（さんご）",
    "orig_len": 52,
    "jp": "そう？　\\nじゃ珊瑚、海夢の分も\\nたくさん採ってあげる！",
-   "en": "",
-   "status": "todo",
+   "en": "Really? Then Sango'll pick\\na ton for you too, Kaimu!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -349,8 +349,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 27,
    "jp": "あ、ありがとう。\\nははっ……",
-   "en": "",
-   "status": "todo",
+   "en": "Th-Thanks. Haha...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -363,8 +363,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 39,
    "jp": "フォローするってのも、\\nなかなか大変だな",
-   "en": "",
-   "status": "todo",
+   "en": "Looking out for her behind the\\nscenes is pretty tough work, huh.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -377,8 +377,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 53,
    "jp": "でも珊瑚、あんなに喜んでるし……\\nこういうのもいいよな",
-   "en": "",
-   "status": "todo",
+   "en": "Still, seeing Sango that happy...\\nI guess this isn't so bad.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -391,8 +391,8 @@
    "speaker": "珊瑚（さんご）",
    "orig_len": 72,
    "jp": "ほら見てよ、姶良。珊瑚、\\nこんなにたくさんワサビの\\n葉っぱを採っちゃった！",
-   "en": "",
-   "status": "todo",
+   "en": "Hey, look, Aira! Sango picked this\\nhuge bunch of wasabi leaves!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -405,8 +405,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 41,
    "jp": "あたしはミツバを、\\nたくさん採ってきたわよ",
-   "en": "",
-   "status": "todo",
+   "en": "Well, I picked plenty of mitsuba myself!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -419,8 +419,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 37,
    "jp": "ふたりとも、\\nたくさん採れてよかったな",
-   "en": "",
-   "status": "todo",
+   "en": "Good thing you both got such a big haul.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -433,8 +433,8 @@
    "speaker": "珊瑚（さんご）",
    "orig_len": 6,
    "jp": "うん！",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -447,8 +447,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 22,
    "jp": "……あれ。海夢の分は？",
-   "en": "",
-   "status": "todo",
+   "en": "...Wait. Where's yours, Kaimu?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -461,8 +461,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 41,
    "jp": "あ、俺？　\\n俺は……結局採らなかったんだ。",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, me? I... didn't end up picking any.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -475,8 +475,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 43,
    "jp": "どうせみんなたくさん\\n獲ってくると思ったから",
-   "en": "",
-   "status": "todo",
+   "en": "I figured everyone else\\nwould gather plenty anyway.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -489,8 +489,8 @@
    "speaker": "珊瑚（さんご）",
    "orig_len": 22,
    "jp": "えー、せっかく来たのに",
-   "en": "",
-   "status": "todo",
+   "en": "Aww, after coming all the way out here?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -503,8 +503,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 16,
    "jp": "もったいないなー",
-   "en": "",
-   "status": "todo",
+   "en": "What a waste...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -517,8 +517,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 56,
    "jp": "いいよ。\\n二人が楽しんでる顔が見れたから、\\n俺はそれで満足",
-   "en": "",
-   "status": "todo",
+   "en": "It's fine. Seeing you two having\\nfun is more than enough for me.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -531,8 +531,8 @@
    "speaker": "珊瑚（さんご）",
    "orig_len": 17,
    "jp": "そっかあ。\\nえへへ",
-   "en": "",
-   "status": "todo",
+   "en": "Really? Ehehe.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -545,8 +545,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 6,
    "jp": "……っ",
-   "en": "",
-   "status": "todo",
+   "en": "...!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -559,8 +559,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 47,
    "jp": "さ、そろそろ戻ろうぜ。\\nみんなが待ってるだろうし",
-   "en": "",
-   "status": "todo",
+   "en": "Come on, let's head back.\\nEveryone's probably waiting.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -573,8 +573,8 @@
    "speaker": "珊瑚（さんご）",
    "orig_len": 6,
    "jp": "うん！",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah!",
+   "status": "done",
    "notes": ""
   }
  ]

@@ -14,8 +14,8 @@
    "speaker": "？",
    "orig_len": 82,
    "jp": "少年よ、きこえるか！\\nどうやらフロイラインをゲットする\\nのに苦労しているようだなっ！",
-   "en": "",
-   "status": "todo",
+   "en": "Hey kid, can you hear me?!\\nSounds like you're having a tough\\ntime winning over your Fraulein!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -28,8 +28,8 @@
    "speaker": "？",
    "orig_len": 74,
    "jp": "おれさまのミラクルパワーで\\nダイスをもう一回振れるように\\nしてやるんだぜっ！",
-   "en": "",
-   "status": "todo",
+   "en": "With yours truly's Miracle Power, I'll let\\nyou roll the die one extra time, yeah!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,8 +42,8 @@
    "speaker": "？",
    "orig_len": 92,
    "jp": "振ったサイコロが止まったら、\\nタイミングよくもう一回ボタンを\\n押すか、画面をタッチするんだぜっ",
-   "en": "",
-   "status": "todo",
+   "en": "When the die you rolled stops, time it right\\nand hit the button again or tap the screen!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -56,8 +56,8 @@
    "speaker": "？",
    "orig_len": 53,
    "jp": "これでお目当てのフロイラインに\\n一歩近づけるはずだぜっ",
-   "en": "",
-   "status": "todo",
+   "en": "That'll get you one step closer to\\nthe Fraulein you've got your eye on!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -70,8 +70,8 @@
    "speaker": "？",
    "orig_len": 57,
    "jp": "むむっ、ＳＯＳ信号キャーッチ！\\n少年よ、待たせたんだぜっ！",
-   "en": "",
-   "status": "todo",
+   "en": "Mm-hm! SOS signal receeeived!\\nSorry to keep you waiting, kid!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -84,8 +84,8 @@
    "speaker": "？",
    "orig_len": 72,
    "jp": "お目当てのフロイラインに\\n近づくためにはくじけない\\nアタックが必要なんだぜ",
-   "en": "",
-   "status": "todo",
+   "en": "To get close to your dream\\nFraulein, you gotta keep charging\\nin without ever giving up!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -98,8 +98,8 @@
    "speaker": "？",
    "orig_len": 68,
    "jp": "そんな君のために、サイコロの\\n振れる回数を一回増やして\\nおいたんだぜっ",
-   "en": "",
-   "status": "todo",
+   "en": "So just for you, I bumped up the number\\nof times you can roll the die by one!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -112,8 +112,8 @@
    "speaker": "？",
    "orig_len": 28,
    "jp": "じゃぁな！幸運を祈ってるぜ！",
-   "en": "",
-   "status": "todo",
+   "en": "See ya! Wishing you good luck!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,8 +126,8 @@
    "speaker": "？",
    "orig_len": 59,
    "jp": "むっ、君が彼の言っていた少年か\\n君の事は彼から伝え聞いている",
-   "en": "",
-   "status": "todo",
+   "en": "Hmph, so you are the boy he spoke of.\\nI have heard all about you from him.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -140,8 +140,8 @@
    "speaker": "？",
    "orig_len": 47,
    "jp": "私は彼よりもパワフルな\\nパーワーを持っているのだ",
-   "en": "",
-   "status": "todo",
+   "en": "I possess an even more\\npowerful poweeer than he does.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "？",
    "orig_len": 47,
    "jp": "君のサイコロをもう一回\\n振れるようにして進ぜよう",
-   "en": "",
-   "status": "todo",
+   "en": "Allow me to grant you one\\nadditional roll of your die.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -168,8 +168,8 @@
    "speaker": "？",
    "orig_len": 53,
    "jp": "これでお目当てのフロイラインに\\n一歩近づけるはずだぜっ",
-   "en": "",
-   "status": "todo",
+   "en": "That'll get you one step closer to\\nthe Fraulein you've got your eye on!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -182,8 +182,8 @@
    "speaker": "？",
    "orig_len": 51,
    "jp": "……さぁ、これで更に\\nサイコロを振れるようになったぞ",
-   "en": "",
-   "status": "todo",
+   "en": "...Now then, you can roll\\nthe die even more times.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -196,8 +196,8 @@
    "speaker": "？",
    "orig_len": 12,
    "jp": "頑張るがいい",
-   "en": "",
-   "status": "todo",
+   "en": "Do your best.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -210,8 +210,8 @@
    "speaker": "？",
    "orig_len": 8,
    "jp": "……ふむ",
-   "en": "",
-   "status": "todo",
+   "en": "...Hmm.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -224,8 +224,8 @@
    "speaker": "？",
    "orig_len": 70,
    "jp": "「回数を増やしてやろう」\\nと思った時には、既に行動は\\n終わっているのだよ",
-   "en": "",
-   "status": "todo",
+   "en": "By the time I think \"I shall grant him\\nanother roll,\" the deed is already done.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -238,8 +238,8 @@
    "speaker": "？",
    "orig_len": 56,
    "jp": "さぁ頑張るのだ。\\nそろそろ私の力も\\n及ばなくなってきた……",
-   "en": "",
-   "status": "todo",
+   "en": "Now, give it your all. Even\\nmy power is nearing its limit...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -252,8 +252,8 @@
    "speaker": "？",
    "orig_len": 70,
    "jp": "少年よ、また会ったな！\\nパワーアップしておれさまが\\n戻ってきたんだぜっ！",
-   "en": "",
-   "status": "todo",
+   "en": "We meet again, kid! Yours\\ntruly is back and powered up!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -266,8 +266,8 @@
    "speaker": "？",
    "orig_len": 46,
    "jp": "更に君のサイコロ回数を\\n1回増やしてやるんだぜ！",
-   "en": "",
-   "status": "todo",
+   "en": "I'll add yet another die roll to your count!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -280,8 +280,8 @@
    "speaker": "？",
    "orig_len": 47,
    "jp": "これで大分有利になったんだぜっ！\\nがんばれよっ！",
-   "en": "",
-   "status": "todo",
+   "en": "That gives you a huge edge now! Go get 'em!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -294,8 +294,8 @@
    "speaker": "？",
    "orig_len": 59,
    "jp": "……ふむ、彼に負けることなく、\\n私も力を強化して帰ってきたぞ",
-   "en": "",
-   "status": "todo",
+   "en": "...Hmm. Not to be outdone by him, I too\\nhave returned with enhanced power.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -308,8 +308,8 @@
    "speaker": "？",
    "orig_len": 59,
    "jp": "もう君は、１５回もこのゲームを\\nクリアしているのか……流石だ",
-   "en": "",
-   "status": "todo",
+   "en": "You have already cleared this\\ngame 15 times...? Impressive indeed.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -322,8 +322,8 @@
    "speaker": "？",
    "orig_len": 55,
    "jp": "その努力を認め、さらにサイコロを\\n振る回数を増やそう……",
-   "en": "",
-   "status": "todo",
+   "en": "In recognition of your dedication, I shall\\nincrease your die rolls once more...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -336,8 +336,8 @@
    "speaker": "？",
    "orig_len": 64,
    "jp": "ヘイ少年！\\nもう何回繰り返しこのゲームを\\n遊んでくれてるんだぜっ？",
-   "en": "",
-   "status": "todo",
+   "en": "Hey, kid! Just how many times have\\nyou replayed this game by now?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -350,8 +350,8 @@
    "speaker": "？",
    "orig_len": 88,
    "jp": "その感謝の気持ちとしてやってきた\\nこのサイコロ回数増加キャンペーン\\nだが、今回でおわりだ！",
-   "en": "",
-   "status": "todo",
+   "en": "This bonus die-roll campaign has\\nbeen our way of saying thanks,\\nand this is the grand finale!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -364,8 +364,8 @@
    "speaker": "？",
    "orig_len": 98,
    "jp": "これで６回も振りなおせるんだぜっ\\nよっぽど不運じゃなきゃ、お目当ての\\nフロイラインと近づけるんだぜ！",
-   "en": "",
-   "status": "todo",
+   "en": "Now you can reroll 6 whole times!\\nUnless you're super unlucky,\\nyou'll get close to your Fraulein!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -378,8 +378,8 @@
    "speaker": "？",
    "orig_len": 41,
    "jp": "じゃぁ、おれさまたちの役目は\\nこれまでだ！",
-   "en": "",
-   "status": "todo",
+   "en": "Well then, our job here is done!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -392,8 +392,8 @@
    "speaker": "？",
    "orig_len": 54,
    "jp": "あとは、自らのパワーで\\n頑張ってほしいんだぜ！\\nアバヨ！",
-   "en": "",
-   "status": "todo",
+   "en": "From here on, give it your all with\\nyour own power! Catch ya later!",
+   "status": "done",
    "notes": ""
   }
  ]

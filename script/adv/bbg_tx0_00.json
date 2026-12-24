@@ -14,8 +14,8 @@
    "speaker": "珊瑚（さんご）",
    "orig_len": 54,
    "jp": "ねえねえ、海夢！\\n今日のごはんは、\\nいったい何にするの？",
-   "en": "",
-   "status": "todo",
+   "en": "Hey, hey, Kaimu! What are we eating today?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -28,8 +28,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 61,
    "jp": "そうだなあ……どうしようか。\\n珊瑚は、何か食べたいものあるか？",
-   "en": "",
-   "status": "todo",
+   "en": "Hmm, let's see... Anything\\nyou feel like eating, Sango?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,8 +42,8 @@
    "speaker": "珊瑚（さんご）",
    "orig_len": 24,
    "jp": "うーんと……ねこまんま！",
-   "en": "",
-   "status": "todo",
+   "en": "Hmm... Neko-manma!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -56,8 +56,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 6,
    "jp": "はい？",
-   "en": "",
-   "status": "todo",
+   "en": "Come again?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -70,8 +70,8 @@
    "speaker": "珊瑚（さんご）",
    "orig_len": 28,
    "jp": "珊瑚、ねこまんまが食べたい！",
-   "en": "",
-   "status": "todo",
+   "en": "Sango wants neko-manma!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -84,8 +84,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 94,
    "jp": "……そんなんでいいのか？　\\nどうせうちで一緒に食べるんだから\\nもう少しちゃんとしたおかずとか……",
-   "en": "",
-   "status": "todo",
+   "en": "...Are you sure that's enough? Since\\nwe're eating at my place anyway,\\nhow about some proper side dishes...?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -98,8 +98,8 @@
    "speaker": "珊瑚（さんご）",
    "orig_len": 64,
    "jp": "んー、ほかのおかずはおかずで\\n食べたいけど、\\nねこまんまが食べたい",
-   "en": "",
-   "status": "todo",
+   "en": "Well, I wanna eat other dishes too,\\nsure, but I really want neko-manma!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -112,8 +112,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 86,
    "jp": "そうか？　珊瑚がそれでいいなら、\\nそれでもいいけど……でも\\nそれじゃあ俺が物足りないなあ",
-   "en": "",
-   "status": "todo",
+   "en": "Really? If that's fine by you,\\nSango, then sure... Still, that\\nwon't be enough to fill ME up.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,8 +126,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 32,
    "jp": "なんか適当な惣菜でも買って帰るか",
-   "en": "",
-   "status": "todo",
+   "en": "Guess I'll grab some deli\\nfood to bring home too.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -140,8 +140,8 @@
    "speaker": "珊瑚（さんご）",
    "orig_len": 4,
    "jp": "うん",
-   "en": "",
-   "status": "todo",
+   "en": "Okay.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "女の子",
    "orig_len": 30,
    "jp": "ねえねえ、これからどこ行こう？",
-   "en": "",
-   "status": "todo",
+   "en": "Hey, hey, where should we go next?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -168,8 +168,8 @@
    "speaker": "男の子",
    "orig_len": 59,
    "jp": "とりあえず、なんか飲まね？\\nオレめっちゃノド渇いてるんだけど",
-   "en": "",
-   "status": "todo",
+   "en": "Wanna grab something to\\ndrink first? I'm super thirsty.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -182,8 +182,8 @@
    "speaker": "女の子",
    "orig_len": 49,
    "jp": "そだね、じゃあそこの\\nハンバーガー屋にでも入ろうか",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah, sure! Let's pop into\\nthat burger joint over there.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -196,8 +196,8 @@
    "speaker": "男の子",
    "orig_len": 4,
    "jp": "ああ",
-   "en": "",
-   "status": "todo",
+   "en": "Sounds good.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -210,8 +210,8 @@
    "speaker": "珊瑚（さんご）",
    "orig_len": 8,
    "jp": "…………",
-   "en": "",
-   "status": "todo",
+   "en": "...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -224,8 +224,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 22,
    "jp": "ん？　珊瑚、どうした？",
-   "en": "",
-   "status": "todo",
+   "en": "Hm? What's up, Sango?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -238,8 +238,8 @@
    "speaker": "珊瑚（さんご）",
    "orig_len": 37,
    "jp": "あの、ちょっと前を歩いてる\\n二人組……",
-   "en": "",
-   "status": "todo",
+   "en": "Those two walking just ahead of us...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -252,8 +252,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 31,
    "jp": "あのカップルが\\nどうかしたのか？",
-   "en": "",
-   "status": "todo",
+   "en": "What about that couple?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -266,8 +266,8 @@
    "speaker": "珊瑚（さんご）",
    "orig_len": 45,
    "jp": "二人で腕を組んでさ、\\nなんだか楽しそうだなって",
-   "en": "",
-   "status": "todo",
+   "en": "Walking arm-in-arm like that... they\\nsure look like they're having fun.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -280,8 +280,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 10,
    "jp": "そうだなあ",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah, they do.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -294,8 +294,8 @@
    "speaker": "珊瑚（さんご）",
    "orig_len": 37,
    "jp": "……やっぱり、\\nああいうのがいいのか？",
-   "en": "",
-   "status": "todo",
+   "en": "...So you really like that sort of thing too?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -308,8 +308,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 4,
    "jp": "え？",
-   "en": "",
-   "status": "todo",
+   "en": "Huh?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -321,8 +321,8 @@
    "choice_count": 2,
    "orig_len": 44,
    "jp": "【さて、どうしようか…】\\nそうだなあ\\n別に……",
-   "en": "",
-   "status": "todo",
+   "en": "[Now, what to do...]\\nYeah, kind of\\nNot really...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -335,8 +335,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 56,
    "jp": "そうだなあ。\\nうらやましくないっていったら、\\n嘘になるよな",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah, kind of. I'd be lying if\\nI said I wasn't a little jealous.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -349,8 +349,8 @@
    "speaker": "珊瑚（さんご）",
    "orig_len": 20,
    "jp": "ふーん……そうなんだ",
-   "en": "",
-   "status": "todo",
+   "en": "Hmm... Is that right?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -363,8 +363,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 47,
    "jp": "でも俺には、まだまだ\\n早い気も……って、うわっ！",
-   "en": "",
-   "status": "todo",
+   "en": "Still, I feel like it's way\\ntoo early for me--Whoa!!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -377,8 +377,8 @@
    "speaker": "珊瑚（さんご）",
    "orig_len": 14,
    "jp": "これで、どう？",
-   "en": "",
-   "status": "todo",
+   "en": "How's this?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -391,8 +391,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 20,
    "jp": "ど、どうって……！？",
-   "en": "",
-   "status": "todo",
+   "en": "Wh-What do you mean, \"how's this\"?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -405,8 +405,8 @@
    "speaker": "珊瑚（さんご）",
    "orig_len": 33,
    "jp": "一緒に腕組んで、\\n楽しくいこうよ！",
-   "en": "",
-   "status": "todo",
+   "en": "Let's walk arm-in-arm and have fun too!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -419,8 +419,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 50,
    "jp": "え！？　\\nえっと、珊瑚……う、腕に、\\nむむむ、胸がっ",
-   "en": "",
-   "status": "todo",
+   "en": "Wh-What?! Uh, Sango... y-your\\nch-ch-chest is pressing against my arm...!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -433,8 +433,8 @@
    "speaker": "珊瑚（さんご）",
    "orig_len": 41,
    "jp": "さー、一緒に楽しく、\\n惣菜買いに、ゴーっ！",
-   "en": "",
-   "status": "todo",
+   "en": "Come on, let's go buy deli food\\ntogether and have a blast! Charge!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -447,8 +447,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 92,
    "jp": "き、気にしてないのかよ！　で、\\nでもやわらかくて気持ちいいから、\\nもうすこし、このままでも……",
-   "en": "",
-   "status": "todo",
+   "en": "Sh-She doesn't even care?! W-Well,\\nit IS soft and feels nice, so maybe\\njust a little longer like this...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -461,8 +461,8 @@
    "speaker": "珊瑚（さんご）",
    "orig_len": 46,
    "jp": "もー、\\nなにボーっとつっ立ってるの？\\n早く早くっ",
-   "en": "",
-   "status": "todo",
+   "en": "Come on, why're you just standing\\nthere spacing out? Hurry, hurry!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -475,8 +475,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 12,
    "jp": "お、おうっ！",
-   "en": "",
-   "status": "todo",
+   "en": "R-Right!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -489,8 +489,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 22,
    "jp": "少しは反省しただろう。",
-   "en": "",
-   "status": "todo",
+   "en": "Guess you've learned your lesson a little.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -503,8 +503,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 51,
    "jp": "別に……俺、まだそういうの、\\nあんまり興味ないしなあ",
-   "en": "",
-   "status": "todo",
+   "en": "Not really... I'm not really\\ninto that kind of stuff yet.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -517,8 +517,8 @@
    "speaker": "珊瑚（さんご）",
    "orig_len": 14,
    "jp": "そ、そうなんだ",
-   "en": "",
-   "status": "todo",
+   "en": "O-Oh, I see.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -531,8 +531,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 35,
    "jp": "なんだか腕組んでると\\n暑苦しそうだし",
-   "en": "",
-   "status": "todo",
+   "en": "Walking arm-in-arm just looks\\nkinda hot and stuffy anyway.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -545,8 +545,8 @@
    "speaker": "珊瑚（さんご）",
    "orig_len": 14,
    "jp": "ふ、ふうん……",
-   "en": "",
-   "status": "todo",
+   "en": "H-Huh...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -559,8 +559,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 55,
    "jp": "さ、さっさと惣菜買ってうちに\\n帰ろうぜ。俺、腹減ってきた",
-   "en": "",
-   "status": "todo",
+   "en": "Come on, let's grab some deli food\\nand head home. I'm getting hungry.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -573,8 +573,8 @@
    "speaker": "珊瑚（さんご）",
    "orig_len": 45,
    "jp": "そうだね。行こっ。\\n珊瑚も、おなか空いちゃった",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah, let's go. Sango's getting hungry too.",
+   "status": "done",
    "notes": ""
   }
  ]

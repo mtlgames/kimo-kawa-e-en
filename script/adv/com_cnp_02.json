@@ -14,8 +14,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 8,
    "jp": "お、赤だ",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, I got Red.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -28,8 +28,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 41,
    "jp": "やった！　\\nじゃああたしと同じ班ってことね",
-   "en": "",
-   "status": "todo",
+   "en": "Yes! That means we're on the same team!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,8 +42,8 @@
    "speaker": "珊瑚（さんご）",
    "orig_len": 32,
    "jp": "えーっ、珊瑚だけ、違う班なの！？",
-   "en": "",
-   "status": "todo",
+   "en": "Whaaat?! Sango's the only\\none on a different team?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -56,8 +56,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 72,
    "jp": "まあくじ引きだから仕方がないさ。\\n珊瑚たちの班の出し物、\\n楽しみにしてるよ",
-   "en": "",
-   "status": "todo",
+   "en": "Can't help it, it's a random draw. I'm\\nlooking forward to your team's act, Sango.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -70,8 +70,8 @@
    "speaker": "珊瑚（さんご）",
    "orig_len": 16,
    "jp": "わ、わかったよぅ",
-   "en": "",
-   "status": "todo",
+   "en": "F-Fine, I got it...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -84,8 +84,8 @@
    "speaker": "生徒Ａ",
    "orig_len": 49,
    "jp": "それでは次は、白チームによる\\nファイアーダンスです",
-   "en": "",
-   "status": "todo",
+   "en": "Next up, we have a fire\\ndance by the White Team!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -98,8 +98,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 19,
    "jp": "ええっ！？\\n本当！？",
-   "en": "",
-   "status": "todo",
+   "en": "Whaaat?! Seriously?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -112,8 +112,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 48,
    "jp": "練習時間\\n１時間もなかったけど……\\n大丈夫なのか？",
-   "en": "",
-   "status": "todo",
+   "en": "They had less than an hour to\\npractice... Is she gonna be okay?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,8 +126,8 @@
    "speaker": "生徒Ａ",
    "orig_len": 36,
    "jp": "それでは\\n白チームのみなさん\\nどうぞー",
-   "en": "",
-   "status": "todo",
+   "en": "Alright, White Team, you're up!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -140,8 +140,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 22,
    "jp": "あっ、出てきた出てきた",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, here they come.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "珊瑚（さんご）",
    "orig_len": 8,
    "jp": "…………",
-   "en": "",
-   "status": "todo",
+   "en": "...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -168,8 +168,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 26,
    "jp": "ああっ、やっぱり緊張してる",
-   "en": "",
-   "status": "todo",
+   "en": "Oh no, she really IS nervous.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -182,8 +182,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 16,
    "jp": "大丈夫かなあ……",
-   "en": "",
-   "status": "todo",
+   "en": "Hope she'll be alright...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -195,8 +195,8 @@
    "choice_count": 2,
    "orig_len": 58,
    "jp": "【なんとかしないとなあ……】\\n声援を飛ばす\\nアドバイスを送る",
-   "en": "",
-   "status": "todo",
+   "en": "[Gotta do something...]\\nCheer her on\\nGive her advice",
+   "status": "done",
    "notes": ""
   },
   {
@@ -209,8 +209,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 18,
    "jp": "珊瑚、がんばれーっ",
-   "en": "",
-   "status": "todo",
+   "en": "Go for it, Sango!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -223,8 +223,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 16,
    "jp": "珊瑚、ふぁいとー",
-   "en": "",
-   "status": "todo",
+   "en": "You got this, Sango!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -237,8 +237,8 @@
    "speaker": "珊瑚（さんご）",
    "orig_len": 16,
    "jp": "海夢……姶良……",
-   "en": "",
-   "status": "todo",
+   "en": "Kaimu... Aira...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -251,8 +251,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 24,
    "jp": "俺たち、ここにいるからな",
-   "en": "",
-   "status": "todo",
+   "en": "We're right here watching!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -265,8 +265,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 30,
    "jp": "安心して、演技すればいいからね",
-   "en": "",
-   "status": "todo",
+   "en": "Just relax and do your routine!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -279,8 +279,8 @@
    "speaker": "珊瑚（さんご）",
    "orig_len": 57,
    "jp": "ふたりが、そばにいてくれてる……\\nなんだか、安心してきた！",
-   "en": "",
-   "status": "todo",
+   "en": "You two are right here with me...\\nWhew, I feel way better already!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -293,8 +293,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 37,
    "jp": "おっ、なんか顔色が\\n明るくなってきたぞ",
-   "en": "",
-   "status": "todo",
+   "en": "Hey, she's looking a lot brighter already.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -307,8 +307,8 @@
    "speaker": "珊瑚（さんご）",
    "orig_len": 64,
    "jp": "うん、珊瑚、がんばる！　\\n海夢、姶良、ふたりとも\\nそこで見ててね！",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah, Sango's gonna nail this! Keep\\nwatching from right there, Kaimu, Aira!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -321,8 +321,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 52,
    "jp": "よーし、完全に緊張も\\n解けたみたいだな。\\nこれで安心だ",
-   "en": "",
-   "status": "todo",
+   "en": "Nice, looks like her nerves are\\ntotally gone. That's a relief.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -335,8 +335,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 37,
    "jp": "珊瑚、練習どおりにやれば、\\n大丈夫だぞ",
-   "en": "",
-   "status": "todo",
+   "en": "Sango, just do it like you\\npracticed and you'll be fine!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -349,8 +349,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 66,
    "jp": "そうそう。わたしたちを\\nニンジンやジャガイモだと\\n思ってればいいから",
-   "en": "",
-   "status": "todo",
+   "en": "That's right! Just pretend we're all\\na bunch of carrots and potatoes!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -363,8 +363,8 @@
    "speaker": "珊瑚（さんご）",
    "orig_len": 16,
    "jp": "海夢……姶良……",
-   "en": "",
-   "status": "todo",
+   "en": "Kaimu... Aira...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -377,8 +377,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 24,
    "jp": "頭の中でリズムをとって！",
-   "en": "",
-   "status": "todo",
+   "en": "Keep the beat in your head!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -391,8 +391,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 53,
    "jp": "いち、にい、さん、し、\\nいち、にぃ、さん、し……ってね",
-   "en": "",
-   "status": "todo",
+   "en": "One, two, three, four! One,\\ntwo, three, four... just like that!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -405,8 +405,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 51,
    "jp": "あとは思いっきりやるんだ！　\\n躊躇したら失敗するぞ！",
-   "en": "",
-   "status": "todo",
+   "en": "Then just go all out!\\nHesitate and you'll mess up!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -419,8 +419,8 @@
    "speaker": "珊瑚（さんご）",
    "orig_len": 45,
    "jp": "う、うん、わかった！　\\n珊瑚、がんばってみる！",
-   "en": "",
-   "status": "todo",
+   "en": "Y-Yeah, got it! Sango'll give it her best shot!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -433,8 +433,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 41,
    "jp": "よし、珊瑚の中から不安が\\n消えたみたいだな",
-   "en": "",
-   "status": "todo",
+   "en": "Nice, looks like Sango's\\nshook off all her jitters.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -447,8 +447,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 39,
    "jp": "あとは、珊瑚の実力を\\n信じて見守るだけね",
-   "en": "",
-   "status": "todo",
+   "en": "Now all we can do is trust\\nSango's skills and watch.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -461,8 +461,8 @@
    "speaker": "生徒Ａ",
    "orig_len": 33,
    "jp": "それでは始めてください。\\nどうぞ！",
-   "en": "",
-   "status": "todo",
+   "en": "Alright, whenever you're ready. Go!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -475,8 +475,8 @@
    "speaker": "珊瑚（さんご）",
    "orig_len": 24,
    "jp": "いっくよー！　それっ！！",
-   "en": "",
-   "status": "todo",
+   "en": "Here we go! Hiyah!!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -489,8 +489,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 8,
    "jp": "おおっ！",
-   "en": "",
-   "status": "todo",
+   "en": "Whoa!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -503,8 +503,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 12,
    "jp": "すごいわねっ",
-   "en": "",
-   "status": "todo",
+   "en": "Whoa, she's amazing!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -517,8 +517,8 @@
    "speaker": "珊瑚（さんご）",
    "orig_len": 20,
    "jp": "それそれそれそれっ！",
-   "en": "",
-   "status": "todo",
+   "en": "Hah, hah, hah, hah!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -531,8 +531,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 18,
    "jp": "おおっ、連続技だ！",
-   "en": "",
-   "status": "todo",
+   "en": "Whoa, a combo move!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -545,8 +545,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 49,
    "jp": "あの後ろでくるんって回すの、\\n結構大変そうよね……",
-   "en": "",
-   "status": "todo",
+   "en": "Spinning it behind her back like\\nthat looks seriously tough...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -559,8 +559,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 55,
    "jp": "本当、よくあの短時間で\\nこれだけできるようになったもんだ",
-   "en": "",
-   "status": "todo",
+   "en": "No kidding--how'd she get that\\ngood in such a short time?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -573,8 +573,8 @@
    "speaker": "珊瑚（さんご）",
    "orig_len": 24,
    "jp": "よーし、これで仕上げっ！",
-   "en": "",
-   "status": "todo",
+   "en": "Alright, time for the grand finale!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -587,8 +587,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 22,
    "jp": "すごいじゃないか、珊瑚",
-   "en": "",
-   "status": "todo",
+   "en": "That was awesome, Sango!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -601,8 +601,8 @@
    "speaker": "珊瑚（さんご）",
    "orig_len": 8,
    "jp": "えへへー",
-   "en": "",
-   "status": "todo",
+   "en": "Ehehe~",
+   "status": "done",
    "notes": ""
   },
   {
@@ -615,8 +615,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 20,
    "jp": "本当、びっくりしたわ",
-   "en": "",
-   "status": "todo",
+   "en": "Seriously, you blew me away!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -629,8 +629,8 @@
    "speaker": "珊瑚（さんご）",
    "orig_len": 47,
    "jp": "うん、珊瑚すっごい頑張った。\\nでも、楽しかったよ",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah, Sango worked super hard!\\nIt was a ton of fun, though!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -643,8 +643,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 41,
    "jp": "うんうん、いい思い出ができて、\\nよかったな",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah, glad you made a\\ngreat memory out of it.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -657,8 +657,8 @@
    "speaker": "珊瑚（さんご）",
    "orig_len": 6,
    "jp": "うん！",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -671,8 +671,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 70,
    "jp": "……にしても、林間学校で\\nファイアーダンスやらせるって、\\nどんな学校だよ",
-   "en": "",
-   "status": "todo",
+   "en": "...Still, what kind of school makes kids\\ndo a fire dance at Mountain Camp?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -685,8 +685,8 @@
    "speaker": "姶良（あいら）",
    "orig_len": 8,
    "jp": "……同意",
-   "en": "",
-   "status": "todo",
+   "en": "...Agreed.",
+   "status": "done",
    "notes": ""
   }
  ]

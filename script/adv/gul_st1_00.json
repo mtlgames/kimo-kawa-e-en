@@ -14,8 +14,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 18,
    "jp": "まろん……お前なあ",
-   "en": "",
-   "status": "todo",
+   "en": "Maron... seriously...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -28,8 +28,8 @@
    "speaker": "まろん",
    "orig_len": 12,
    "jp": "ん？　なに？",
-   "en": "",
-   "status": "todo",
+   "en": "Hm? What?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,8 +42,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 16,
    "jp": "何？　じゃなくて",
-   "en": "",
-   "status": "todo",
+   "en": "Don't \"what?\" me!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -56,8 +56,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 49,
    "jp": "遊んだおもちゃ、\\n全部散らかしっぱなしじゃないか！",
-   "en": "",
-   "status": "todo",
+   "en": "You left every single toy you played\\nwith scattered all over the floor!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -70,8 +70,8 @@
    "speaker": "まろん",
    "orig_len": 6,
    "jp": "そう？",
-   "en": "",
-   "status": "todo",
+   "en": "I did?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -84,8 +84,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 86,
    "jp": "そうなの。他のおもちゃで遊ぶ\\nときは、遊び終わったおもちゃを\\n一度片付けてからにしなさい",
-   "en": "",
-   "status": "todo",
+   "en": "Yes, you did! When you want to\\nplay with another toy, put away\\nthe ones you're done with first.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -98,8 +98,8 @@
    "speaker": "まろん",
    "orig_len": 24,
    "jp": "えー、ちゅかれるし、やだ",
-   "en": "",
-   "status": "todo",
+   "en": "Aww, that'sh tiring, I don't wanna!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -112,8 +112,8 @@
    "speaker": "海夢（かいむ）",
    "orig_len": 22,
    "jp": "『やだ』じゃなくて……",
-   "en": "",
-   "status": "todo",
+   "en": "Don't give me \"I don't wanna\"...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -126,8 +126,8 @@
    "speaker": "まろん",
    "orig_len": 26,
    "jp": "どうせ、また後であちょぶし",
-   "en": "",
-   "status": "todo",
+   "en": "I'm gonna play wif 'em again later anyway!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,8 +139,8 @@
    "choice_count": 2,
    "orig_len": 48,
    "jp": "【さて、どうしようか…】\\n大目にみる\\n片づけさせる",
-   "en": "",
-   "status": "todo",
+   "en": "[Now, what to do...]\\nLet it slide\\nMake her clean up",
+   "status": "done",
    "notes": ""
   }
  ]
