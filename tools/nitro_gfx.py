@@ -382,9 +382,8 @@ def import_bg(
         use_count[tid] = use_count.get(tid, 0) + 1
 
     next_tid = len(g.pixels) // 64
-    # On NDS hardware BG layers, palette index 0 is transparent; avoid mapping opaque pixels to 0
-    # when pal[0] duplicates another palette entry (e.g. stf_00..27 where pal[0] == pal[1] == black).
-    opaque_start = 1 if (transparent_zero or (len(pal) >= 2 and pal[0] in pal[1:])) else 0
+    # On NDS hardware BG layers, palette index 0 is ALWAYS transparent; never map opaque pixels to 0.
+    opaque_start = 1 if len(pal) >= 2 else 0
 
     for ty in range(th):
         for tx in range(tw):

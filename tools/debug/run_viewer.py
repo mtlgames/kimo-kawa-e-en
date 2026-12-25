@@ -24,6 +24,7 @@ import ndspy.rom
 ROOT = Path(__file__).resolve().parents[2]
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT / "tools"))
+import export_boxes  # noqa: E402
 from skill import SKILL  # noqa: E402
 
 
@@ -80,17 +81,22 @@ def extract_all_entries(rom_path: Path):
     return entries
 
 
-def extract_speaker_entries():
+def extract_speaker_entries(rom_path: Path):
     """45 speaker IDs (0..44) paired with a short placeholder line to preview every speaker name plate."""
+    # Detect whether LC12.NFTR supports ASCII (EN build) vs original JP ROM
+    rom = ndspy.rom.NintendoDSRom.fromFile(str(rom_path))
+    nftr_bytes = rom.getFileByName("LC12.NFTR")
+    is_en = (b"A" in nftr_bytes and len(nftr_bytes) > 139_812)
     out = []
     for spk in range(45):
+        raw = f"Speaker #{spk:02d} test line.".encode("ascii") if is_en else b"\x83\x65\x83\x58\x83\x67"
         out.append({
             "seq": spk,
             "id": f"speaker:{spk:02d}",
             "script": "speakers",
             "kind": "dlg",
             "arg": spk,
-            "raw": f"Speaker #{spk:02d}".encode("ascii") if False else b"\x83\x65\x83\x58\x83\x67",  # テスト
+            "raw": raw,
         })
     return out
 
@@ -113,13 +119,14 @@ def parse_ids(spec: str, total: int) -> list[int]:
     return out
 
 
-def write_lua_feed(path: Path, selected: list[dict]) -> None:
+def write_lua_feed(path: Path, selected: list[dict], hmap: dict[str, str]) -> None:
     lines = ["return {"]
     for i, e in enumerate(selected):
         shot = f"v{i:04d}_{e['id'].replace(':', '_')}"
         hx = e["raw"].hex()
+        cov = hmap.get(e["id"], f"{0xFF0000 + i:06X}")
         lines.append(
-            f"  {{ id = {e['id']!r}, shot = {shot!r}, kind = {e['kind']!r}, arg = {e['arg']}, hex = {hx!r} }},"
+            f"  {{ id = {e['id']!r}, cov = {cov!r}, shot = {shot!r}, kind = {e['kind']!r}, arg = {e['arg']}, hex = {hx!r} }},"
         )
     lines.append("}")
     path.write_text("\n".join(lines) + "\n", encoding="utf-8")
@@ -130,15 +137,17 @@ def main(argv=None):
     ap.add_argument("--rom", type=Path, required=True)
     ap.add_argument("--out", type=Path, required=True)
     ap.add_argument("--ids", help="slice or comma-list of indices (e.g. '0:20' or '0,5,10')")
+    ap.add_argument("--ids-file", type=Path, help="file listing exact string IDs (one per line)")
     ap.add_argument("--script", help="filter to a specific script stem (e.g. 'gul_st0_00')")
     ap.add_argument("--choices", action="store_true", help="only choice (0x0036) entries")
     ap.add_argument("--speakers", action="store_true", help="preview all 45 speaker name plates (0..44)")
+    ap.add_argument("--no-shots", action="store_true", help="skip PNG capture (fast coverage logging)")
     ap.add_argument("--sheet", action="store_true", help="build a contact sheet after running")
     ap.add_argument("--frames", type=int, help="override frame budget (default: 300 + 35 * count)")
     a = ap.parse_args(argv)
 
     if a.speakers:
-        pool = extract_speaker_entries()
+        pool = extract_speaker_entries(a.rom)
     else:
         pool = extract_all_entries(a.rom)
         if a.script:
@@ -146,7 +155,12 @@ def main(argv=None):
         if a.choices:
             pool = [e for e in pool if e["kind"] == "choice"]
 
-    if a.ids:
+    if a.ids_file:
+        want = [ln.strip().split("\t")[0] for ln in a.ids_file.read_text(encoding="utf-8").splitlines()
+                if ln.strip() and not ln.startswith("#")]
+        by_id = {e["id"]: e for e in pool}
+        selected = [by_id[i] for i in want if i in by_id]
+    elif a.ids:
         idxs = parse_ids(a.ids, len(pool))
         selected = [pool[i] for i in idxs]
     else:
@@ -156,9 +170,13 @@ def main(argv=None):
         sys.exit("run_viewer.py: no matching entries")
 
     a.out.mkdir(parents=True, exist_ok=True)
+    hmap = export_boxes.string_hex_map()
     feed = a.out / "_feed.lua"
-    write_lua_feed(feed, selected)
-    frames = a.frames or (300 + 35 * len(selected))
+    write_lua_feed(feed, selected, hmap)
+    n_choice = sum(1 for e in selected if e["kind"] == "choice")
+    n_dlg = len(selected) - n_choice
+    per_dlg = 16 if a.no_shots else 35
+    frames = a.frames or (380 + per_dlg * n_dlg + 95 * n_choice)
 
     emu_py = os.path.join(SKILL, "scripts", "emu.py")
     feed_lua = str(feed.resolve()).replace("\\", "/")
@@ -170,6 +188,8 @@ def main(argv=None):
         "--frames", str(frames),
         "--smoke",
     ]
+    if a.no_shots:
+        cmd.extend(["--var", "NOSHOT=1"])
     if a.sheet:
         cmd.append("--sheet")
     print(f"viewer: {len(selected)} entries -> {a.out} (budget {frames} frames)", flush=True)

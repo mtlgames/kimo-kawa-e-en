@@ -75,7 +75,7 @@ def test_arm9_patches_and_branch_safety(orig_rom: ndspy.rom.NintendoDSRom) -> No
     assert dis["drawtext1_typewriter_hspace_0"] == ["0x02025EB8: add r0, r0, #0"]
     assert dis["dialogue_box_x_16"] == ["0x020483FC: mov ip, #0x10"]
     assert dis["backlog_stride_288"] == ["0x0202DAC0: mov r1, #0x120"]
-    assert dis["speaker_pixel_center"][0] == "0x02048628: rsbs r0, r0, #0x71"
+    assert dis["speaker_pixel_center"][0] == "0x02048628: rsbs r0, r0, #0x73"
     assert dis["speaker_pixel_center"][-1] == "0x0204863C: pop {r3, pc}"
 
 

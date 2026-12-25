@@ -190,6 +190,12 @@ local SCENES = {
 
   -- ADV story, choices, speech-bubble CG, endings, credits
   adv_prologue  = { kind = "adv_first" },
+  adv_hud_01    = { kind = "vm_script", script = "kbs_st0_00" },
+  adv_hud_02    = { kind = "vm_script", script = "gul_st0_00" },
+  adv_hud_03    = { kind = "vm_script", script = "bbg_st0_00" },
+  adv_hud_04    = { kind = "vm_script", script = "pet_st0_00" },
+  adv_hud_05    = { kind = "vm_script", script = "tns_st0_00" },
+  adv_hud_06    = { kind = "vm_script", script = "ojm_st0_00" },
   adv_choice2   = { kind = "vm_script", script = "gul_st0_00", advance = 3 },
   adv_choice3   = { kind = "vm_script", script = "com_ksc_00", advance = 7 },
   adv_cg_korone = { kind = "vm_script", script = "com_ssg_00" },
@@ -219,6 +225,16 @@ local SCENES = {
   mg05_play = { kind = "vm_mg", mg_id = 5, help = 0 },
   mg10_info = { kind = "vm_mg", mg_id = 6, help = 1 },
   mg10_play = { kind = "vm_mg", mg_id = 6, help = 0 },
+  mg11_info = { kind = "vm_mg", mg_id = 7, help = 1 },
+  mg11_play = { kind = "vm_mg", mg_id = 7, help = 0 },
+  mg12_info = { kind = "vm_mg", mg_id = 8, help = 1 },
+  mg12_play = { kind = "vm_mg", mg_id = 8, help = 0 },
+  mg13_info = { kind = "vm_mg", mg_id = 9, help = 1 },
+  mg13_play = { kind = "vm_mg", mg_id = 9, help = 0 },
+  mg14_info = { kind = "vm_mg", mg_id = 10, help = 1 },
+  mg14_play = { kind = "vm_mg", mg_id = 10, help = 0 },
+  mg15_info = { kind = "vm_mg", mg_id = 11, help = 1 },
+  mg15_play = { kind = "vm_mg", mg_id = 11, help = 0 },
 }
 
 -- PROJECT 4: Opt-in cheats
@@ -410,6 +426,11 @@ L.on_frame(function(n)
         else
           if cfg.seed_slots then seed_save_slots(cfg.quicksave) end
           if cfg.unlock then unlock_all_in_ram(1) end
+          if FORCE_STEP ~= nil then
+            local gm2 = peek32(PTR_GAMEMGR)
+            local s0 = valid_ptr(gm2) and peek32(gm2) or 0
+            if valid_ptr(s0) then put_u16(s0 + 0x0a, FORCE_STEP) end
+          end
           if cfg.kind == "vm_mg" then
             unlock_all_in_ram(cfg.help)
             write_op_u32(cur, 0x0012, cfg.mg_id)
@@ -471,9 +492,11 @@ L.on_frame(function(n)
 
   if SCENE_FLAG then
     local ok = scene_reached()
+    _G.WARP_SCENE_OK = ok
     if ok ~= last_ok then
       L.log((ok and "SCENE_OK " or "SCENE_FAIL ") .. (SCENE or "-") .. " frame " .. n)
       last_ok = ok
     end
   end
+  _G.WARP_DONE = warped
 end)

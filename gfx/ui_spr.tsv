@@ -11,7 +11,7 @@ title/cell/title_prt	c42	back	もどる	Back
 title/cell/title_prt	c43	erase_all	データ全消去	Erase All Data
 title/cell/title_prt	c47,c48	qsave_btn	中断データ	Quick-Save\nData
 save/cell/save_prt	c00	qsave_q	中断する？	Quick-Save?
-save/cell/save_prt	c01	save_q	セーブする？	Save?
+save/cell/save_prt	c01	save_q	セーブする？	Save Game?
 save/cell/save_prt	c02	slot1	スロット1	Slot 1
 save/cell/save_prt	c03	slot2	スロット2	Slot 2
 save/cell/save_prt	c04	slot3	スロット3	Slot 3

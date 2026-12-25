@@ -68,6 +68,47 @@ def iter_all_entries(script_dir: Path = SCRIPT_DIR) -> list[dict]:
     return entries
 
 
+def string_hex_map(script_dir: Path = SCRIPT_DIR) -> dict[str, str]:
+    """Deterministic id -> hex coverage key matching build/strings.tsv (000000..00002C speakers, 010000.. scripts)."""
+    out: dict[str, str] = {}
+    spk_doc = json.loads((script_dir / "speakers.json").read_text(encoding="utf-8"))
+    for e in spk_doc["entries"]:
+        out[e["id"]] = f"{int(e['index']):06X}"
+    seq = 0
+    for p in sorted((script_dir / "adv").glob("*.json")):
+        doc = json.loads(p.read_text(encoding="utf-8"))
+        for e in doc["entries"]:
+            out[e["id"]] = f"{0x010000 + seq:06X}"
+            seq += 1
+    return out
+
+
+def export_build_tables(
+    build_dir: Path = ROOT / "build",
+    *,
+    script_dir: Path = SCRIPT_DIR,
+    lang: str = "en",
+) -> tuple[Path, Path]:
+    """Write build/text.tsv (with header for qa_gate.py --export) and build/strings.tsv (for textcover.py)."""
+    entries = iter_all_entries(script_dir)
+    hmap = string_hex_map(script_dir)
+    build_dir.mkdir(parents=True, exist_ok=True)
+    text_p = build_dir / "text.tsv"
+    strings_p = build_dir / "strings.tsv"
+
+    t_lines = ["id\tgroup\tjp\ten"]
+    s_lines = ["# id\thex_id"]
+    for e in entries:
+        jp = e["jp"].replace("\t", " ")
+        tr = e.get(lang, "").replace("\t", " ")
+        t_lines.append(f"{e['id']}\t{e['box']}\t{jp}\t{tr}")
+        s_lines.append(f"{e['id']}\t{hmap[e['id']]}")
+
+    text_p.write_text("\n".join(t_lines) + "\n", encoding="utf-8", newline="\n")
+    strings_p.write_text("\n".join(s_lines) + "\n", encoding="utf-8", newline="\n")
+    return text_p, strings_p
+
+
 def export_tsv(
     text_out: Path = DEFAULT_TEXT_TSV,
     widths_out: Path = DEFAULT_WIDTHS_TSV,

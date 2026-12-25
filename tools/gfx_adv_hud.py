@@ -74,14 +74,15 @@ def _redraw_time(stem: str, en: str) -> Image.Image:
 
     img = gfx.draw_ttf_text(
         img,
-        (60, 44, 67, 23),
+        (56, 44, 71, 23),
         en,
-        font_key="narrow-b",
-        size=15,
+        font_key="sans-b",
+        size=13,
         fill=fill_c,
         stroke=(1, stroke_c),
         align="r",
         valign="m",
+        xscale=0.92,
         aa=False,
         alpha_thresh=90,
     )

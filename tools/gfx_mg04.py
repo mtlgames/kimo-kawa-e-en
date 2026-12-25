@@ -120,7 +120,7 @@ def _redraw_info00(labels: dict[str, str]) -> Image.Image:
 
     img = gfx.draw_ttf_text(
         img,
-        (80, 48, 96, 29),
+        (80, 51, 96, 29),
         labels["btn_info"],
         font_key="display",
         size=19,
@@ -134,7 +134,7 @@ def _redraw_info00(labels: dict[str, str]) -> Image.Image:
     )
     img = gfx.draw_ttf_text(
         img,
-        (80, 114, 96, 30),
+        (80, 117, 96, 30),
         labels["btn_start"],
         font_key="display",
         size=22,
@@ -360,14 +360,15 @@ def _redraw_info03(labels: dict[str, str]) -> Image.Image:
     img = _clear_chalk(img, (137, 121, 86, 22))
     img = gfx.draw_ttf_text(
         img,
-        (140, 122, 84, 21),
+        (143, 122, 77, 21),
         labels["touch_desc"],
         font_key="narrow-b",
-        size=11,
+        size=10,
         fill=CHALK_PINK,
         align="r",
         valign="b",
         spacing=-3,
+        xscale=0.92,
         aa=True,
     )
 

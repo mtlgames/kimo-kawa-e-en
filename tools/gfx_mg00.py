@@ -68,7 +68,24 @@ def _clean_dash_catch_banner(img: Image.Image, *, small: bool, x_off: int = 0, y
 
     out = gfx.inpaint_mask(out, inner_dash, _dash_mask, dilate=1, iters=140)
     # Clean any overhang of 'ダ' onto the top-left corner frame, then restore crisp rounded brown frame!
-    out = gfx.inpaint_mask(out, outer_dash, _dash_mask, dilate=1, iters=120)
+    # Exclude interior banner pixels from outer_dash inpaint so brown frame cannot bleed into the sky!
+    def _outer_dash_mask(rgb: np.ndarray) -> np.ndarray:
+        return _dash_mask(rgb)
+
+    if not small and y_off < 0:
+        # On 00ball (top banner), restore clean sky inside the top-left banner interior using horizontal sky fill
+        oarr = np.array(out)
+        # Copy clean vertical sky column at x=78+x_off across x=left_x+3..74+x_off inside y=top_y+2..top_y+18
+        sx = 78 + x_off
+        for y in range(top_y + 2, top_y + 19):
+            for x in range(left_x + 3, 74 + x_off):
+                r, g, b = int(oarr[y, x, 0]), int(oarr[y, x, 1]), int(oarr[y, x, 2])
+                # Replace any residual magenta/brown smudge above the ball (y < top_y + 16 or x < 48)
+                if (b > g + 4) or (r < 200 and g < 175 and y < top_y + 17):
+                    oarr[y, x, :3] = oarr[y, sx, :3]
+        out = Image.fromarray(oarr, "RGBA")
+    else:
+        out = gfx.inpaint_mask(out, outer_dash, _outer_dash_mask, dilate=1, iters=120)
     d = ImageDraw.Draw(out)
     # Restore clean top-left rounded corner of banner frame in exact brown (164, 123, 123)
     d.arc([left_x, top_y, left_x + rad * 2, top_y + rad * 2], start=180, end=270, fill=(164, 123, 123, 255), width=2)
@@ -237,11 +254,14 @@ def _redraw_info00(labels: dict[str, str]) -> Image.Image:
         alpha_thresh=90,
     )
 
-    # 2. Teal pill ('せつめい' -> 'How to Play'): rows are uniform horizontally inside x=82..173
-    img = gfx.clear_rect(img, (81, 47, 94, 30), mode="edge_left")
+    # 2. Teal & Pink pills: per-row min(x=80, x=175) avoids BOTH top-left & bottom-right white sparkles!
+    arr = np.array(img)
+    arr[47:77, 81:175] = np.minimum(arr[47:77, 80:81], arr[47:77, 175:176])
+    arr[114:144, 81:175] = np.minimum(arr[114:144, 80:81], arr[114:144, 175:176])
+    img = Image.fromarray(arr, "RGBA")
     img = gfx.draw_ttf_text(
         img,
-        (76, 47, 102, 30),
+        (76, 50, 102, 30),
         labels["howto"],
         font_key="display-eb",
         size=18,
@@ -254,11 +274,10 @@ def _redraw_info00(labels: dict[str, str]) -> Image.Image:
         alpha_thresh=90,
     )
 
-    # 3. Pink pill ('はじめる' -> 'Start'): uniform horizontally inside x=82..173
-    img = gfx.clear_rect(img, (81, 114, 94, 30), mode="edge_left")
+    # 3. Pink pill ('はじめる' -> 'Start'): already cleared cleanly from right-edge column x=175 above
     img = gfx.draw_ttf_text(
         img,
-        (74, 114, 108, 30),
+        (74, 117, 108, 30),
         labels["start"],
         font_key="display-eb",
         size=22,
@@ -488,16 +507,16 @@ def _redraw_ball_top(labels: dict[str, str]) -> Image.Image:
     img = gfx.inpaint_mask(img, (26, 66, 88, 35), _purple_caption_mask, dilate=1, iters=120)
     img = gfx.draw_ttf_text(
         img,
-        (27, 66, 94, 34),
+        (33, 66, 90, 34),
         labels["caption"],
         font_key="display",
-        size=12,
+        size=11,
         fill=(131, 90, 222, 255),
         stroke=(2, (246, 164, 255, 255)),
         align="c",
         valign="m",
         spacing=2,
-        xscale=0.90,
+        xscale=0.88,
         aa=False,
         alpha_thresh=90,
     )

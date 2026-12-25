@@ -113,14 +113,15 @@ def _redraw_option(labels: dict[str, str]) -> Image.Image:
     img = _clear_green_tab_text(img, (15, 42, 40, 21))
     img = gfx.draw_ttf_text(
         img,
-        (11, 41, 46, 23),
+        (14, 41, 40, 23),
         labels["volume"],
         font_key="narrow-b",
-        size=14,
+        size=13,
         fill=(255, 255, 255, 255),
         stroke=(2, (65, 156, 172, 255)),
         align="c",
         valign="m",
+        xscale=0.88,
         aa=False,
         alpha_thresh=90,
     )
@@ -329,7 +330,7 @@ def build() -> int:
             texts["save/screen/allerace"]["header"],
             texts["save/screen/allerace"]["body"],
             clean_y=132,
-            hdr_rect=(84, 15, 92, 22),
+            hdr_rect=(84, 11, 92, 26),
             body_clear_rect=(33, 36, 191, 96),
             body_draw_rect=(39, 37, 178, 94),
             body_size=14,

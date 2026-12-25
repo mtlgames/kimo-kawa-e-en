@@ -55,11 +55,14 @@ def _redraw_info00(labels: dict[str, str]) -> Image.Image:
         alpha_thresh=90,
     )
 
-    # 2. Teal pill ('せつめい' -> 'How to Play')
-    img = gfx.clear_rect(img, (81, 47, 94, 30), mode="edge_left")
+    # 2. Teal & Pink pills: per-row min(x=80, x=175) avoids BOTH top-left & bottom-right white sparkles!
+    arr = np.array(img)
+    arr[47:77, 81:175] = np.minimum(arr[47:77, 80:81], arr[47:77, 175:176])
+    arr[114:144, 81:175] = np.minimum(arr[114:144, 80:81], arr[114:144, 175:176])
+    img = Image.fromarray(arr, "RGBA")
     img = gfx.draw_ttf_text(
         img,
-        (76, 47, 102, 30),
+        (76, 50, 102, 30),
         labels["howto"],
         font_key="display-eb",
         size=18,
@@ -72,11 +75,10 @@ def _redraw_info00(labels: dict[str, str]) -> Image.Image:
         alpha_thresh=90,
     )
 
-    # 3. Pink pill ('はじめる' -> 'Start')
-    img = gfx.clear_rect(img, (81, 114, 94, 30), mode="edge_left")
+    # 3. Pink pill ('はじめる' -> 'Start'): cleared cleanly from right-edge column x=175 above
     img = gfx.draw_ttf_text(
         img,
-        (74, 114, 108, 30),
+        (74, 117, 108, 30),
         labels["start"],
         font_key="display-eb",
         size=22,
@@ -189,22 +191,24 @@ def _redraw_info02(labels: dict[str, str]) -> Image.Image:
     # Stop y=116 above the brown ↓ arrow at y=117..129!
     img = gfx.inpaint_mask(img, (31, 102, 75, 14), _asphalt_lbl_mask, dilate=1, iters=90)
 
+    sango_pos_2l = labels["sango_pos"].replace(" ", "\n", 1)
     img = gfx.draw_pixel_text(
         img,
-        (30, 70, 74, 12),
-        labels["sango_pos"],
+        (35, 68, 66, 20),
+        sango_pos_2l,
         fill=(65, 24, 24, 255),
         outline=(255, 255, 255, 255),
         align="c",
         valign="m",
+        line_gap=0,
     )
     img = gfx.draw_pixel_text(
         img,
-        (29, 103, 76, 12),
+        (35, 103, 72, 12),
         labels["sango_money"],
         fill=(65, 24, 24, 255),
         outline=(255, 255, 255, 255),
-        align="c",
+        align="l",
         valign="m",
     )
 

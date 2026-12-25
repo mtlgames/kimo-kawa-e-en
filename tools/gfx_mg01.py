@@ -56,11 +56,14 @@ def _redraw_info00(labels: dict[str, str]) -> Image.Image:
         alpha_thresh=90,
     )
 
-    # 2. Teal pill ('せつめい' -> 'How to Play')
-    img = gfx.clear_rect(img, (81, 47, 94, 30), mode="edge_left")
+    # 2. Teal & Pink pills: per-row min(x=80, x=175) avoids BOTH top-left & bottom-right white sparkles!
+    arr = np.array(img)
+    arr[47:77, 81:175] = np.minimum(arr[47:77, 80:81], arr[47:77, 175:176])
+    arr[114:144, 81:175] = np.minimum(arr[114:144, 80:81], arr[114:144, 175:176])
+    img = Image.fromarray(arr, "RGBA")
     img = gfx.draw_ttf_text(
         img,
-        (76, 47, 102, 30),
+        (76, 50, 102, 30),
         labels["howto"],
         font_key="display-eb",
         size=18,
@@ -73,11 +76,10 @@ def _redraw_info00(labels: dict[str, str]) -> Image.Image:
         alpha_thresh=90,
     )
 
-    # 3. Pink pill ('はじめる' -> 'Start')
-    img = gfx.clear_rect(img, (81, 114, 94, 30), mode="edge_left")
+    # 3. Pink pill ('はじめる' -> 'Start'): cleared cleanly from right-edge column x=175 above
     img = gfx.draw_ttf_text(
         img,
-        (74, 114, 108, 30),
+        (74, 117, 108, 30),
         labels["start"],
         font_key="display-eb",
         size=22,
@@ -350,14 +352,15 @@ def _redraw_info04(labels: dict[str, str]) -> Image.Image:
     img = gfx.clear_rect(img, (60, 128, 66, 18), mode="edge_left")
     img = gfx.draw_ttf_text(
         img,
-        (60, 79, 136, 62),
+        (56, 79, 130, 60),
         labels["body"],
         font_key="narrow-b",
-        size=12,
+        size=11,
         fill=(238, 238, 238, 255),
         align="l",
         valign="t",
         spacing=2,
+        xscale=0.90,
         aa=True,
     )
 
@@ -461,8 +464,8 @@ def _redraw_bg_up(labels: dict[str, str]) -> Image.Image:
         r, g, b = rgb[..., 0].astype(int), rgb[..., 1].astype(int), rgb[..., 2].astype(int)
         return (r - g) > 36
 
-    # 'まもれ!' (x=82..133, y=106..137, preserving ← arrow at x=70..81 and underline below!)
-    img = gfx.inpaint_mask(img, (82, 106, 52, 31), _red_crayon_mask, dilate=1, iters=100)
+    # 'まもれ!' (x=80..135, y=106..143 — also clears old diagonal underline below!)
+    img = gfx.inpaint_mask(img, (80, 106, 56, 38), _red_crayon_mask, dilate=1, iters=100)
     # 'まてー!!' inside jagged pink burst (x=81..129, y=144..166)
     img = gfx.inpaint_mask(img, (81, 145, 48, 20), _red_crayon_mask, dilate=1, iters=100)
     # '肉の方が\n好き' (x=133..200, y=132..177 — stop before Maron's pink ribbon at x=201!)
@@ -491,20 +494,19 @@ def _redraw_bg_up(labels: dict[str, str]) -> Image.Image:
     d = ImageDraw.Draw(img)
     d.line([(84, 131), (134, 127)], fill=(230, 49, 82, 255), width=2)
 
-    for dx in (0, 1):
-        img = gfx.draw_ttf_text(
-            img,
-            (78 + dx, 144, 54, 22),
-            labels["wait"],
-            font_key="hand",
-            size=14,
-            fill=(230, 49, 65, 255),
-            align="c",
-            valign="m",
-            xscale=0.92,
-            aa=False,
-            alpha_thresh=90,
-        )
+    img = gfx.draw_ttf_text(
+        img,
+        (76, 145, 58, 20),
+        labels["wait"],
+        font_key="display",
+        size=13,
+        fill=(230, 49, 65, 255),
+        align="c",
+        valign="m",
+        xscale=0.92,
+        aa=False,
+        alpha_thresh=95,
+    )
 
     for dx in (0, 1):
         img = gfx.draw_ttf_text(

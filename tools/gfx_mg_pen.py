@@ -412,17 +412,9 @@ def _redraw_info01(n: int, stack1: np.ndarray, labels: dict[str, str]) -> Image.
     oarr[(ell >= 0.91) & (ell <= 1.03)] = (230, 115, 115, 255)
     oarr[ell < 0.91] = (255, 255, 255, 255)
 
-    # 2. Clean center headline (お尻を叩いて / しつけちゃおゥ!) cleanly without smudging sky-blue or starburst
-    # Use a smooth vertical sky-blue gradient (avoids picking up scattered white polka-dots along any single column)
-    top_sky = np.array([194, 230, 246], dtype=np.float32)
-    bot_sky = np.array([182, 230, 246], dtype=np.float32)
-    row_sky = np.zeros((192, 4), dtype=np.uint8)
-    for y in range(65, 160):
-        t = np.clip((y - 65.0) / 95.0, 0.0, 1.0)
-        rgb = np.clip(np.round(top_sky * (1.0 - t) + bot_sky * t), 0, 255).astype(np.uint8)
-        row_sky[y] = (*rgb, 255)
-
-    hx0, hy0, hx1, hy1 = 27, 65, 232, 157
+    # 2. Clean center headline (お尻を叩いて / しつけちゃおゥ!) while preserving diagonal light-blue sky stripes,
+    # bear head, purple demon (horns + lavender head + eyes at x=152..208, y>=151), stars, top oval, and plushie tail.
+    hx0, hy0, hx1, hy1 = 27, 65, 232, 155
     sub = oarr[hy0:hy1, hx0:hx1]
     ly, lx = np.indices((hy1 - hy0, hx1 - hx0))
     gx, gy = lx + hx0, ly + hy0
@@ -430,23 +422,39 @@ def _redraw_info01(n: int, stack1: np.ndarray, labels: dict[str, str]) -> Image.
     g = sub[..., 1].astype(np.int32)
     b = sub[..., 2].astype(np.int32)
 
-    # Keep bear head (lavender-pink b>195 below y=141), purple demon (full head y>=151, horns y>=148),
-    # stars, pale-white background polka dots, top oval, and green plushie tail
-    bear_head = (gx < 60) & (gy >= 141) & ((b > 195) | ((gy == 141) & (gx < 31)))
-    is_warm_txt = (r > b + 20) & (g > 110)
-    demon_keep = (gx >= 152) & (gx <= 208) & (gy >= 151) & (~is_warm_txt)
-    demon_keep |= (gx >= 156) & (gx <= 204) & (gy >= 148) & (b > g + 8)
+    # Cool sky-blue stripes always satisfy (b >= r + 4) & (g >= 185) & (b >= 205)
+    is_sky_stripe = (b >= r + 4) & (g >= 185) & (b >= 205)
+    # Dark brown/maroon JP text outline & warm pink/gold JP fills:
+    is_dark_brown_txt = (r < 155) & (g < 120) & (b < 120)
+    is_warm_txt = ((r > b + 10) & (g > 90)) | is_dark_brown_txt
+    bear_head = (gx < 60) & (gy >= 141) & ((b > 195) | ((gy == 141) & (gx < 31))) & (~is_dark_brown_txt)
+    # Protect purple demon strictly at y>=151: lavender/purple skin+horns (b>=145 & b>g+8) + dark outline/eyes inside head
+    demon_body = (gx >= 153) & (gx <= 207) & (gy >= 151) & (~((r > 200) & (g > 150) & (b < 150))) & (
+        ((b >= 140) & (b > g + 6))
+        | ((gx >= 162) & (gx <= 198) & (gy >= 152))
+        | ((gx >= 153) & (gx <= 159) & (gy >= 152) & (b > 100))
+        | ((gx >= 200) & (gx <= 207) & (gy >= 152) & (b > 100))
+    )
     keep = (
-        bear_head
-        | demon_keep
-        | ((gx >= 90) & (gx <= 111) & (gy >= 150))
+        is_sky_stripe
+        | bear_head
+        | demon_body
         | ((gx >= 216) & (gx <= 234) & (gy >= 89) & (gy <= 106))
         | (ell[hy0:hy1, hx0:hx1] <= 1.04)
         | ((gy < 74) & (gx > 150) & (g > r + 10))
-        | ((gx < 34) & (gy >= 94) & (gy <= 120))
+        | ((gx < 33) & (gy >= 96) & (gy <= 118) & (~is_warm_txt))
         | ((r > 215) & (g > 235) & (b > 245))
     )
-    sky_fill = np.broadcast_to(row_sky[hy0:hy1, None, :], sub.shape)
+    # Sample a clean diagonal stripe sky pattern from untouched sky pixels (x=28..228, y=68..155)
+    # Period of diagonal stripes along (x + y) is 16px; compute median sky color per (x + y) % 16 phase
+    phase_sky = np.zeros((16, 4), dtype=np.uint8)
+    for ph in range(16):
+        pts = sub[is_sky_stripe & (((gx + gy) % 16) == ph)]
+        if len(pts):
+            phase_sky[ph] = np.median(pts, axis=0).astype(np.uint8)
+        else:
+            phase_sky[ph] = np.array([189, 230, 246, 255], dtype=np.uint8)
+    sky_fill = phase_sky[(gx + gy) % 16]
     sub = np.where(keep[..., None], sub, sky_fill)
     oarr[hy0:hy1, hx0:hx1] = sub
 
@@ -488,8 +496,8 @@ def _redraw_info01(n: int, stack1: np.ndarray, labels: dict[str, str]) -> Image.
     )
     out = Image.fromarray(oarr, "RGBA")
 
-    # 3. Draw multicolor 'Spanking!' logo cleanly centered inside the oval
-    out = _draw_spanking_title(out, labels["title"], cx=75, cy=41, size=30, xscale=0.87)
+    # 3. Draw multicolor 'Spanking!' logo cleanly centered vertically inside the oval (cy=44)
+    out = _draw_spanking_title(out, labels["title"], cx=75, cy=44, size=29, xscale=0.87)
 
     # 4. Draw double-outlined center headline with breathing room from right yellow star
     out = _draw_double_outlined_text(
@@ -556,11 +564,35 @@ def _redraw_info02(n: int, stack2: np.ndarray, labels: dict[str, str]) -> Image.
 
     # 1. Top speech bubble: 'この範囲に止める' -> 'Stop in this zone'
     out = _clear_bubble_text(out, (76, 22, 118, 32))
-    out = _draw_bubble_text(out, (80, 23, 110, 28), labels["bubble_top"], font_key="narrow-b", size=15)
+    out = gfx.draw_ttf_text(
+        out,
+        (80, 23, 110, 28),
+        labels["bubble_top"],
+        font_key="narrow-b",
+        size=15,
+        fill=(131, 41, 57, 255),
+        stroke=(1, (255, 255, 255, 255)),
+        align="c",
+        valign="m",
+        aa=False,
+        alpha_thresh=100,
+    )
 
     # 2. Mid speech bubble: 'タイミングを合わせて' -> 'Time your tap!'
     out = _clear_bubble_text(out, (32, 70, 138, 25))
-    out = _draw_bubble_text(out, (34, 71, 134, 23), labels["bubble_mid"], font_key="narrow-b", size=16)
+    out = gfx.draw_ttf_text(
+        out,
+        (34, 71, 134, 23),
+        labels["bubble_mid"],
+        font_key="narrow-b",
+        size=16,
+        fill=(131, 41, 57, 255),
+        stroke=(1, (255, 255, 255, 255)),
+        align="c",
+        valign="m",
+        aa=False,
+        alpha_thresh=100,
+    )
 
     # 3. Power bar label: 'つよさ' -> 'Power'
     out = _clear_orange_bar_tsuyosa(out, 33, 114, 61, 125)
@@ -589,11 +621,35 @@ def _redraw_info03(n: int, stack3: np.ndarray, labels: dict[str, str]) -> Image.
 
     # 1. Top speech bubble: 'ここをキープ!!' -> 'Keep it here!!'
     out = _clear_bubble_text(out, (66, 26, 106, 29))
-    out = _draw_bubble_text(out, (68, 27, 102, 26), labels["bubble_top"], font_key="narrow-b", size=16)
+    out = gfx.draw_ttf_text(
+        out,
+        (68, 27, 102, 26),
+        labels["bubble_top"],
+        font_key="narrow-b",
+        size=16,
+        fill=(131, 41, 57, 255),
+        stroke=(1, (255, 255, 255, 255)),
+        align="c",
+        valign="m",
+        aa=False,
+        alpha_thresh=100,
+    )
 
     # 2. Mid speech bubble: '強さに気をつけて' -> 'Watch your power'
     out = _clear_bubble_text(out, (30, 71, 138, 25))
-    out = _draw_bubble_text(out, (32, 71, 134, 24), labels["bubble_mid"], font_key="narrow-b", size=16)
+    out = gfx.draw_ttf_text(
+        out,
+        (32, 71, 134, 24),
+        labels["bubble_mid"],
+        font_key="narrow-b",
+        size=16,
+        fill=(131, 41, 57, 255),
+        stroke=(1, (255, 255, 255, 255)),
+        align="c",
+        valign="m",
+        aa=False,
+        alpha_thresh=100,
+    )
 
     # 3. Power bar label: 'つよさ' -> 'Power'
     out = _clear_orange_bar_tsuyosa(out, 33, 114, 61, 125)
@@ -644,26 +700,37 @@ def _redraw_bg_up(n: int, stacku: np.ndarray, labels: dict[str, str]) -> Image.I
 
     # 3. Upper-left small bubble: 'てきとうな所で' -> 'At a good spot'
     out = _clear_bubble_text(out, (33, 95, 73, 21))
-    out = _draw_bubble_text(
+    out = gfx.draw_ttf_text(
         out,
         (35, 96, 70, 19),
         labels["bubble_top"],
         font_key="narrow-b",
         size=12,
-        xscale=0.95,
-        word_gap=2,
+        fill=(131, 41, 57, 255),
+        stroke=(1, (255, 255, 255, 255)),
+        align="c",
+        valign="m",
+        xscale=0.94,
+        aa=False,
+        alpha_thresh=100,
     )
 
     # 4. Lower-left bubble: '３回やって\nここで止めるべし' -> 'Hit 3 times and\nstop right here!'
     out = _clear_bubble_text(out, (34, 127, 104, 41))
-    out = _draw_bubble_text(
+    out = gfx.draw_ttf_text(
         out,
         (37, 128, 98, 39),
         labels["bubble_bot"],
         font_key="narrow-b",
-        size=14,
+        size=13,
+        fill=(131, 41, 57, 255),
+        stroke=(1, (255, 255, 255, 255)),
+        align="c",
+        valign="m",
         spacing=2,
-        word_gap=2,
+        xscale=0.96,
+        aa=False,
+        alpha_thresh=100,
     )
     return out
 

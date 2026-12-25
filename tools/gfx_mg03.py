@@ -149,7 +149,7 @@ def _redraw_info00(labels: dict[str, str]) -> Image.Image:
     # Draw 'How to Play' on top pill (cream-yellow fill, pink-rose outline matching original)
     img = gfx.draw_ttf_text(
         img,
-        (80, 48, 96, 29),
+        (80, 51, 96, 29),
         labels["btn_info"],
         font_key="display",
         size=19,
@@ -164,7 +164,7 @@ def _redraw_info00(labels: dict[str, str]) -> Image.Image:
     # Draw 'Start' on bottom pill (cream-yellow fill, pink-rose outline matching original)
     img = gfx.draw_ttf_text(
         img,
-        (80, 114, 96, 30),
+        (80, 117, 96, 30),
         labels["btn_start"],
         font_key="display",
         size=22,
@@ -435,16 +435,16 @@ def _redraw_cst(labels: dict[str, str]) -> Image.Image:
     star_sprite = Image.fromarray(sarr, "RGBA")
 
     img = orig.copy()
-    # Clear the entire text + red circles + red arrows region cleanly to flat gray!
-    img = gfx.clear_rect(img, (34, 89, 192, 57), mode="solid", color=GRAY_BG)
+    # Clear the entire text + red circles + red arrows region cleanly to flat gray (stop above brown boxes at y=144!)
+    img = gfx.clear_rect(img, (34, 89, 192, 55), mode="solid", color=GRAY_BG)
     # Clear old red arrow going up-left from circle 1 (x=36..62, y=60..89)
     arr = np.array(img)
     sub_up = arr[60:90, 36:66, :3]
     is_red_up = (sub_up[..., 0].astype(int) - sub_up[..., 2].astype(int)) > 25
     arr[60:90, 36:66][is_red_up] = (*GRAY_BG, 255)
-    # Clear old 3 red arrows pointing down (x=70..160, y=142..160)
-    sub_dn = arr[142:160, 70:160, :3]
-    is_red_dn = (sub_dn[..., 0].astype(int) - sub_dn[..., 2].astype(int)) > 25
+    # Clear old 3 bright-red arrows pointing down (x=70..160, y=142..160) — strictly bright red, never dark brown boxes!
+    sub_dn = arr[142:160, 70:160, :3].astype(int)
+    is_red_dn = (sub_dn[..., 0] > 180) & ((sub_dn[..., 0] - sub_dn[..., 1]) > 55) & ((sub_dn[..., 0] - sub_dn[..., 2]) > 55)
     arr[142:160, 70:160][is_red_dn] = (*GRAY_BG, 255)
     img = Image.fromarray(arr, "RGBA")
 
@@ -535,13 +535,14 @@ def _redraw_cst_bg(labels: dict[str, str]) -> Image.Image:
 
     img = gfx.draw_ttf_text(
         img,
-        (48, 41, 21, 19),
+        (51, 42, 18, 17),
         labels["sec"],
         font_key="narrow-b",
-        size=13,
+        size=11,
         fill=(0, 115, 189, 255),
         align="c",
         valign="m",
+        xscale=0.95,
         aa=False,
         alpha_thresh=90,
     )

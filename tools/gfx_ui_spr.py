@@ -346,14 +346,15 @@ def _redraw_erase_all(orig: Image.Image, en: str) -> Image.Image:
     img = Image.fromarray(ca, "RGBA")
     img = gfx.draw_ttf_text(
         img,
-        (28, 3, 78, 17),
+        (29, 3, 76, 17),
         en,
         font_key="narrow-b",
-        size=13,
+        size=12,
         fill=(255, 255, 255, 255),
-        stroke=(2, (57, 41, 16, 255)),
+        stroke=(1, (57, 41, 16, 255)),
         align="c",
         valign="m",
+        xscale=0.90,
         aa=False,
         alpha_thresh=90,
     )
@@ -365,20 +366,21 @@ def _redraw_title_qsave_pill(orig: Image.Image, en: str, *, dim: bool) -> Image.
     # Column x=4 is clean vertical pill gradient (x=6 already hits original text!)
     img = gfx.clear_rect(orig, (5, 5, 70, 22), mode="edge_left")
     if dim:
-        fill_c, stroke_c = (156, 139, 139, 255), (123, 82, 82, 255)
+        fill_c, stroke_c = (189, 172, 172, 255), (115, 74, 74, 255)
     else:
         fill_c, stroke_c = (255, 246, 246, 255), (213, 90, 90, 255)
     img = gfx.draw_ttf_text(
         img,
-        (5, 4, 70, 24),
+        (6, 5, 68, 22),
         en,
         font_key="narrow-b",
-        size=12,
+        size=11,
         fill=fill_c,
         stroke=(1, stroke_c),
         align="c",
         valign="m",
-        spacing=1,
+        spacing=-1,
+        xscale=0.92,
         pad=0,
         aa=False,
         alpha_thresh=90,
@@ -463,7 +465,7 @@ def _redraw_save_header_pill(orig: Image.Image, en: str) -> Image.Image:
     img = Image.fromarray(arr, "RGBA")
     img = gfx.draw_ttf_text(
         img,
-        (14, 4, 138, 19),
+        (12, 4, 138, 19),
         en,
         font_key="display",
         size=16,
@@ -787,12 +789,14 @@ def _build_config(texts: dict[str, str]) -> int:
     count = 0
 
     # c01..c03: 168x32 orange-pink headers (c02/c03 unique overlay is y=8..23!)
-    # Peach-to-pink interior gradient is strictly horizontal (constant vertically across y=8..23):
-    # copy clean row y=23 across y=8..22 inside x=8..160!
+    # Peach-to-pink interior gradient is strictly horizontal across y=7..23:
+    # take per-column min(y=7, y=23) across x=8..160 so NEITHER the left highlight NOR the right sparkle smears,
+    # and 100% of original Japanese text ('タイトルへもどりますか？') is wiped cleanly!
     for ci, key in [(1, "ret_title_q"), (2, "qsave_q"), (3, "game_config")]:
         orig = gfx.load_orig_cell(GROUP, stem, ci)
         arr = np.array(orig)
-        arr[8:23, 8:160] = arr[23:24, 8:160]
+        clean_row = np.minimum(arr[7:8, 8:160], arr[23:24, 8:160])
+        arr[8:23, 8:160] = clean_row
         img = Image.fromarray(arr, "RGBA")
         img = gfx.draw_ttf_text(
             img,

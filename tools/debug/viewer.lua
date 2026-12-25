@@ -167,11 +167,13 @@ L.on_frame(function(n)
 
   if state == "settle" then
     wait_frames = wait_frames + 1
-    local need = (entries[idx].kind == "choice") and 32 or 4
+    local need = (entries[idx].kind == "choice") and 32 or (NOSHOT and 2 or 4)
     if wait_frames >= need then
       local e = entries[idx]
-      L.log("TEXT " .. e.id)
-      L.shot(e.shot .. ".png")
+      L.log("TEXT " .. (e.cov or e.id) .. " " .. e.id)
+      if not NOSHOT then
+        L.shot(e.shot .. ".png")
+      end
       if e.kind == "choice" then
         L.press("a", 4)
         wait_frames = 0

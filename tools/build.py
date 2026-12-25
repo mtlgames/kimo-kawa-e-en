@@ -22,6 +22,7 @@ import ndspy.rom
 import arm9_patch
 import arm9_text
 import check_rom
+import export_boxes
 import font_en
 import gfx
 import ndsrom
@@ -319,6 +320,8 @@ def build(
     target = out or default_out_path(lang=lang, marker=marker)
     target.parent.mkdir(parents=True, exist_ok=True)
     target.write_bytes(rebuilt)
+    if not identity and not marker and not qa_overrides:
+        export_boxes.export_build_tables(build_dir=target.parent, lang=lang)
     return target
 
 

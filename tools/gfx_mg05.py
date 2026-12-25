@@ -101,7 +101,7 @@ def _redraw_info00(labels: dict[str, str]) -> Image.Image:
 
     img = gfx.draw_ttf_text(
         img,
-        (80, 48, 96, 29),
+        (80, 51, 96, 29),
         labels["btn_info"],
         font_key="display",
         size=19,
@@ -115,7 +115,7 @@ def _redraw_info00(labels: dict[str, str]) -> Image.Image:
     )
     img = gfx.draw_ttf_text(
         img,
-        (80, 114, 96, 30),
+        (80, 117, 96, 30),
         labels["btn_start"],
         font_key="display",
         size=22,
@@ -318,13 +318,14 @@ def _redraw_info03(labels: dict[str, str]) -> Image.Image:
     img = gfx.inpaint_mask(img, (33, 132, 39, 13), lambda rgb: rgb[..., 1] < 235, dilate=1, iters=80)
     img = gfx.draw_ttf_text(
         img,
-        (29, 131, 46, 15),
+        (33, 131, 44, 15),
         labels["watch_this"],
         font_key="narrow-b",
-        size=11,
+        size=10,
         fill=RED_LABEL,
         align="c",
         valign="m",
+        xscale=0.90,
         aa=True,
     )
 
@@ -348,15 +349,15 @@ def _redraw_info03(labels: dict[str, str]) -> Image.Image:
         aa=True,
     )
 
-    # 4. Orange handwritten 'ガンバッ' -> 'Go!' near pink cat on bottom-right (x=144..173, y=148..161)
-    # Preserve the pink cat outline on the right (x>=168 where b>150)
+    # 4. Orange handwritten 'ガンバッ' -> 'Go!' near pink cat on bottom-right (orig orange bbox x=147..174, y=145..159)
+    # Preserve the pink cat outline on the right (b>140 & r>180 & g<175)
     def _orange_mask(rgb: np.ndarray) -> np.ndarray:
         r, g, b = rgb[..., 0], rgb[..., 1], rgb[..., 2]
         is_cream = (r > 235) & (g > 235) & (b > 220)
         is_cat_pink = (b > 140) & (r > 180) & (g < 175)
         return (~is_cream) & (~is_cat_pink)
 
-    img = gfx.inpaint_mask(img, (144, 148, 27, 14), _orange_mask, dilate=1, iters=80)
+    img = gfx.inpaint_mask(img, (144, 144, 34, 18), _orange_mask, dilate=1, iters=90)
     img = gfx.draw_ttf_text(
         img,
         (141, 147, 30, 15),
@@ -511,14 +512,15 @@ def _redraw_bg_up(labels: dict[str, str]) -> Image.Image:
     # Line 3: and help me already!
     img = gfx.draw_ttf_text(
         img,
-        (92, 100, 146, 17),
+        (88, 99, 130, 16),
         labels["aira_line3"],
         font_key="narrow-b",
-        size=15,
+        size=13,
         fill=(255, 255, 255, 255),
         stroke=(2, (41, 41, 41, 255)),
         align="l",
         valign="m",
+        xscale=0.90,
         aa=False,
         alpha_thresh=90,
     )
@@ -557,12 +559,12 @@ def _redraw_bg_up(labels: dict[str, str]) -> Image.Image:
     )
     img = gfx.draw_ttf_text(
         img,
-        (178, 123, 35, 14),
+        (174, 123, 36, 14),
         labels["cat_right"],
         font_key="narrow-b",
         size=12,
         fill=(41, 41, 41, 255),
-        align="c",
+        align="l",
         valign="m",
         aa=True,
     )
@@ -571,8 +573,8 @@ def _redraw_bg_up(labels: dict[str, str]) -> Image.Image:
     l2 = labels["cat_line2"]
     kw = "KEEP"
     rest = l2[len(kw) :].lstrip()
-    f_cat = gfx.load_font("narrow-b", 11)
-    xs = 0.78
+    f_cat = gfx.load_font("narrow-b", 10)
+    xs = 0.92
     w_kw = int(round(f_cat.getlength(kw) * xs))
     w_rest = int(round(f_cat.getlength(rest) * xs))
     gap = 2
@@ -582,7 +584,7 @@ def _redraw_bg_up(labels: dict[str, str]) -> Image.Image:
         (x_l2, 142, w_kw + 4, 14),
         kw,
         font_key="narrow-b",
-        size=11,
+        size=10,
         fill=(255, 0, 0, 255),
         align="l",
         valign="m",
@@ -594,7 +596,7 @@ def _redraw_bg_up(labels: dict[str, str]) -> Image.Image:
         (x_l2 + w_kw + gap, 142, w_rest + 6, 14),
         rest,
         font_key="narrow-b",
-        size=11,
+        size=10,
         fill=(41, 41, 41, 255),
         align="l",
         valign="m",

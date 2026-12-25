@@ -191,12 +191,55 @@ def make_fixtures(base_path: Path, out_dir: Path) -> list[Path]:
     return written
 
 
+def make_stress_saves(base_path: Path, out_dir: Path) -> list[Path]:
+    """Generate Phase 8 stress-save fixtures (max time, full slots + quick-save, corrupt CRC)."""
+    base = load_base(base_path)
+    ok, msg = verify_save(base)
+    if not ok:
+        raise RuntimeError(f"base save invalid ({base_path}): {msg}")
+    out_dir.mkdir(parents=True, exist_ok=True)
+    written: list[Path] = []
+
+    # 1. All 3 normal slots populated with max play time (99:59), loop 9, day 15 Late Night, all unlocked
+    b = bytearray(base)
+    edit_slot(b, 0, valid=1, loop_count=9, part=0, chapter=1, day=15, time_name="latenight", hours=99, minutes=59, affection=100, discipline=100)
+    edit_slot(b, 1, valid=1, loop_count=2, part=1, chapter=2, day=5, time_name="night", hours=12, minutes=34, affection=80, discipline=75)
+    edit_slot(b, 2, valid=1, loop_count=3, part=2, chapter=3, day=10, time_name="morning", hours=0, minutes=1, affection=100, discipline=100)
+    edit_system(b, unlock_all=True, help_on=True, text_speed=0)
+    fix_checksum(b)
+    p1 = out_dir / "stress_maxtime.dsv"
+    p1.write_bytes(b)
+    written.append(p1)
+
+    # 2. All 3 normal slots + Quick-Save slot (slot 3) populated (tests Quick-Save badge & overwrite warning)
+    b = bytearray(base)
+    edit_slot(b, 0, valid=1, loop_count=4, part=0, chapter=1, day=7, time_name="afternoon", hours=23, minutes=45, affection=90, discipline=85)
+    edit_slot(b, 1, valid=1, loop_count=1, part=1, chapter=2, day=3, time_name="morning", hours=0, minutes=0, affection=0, discipline=0)
+    edit_slot(b, 2, valid=1, loop_count=9, part=2, chapter=3, day=14, time_name="latenight", hours=99, minutes=59, affection=100, discipline=100)
+    edit_slot(b, 3, valid=1, loop_count=5, part=0, chapter=1, day=12, time_name="afternoon", hours=55, minutes=55, affection=60, discipline=60)
+    edit_system(b, unlock_all=True, help_on=True, text_speed=0)
+    fix_checksum(b)
+    p2 = out_dir / "stress_quicksave.dsv"
+    p2.write_bytes(b)
+    written.append(p2)
+
+    # 3. Intentionally corrupted CRC save (valid magic, broken CRC -> triggers warning03 on cold boot)
+    b = bytearray(base)
+    b[0x10] ^= 0xFF
+    p3 = out_dir / "stress_corrupt.dsv"
+    p3.write_bytes(b)
+    written.append(p3)
+
+    return written
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--in", dest="inp", type=Path, default=DEFAULT_BASE, help="base .dsv save file")
     ap.add_argument("--out", type=Path, help="output .dsv save file")
     ap.add_argument("--verify", type=Path, help="verify an existing .dsv save file and exit")
     ap.add_argument("--make-fixtures", type=Path, help="write standard test save fixtures into DIR")
+    ap.add_argument("--make-stress", type=Path, help="write Phase 8 stress save fixtures into DIR")
     ap.add_argument("--slot", type=int, choices=[0, 1, 2, 3], help="slot index to populate (0-2 normal, 3 quick-save)")
     ap.add_argument("--loop", type=int, default=1, help="playthrough count (周目)")
     ap.add_argument("--part", type=int, default=0, help="story part (0..3)")
@@ -226,8 +269,19 @@ def main(argv=None):
                 return 1
         return 0
 
+    if a.make_stress:
+        for p in make_stress_saves(a.inp, a.make_stress):
+            if "corrupt" in p.name:
+                print(f"wrote {p}: intentional corrupt CRC")
+            else:
+                ok, msg = verify_save(p.read_bytes())
+                print(f"wrote {p}: {msg}")
+                if not ok:
+                    return 1
+        return 0
+
     if not a.out:
-        ap.error("need --out, --verify, or --make-fixtures")
+        ap.error("need --out, --verify, --make-fixtures, or --make-stress")
 
     buf = bytearray(load_base(a.inp))
     ok, msg = verify_save(bytes(buf))
