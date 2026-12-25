@@ -16,3 +16,4 @@ D1-D8 are the owner's standing answers, given in the run's instructions rather t
 | D6 | 2026-12-24 | Specs and plans | need approval, pre-approved | Pre-approved: go through every checkpoint without asking. No release is created and the repo stays private; the run ends at a verified release zip |
 | D7 | 2026-12-24 | Saves or savestates from the user | - | None provided; the debug tool is built as usual |
 | D8 | 2026-12-24 | Review agent | claude, codex, opencode, antigravity | `antigravity:gemini-4-neon-high` through the skill's `review_agent.py` / `vqa.py`; a harness prompt that names another wins |
+| D9 | 2026-12-25 | Publish v1.0 | - | Owner played the build, said "all good", and asked to publish: repo public, GitHub release v1.0. Replaces the "stays private" part of D6 |
