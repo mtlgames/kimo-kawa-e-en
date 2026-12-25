@@ -13,13 +13,23 @@ helps most.
 
 | Part | Status |
 |---|---|
-| <Dialogue / story> | <Translated> |
-| <Menus, items, skills, system messages> | <Translated> |
-| <Title screen, logos, graphics with text> | <Translated / Left in Japanese> |
-| <Name entry> | <Translated / Japanese kana only> |
-| <Songs, voiced lines, credits roll> | <Left in Japanese> |
+| Dialogue, choices & speaker names (9,863 entries across 310 scripts + 45 speakers) | Translated (custom proportional VWF font) |
+| Menus, options, save/load, board HUD, warnings & system screens | Translated |
+| Opening character bios, minigame tutorials & HUDs, speech-bubble/story CGs | Translated |
+| Staff & voice cast credits (28 slides) | Translated |
+| Title logo (`キモかわE!`), scenic background art signs, voiced audio & songs | Kept in Japanese |
 
-Known issues: <none known / see [Issues](../../issues)>.
+Known issues: none known — see [Issues](../../issues) to report bugs.
+
+## Base ROM
+
+- **No-Intro name:** `Kimo Kawa E (Japan).nds`
+- **Size:** 268,435,456 bytes (256 MiB)
+- **CRC32:** `2B57D624`
+- **MD5:** `cd2953a36e7f391aa60890b508c1685b`
+- **SHA-1:** `9a91a8c046136cf0a6caf179b6c5b6a47861cbca`
+
+Tested in **DeSmuME** (`qa-5` / 0.9.13+). Always cold-boot after applying the patch (do not load Japanese savestates; battery saves work normally).
 
 ## What's here
 
@@ -42,7 +52,7 @@ Needs Python 3.12+ and your own dump of the Japanese game.
 ```sh
 git clone https://github.com/mtlgames/kimo-kawa-e-en
 cd kimo-kawa-e-en
-pip install ndspy pytest
+pip install ndspy pillow numpy pytest
 # copy your dump to: rom/Kimo Kawa E (Japan).nds
 #   (268435456 bytes, SHA-1 9a91a8c046136cf0a6caf179b6c5b6a47861cbca; the build refuses any other dump, see rom.sha1)
 python -X utf8 tools/build.py                          # -> build/kimokawae_en.nds

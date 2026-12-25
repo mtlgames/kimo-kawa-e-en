@@ -279,7 +279,7 @@ def _draw_double_outlined_text(
 
 
 def _clear_bubble_text(img: Image.Image, rect: tuple[int, int, int, int]) -> Image.Image:
-    """Clear pink/maroon Japanese text inside a pure-white blue-outlined speech bubble."""
+    """Clear pink/maroon Japanese text strictly inside a pure-white blue-outlined speech bubble."""
     arr = np.array(img.convert("RGBA"))
     x, y, w, h = rect
     sub = arr[y : y + h, x : x + w]
@@ -289,8 +289,20 @@ def _clear_bubble_text(img: Image.Image, rect: tuple[int, int, int, int]) -> Ima
     # Keep blue speech-bubble border & sky-blue exterior outside the bubble
     is_blue_border = (b - r > 18) & (b > 120)
     is_sky = (b - r > 12) & (g > 175) & (b > 205)
-    clear = ~(is_blue_border | is_sky)
-    sub[clear] = (255, 255, 255, 255)
+    wall = is_blue_border | is_sky
+    # Flood-fill from bubble center so clearing never leaks across the border onto exterior UI icons
+    inside = np.zeros((h, w), dtype=bool)
+    cy, cx = h // 2, w // 2
+    if not wall[cy, cx]:
+        stack = [(cy, cx)]
+        inside[cy, cx] = True
+        while stack:
+            py, px = stack.pop()
+            for ny, nx in ((py - 1, px), (py + 1, px), (py, px - 1), (py, px + 1)):
+                if 0 <= ny < h and 0 <= nx < w and not inside[ny, nx] and not wall[ny, nx]:
+                    inside[ny, nx] = True
+                    stack.append((ny, nx))
+    sub[inside] = (255, 255, 255, 255)
     arr[y : y + h, x : x + w] = sub
     return Image.fromarray(arr, "RGBA")
 

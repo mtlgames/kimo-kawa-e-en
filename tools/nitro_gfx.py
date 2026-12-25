@@ -604,6 +604,9 @@ def import_cells(
     # Deduplicate newly allocated identical OAM pixel blobs (e.g. title_prt's 42 shared Slot-1/2/3 cards)
     alloc_cache: dict[tuple[int, int, bool, bytes], tuple[int, int, int]] = {}
 
+    # Phase 1: compute all edited OAM arrays so identical edits across ALL users of a shared span
+    # can overwrite in place instead of growing the .NCBR/.NCGR and leaving orphaned Japanese tiles.
+    pending: list[tuple[int, int, OamObj, int, int, np.ndarray]] = []
     for cell_idx, new_img in sorted(cell_edits.items()):
         orig_img, (bx, by, bw, bh) = render_cell(nclr_bytes, ncbr_bytes, ncer_bytes, cell_idx)
         orig_rgba = np.array(orig_img)
@@ -655,31 +658,57 @@ def import_cells(
                 arr = arr[:, ::-1]
 
             st, en = span_of(obj)
-            if is_shared(cell_idx, oi, st, en):
-                blob_key = (ow, oh, obj.is_8bpp, arr.astype(np.uint8).tobytes())
-                if blob_key in alloc_cache:
-                    new_tid, aligned, nbytes = alloc_cache[blob_key]
-                    obj.tile_id = new_tid
-                    all_spans = [
-                        (cell_idx, oi, aligned, aligned + nbytes) if (x0 == cell_idx and x1 == oi) else (x0, x1, x2, x3)
-                        for (x0, x1, x2, x3) in all_spans
-                    ]
-                    continue
-                # Reallocate to aligned end of pixel buffer
-                step = c.tile_step_bytes
-                aligned = (len(g.pixels) + step - 1) // step * step
-                if aligned > len(g.pixels):
-                    g.pixels.extend(b"\x00" * (aligned - len(g.pixels)))
-                new_tid = aligned // step
-                if new_tid > 0x3FF:
-                    raise ValueError(f"cell {cell_idx} obj {oi}: OAM tile_id overflow ({new_tid} > 1023)")
+            pending.append((cell_idx, oi, obj, st, en, arr))
+
+    # A shared span (st, en) can be overwritten in place if every (cj, oj) overlapping it
+    # has an identical pending edit on the exact same (st, en) span.
+    pending_by_obj = {(ci, oi): (st, en, arr.astype(np.uint8).tobytes()) for ci, oi, _obj, st, en, arr in pending}
+    inplace_spans: set[tuple[int, int]] = set()
+    for _ci, _oi, _obj, st, en, arr in pending:
+        if (st, en) in inplace_spans:
+            continue
+        want = arr.astype(np.uint8).tobytes()
+        users = [(cj, oj, s2, e2) for cj, oj, s2, e2 in all_spans if max(st, s2) < min(en, e2)]
+        if len(users) > 1 and all(
+            (cj, oj) in pending_by_obj and pending_by_obj[(cj, oj)] == (st, en, want)
+            for cj, oj, _s2, _e2 in users
+        ):
+            inplace_spans.add((st, en))
+
+    # Phase 2: apply edits
+    written_inplace: set[tuple[int, int]] = set()
+    for cell_idx, oi, obj, st, en, arr in pending:
+        if (st, en) in inplace_spans:
+            if (st, en) not in written_inplace:
+                _write_oam_pixels(g, c, obj, arr)
+                written_inplace.add((st, en))
+            continue
+        ow, oh = obj.size
+        if is_shared(cell_idx, oi, st, en):
+            blob_key = (ow, oh, obj.is_8bpp, arr.astype(np.uint8).tobytes())
+            if blob_key in alloc_cache:
+                new_tid, aligned, nbytes = alloc_cache[blob_key]
                 obj.tile_id = new_tid
-                nbytes = ow * oh if obj.is_8bpp else (ow * oh) // 2
-                alloc_cache[blob_key] = (new_tid, aligned, nbytes)
                 all_spans = [
                     (cell_idx, oi, aligned, aligned + nbytes) if (x0 == cell_idx and x1 == oi) else (x0, x1, x2, x3)
                     for (x0, x1, x2, x3) in all_spans
                 ]
-            _write_oam_pixels(g, c, obj, arr)
+                continue
+            # Reallocate to aligned end of pixel buffer
+            step = c.tile_step_bytes
+            aligned = (len(g.pixels) + step - 1) // step * step
+            if aligned > len(g.pixels):
+                g.pixels.extend(b"\x00" * (aligned - len(g.pixels)))
+            new_tid = aligned // step
+            if new_tid > 0x3FF:
+                raise ValueError(f"cell {cell_idx} obj {oi}: OAM tile_id overflow ({new_tid} > 1023)")
+            obj.tile_id = new_tid
+            nbytes = ow * oh if obj.is_8bpp else (ow * oh) // 2
+            alloc_cache[blob_key] = (new_tid, aligned, nbytes)
+            all_spans = [
+                (cell_idx, oi, aligned, aligned + nbytes) if (x0 == cell_idx and x1 == oi) else (x0, x1, x2, x3)
+                for (x0, x1, x2, x3) in all_spans
+            ]
+        _write_oam_pixels(g, c, obj, arr)
 
     return pack_ncgr(g), pack_ncer(c)
