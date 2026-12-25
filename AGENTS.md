@@ -11,11 +11,11 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Release:  `python -X utf8 tools/release.py --version X.Y`  (patch + verify; written in phase 9 from the skill's `assets/release.py`; never publish without the user)
 - Clean:    `python -X utf8 tools/clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
 - Setup check: `python -X utf8 tools/setup_check.py` (phase 0: doctor + guard + smoke)
-- Fresh clone: `git config core.hooksPath tools/hooks`, `pip install ndspy pillow numpy capstone keystone-engine pytest`, then `fetch_emu.py desmume --version qa-5` from the skill's scripts.
+- Fresh clone: `git config core.hooksPath tools/hooks`, `pip install ndspy pillow numpy capstone keystone-engine pytest`, then `fetch_emu.py desmume` from the skill's scripts.
 
 ## Paths
 - Original ROM: `rom/Kimo Kawa E (Japan).nds` (gitignored; SHA-1 in `rom.sha1`, checked by `tools/check_rom.py`).
-- Emulator: `tools/desmume/desmume-qa/` (DeSmuME QA fork, release `qa-5`, https://github.com/mtlgames/desmume/releases/download/qa-5/desmume-qa-f676d0d-win64.zip; gitignored). Default settings; copy of the ini in `tools/emu-config/`. GUI keys: X = A, Z = B.
+- Emulator: `tools/desmume/desmume-qa/` (DeSmuME QA fork, latest release, installed one in `tools/desmume/SOURCE.txt`, https://github.com/mtlgames/desmume/releases; gitignored). Default settings; copy of the ini in `tools/emu-config/`. GUI keys: X = A, Z = B.
 - Savestates: `work/states/`. Proof shots: `work/qa/shots/`; `docs/screenshots/` holds only the 4 project-page images.
 - Glossary: `glossary.md`. RE notes index: `docs/re/README.md`. Fonts and their licences: `docs/fonts.md`. Skill gotchas: `docs/skill-gotchas.md`.
 
